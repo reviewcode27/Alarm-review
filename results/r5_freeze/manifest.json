@@ -1,0 +1,110 @@
+{
+ "version": "r5 freeze v1 (2026-12-05)",
+ "observer": "v4 (2026-12-05): falsification latch (latch=False = v3: plausibility gate + return confirmation)",
+ "round4": "r4 v1.3 (2026-12-05): final protocol (return always checked against forward evidence; OEMU endpoint at evidence bound); v1.2: falsification latch (observer v4), contradicts/first_wrong, v3 comparison; v1.1: observe_u ep_tol; r4 v1 (2026-12-04): verification, untrusted return, conformal audit, operations, episodes, compute",
+ "created": "2026-12-04 23:05:46",
+ "python": "3.12.7",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "processor": "AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD",
+ "packages": {
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scipy": "1.13.1"
+ },
+ "settings": {
+  "H": 24,
+  "qs": [
+   0.8,
+   0.9,
+   0.95,
+   0.99
+  ],
+  "tol_q": 0.999,
+  "kfcp": {
+   "A": 0.9,
+   "B": 0.8
+  },
+  "k": 3,
+  "warm": 24,
+  "post": 12,
+  "stride": 6,
+  "lengths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   15,
+   18,
+   24
+  ],
+  "seed": 20241130,
+  "boot": 1000,
+  "selection": {
+   "classQ90": {
+    "q": 0.999,
+    "sq": 0.99
+   },
+   "tau49": {
+    "q": 0.99,
+    "sq": 0.95
+   },
+   "MineB": {
+    "q": 0.9,
+    "sq": null
+   }
+  }
+ },
+ "code": {
+  "r0b_sampling_rate.py": "6cc683fe718d9fce7129ccacebb72f57ab89412e5f01a8dc3be90f7e3de65a46",
+  "r1_data_audit.py": "6eb62f16ff42a52b1618ae3a17374e7ad59dc1ada782af1d311f6205d99ac017",
+  "r1_round1.py": "22a641d6af5bb99212d3b1b7257e6ab29862656adf010bb9c78a382fbca6807d",
+  "r1_round2_e2.py": "89f4a11e576d4e82036682772d975844cfee4fef226dd2bf60a4c73b353e4a03",
+  "r1_round2b_evidence.py": "4fc24d0df71e6cc49f98f77d4be9ff1309d2ba921dbc73cfa78c744d98485379",
+  "r1_round3.py": "dc04fb00f8ce18a62c208b9017650665426dbea366a07d5f705a7c240ef41ba0",
+  "r1_round3_5.py": "2516fb0b3683a29d401f386411f8177c8f5ac50afe52a462fded98810575e58c",
+  "r1_round3_6.py": "6eb5c25624d1b1daee7649123f7c37fa097e813c62607ea1f95864ff8105fe94",
+  "r1_round4.py": "fe05eee050e29c8733574fd1c0975413ca4c0911833fd8438704a93c99d31cdf",
+  "r1_round4_1.py": "fa91d8cd4dd33d37272bb478c8e73b27da9973bdbc00b47b1ec9da40ba61c2d9",
+  "r1_round4_2.py": "d0895aa4b881e6e7c0fb838775187038a57ff9548212c645c981608156b150f6",
+  "r1_round5_freeze.py": "ce81c2dcc8d8954eaceac1028ea133961ccf6418862a5e65f291622bad9f6fca"
+ },
+ "inputs": {
+  "mine_a": "6ac1a49cab6787dd4813fe30ff94cb2dad3bd9d2bbb883edb59bf86e694c41de",
+  "mine_b": "fac9c03ed344dbc159279faaa945594335c8522a0d13ba840ef496cdc09eca5a",
+  "selection": "bb45c17fd6a722162dfd3249dbe801836650f6badda712028519fb0d58d821c3"
+ },
+ "outputs": {
+  "checks\\e41_verification.csv": "7e192f6c071580234a61089e225dc1b071854339cb011f05c70f8f5f88062ba2",
+  "checks\\e5_checks.csv": "14b11947a13370834f6f15b6ecd10225b83ce309d1c37cdb76b4f0cba45f0332",
+  "e5_kfw.csv": "e768c23380038cf7a465913310e64bbe7e8576ce33cc8f3b711c1085849cb3d9",
+  "e5_kfw_calibration.csv": "692d851356c025b768fa70c68e30d75ca0900231dd720dfc3f911aad8cfee57b",
+  "e5_recorded_gaps.csv": "32d31ac791f104898eaa88b626a315ecbc99bb18b3b3018ab8b16b9a9e875a1b",
+  "e5_table1.csv": "f05a51fef1cc50ddb808cba3e1067f43ad6ceff1660e76c1740a613641006901",
+  "main\\e41_verification.csv": "7e192f6c071580234a61089e225dc1b071854339cb011f05c70f8f5f88062ba2",
+  "main\\e42_paired_untrusted.csv": "48fa03767995896555714f418cc885cb6459dd5feecfb329948078ba9096c069",
+  "main\\e42_scenarios.csv": "8979722cb1044ffe1a6cc1c4f1021d3299d2eb00d8504e316fdc1ede3ff72d2b",
+  "main\\e43_calibration_counts.csv": "d5ced12b531c1dcb0056f9b785ee1d384fa9884104dd5438ddbaa7714eb1a8d3",
+  "main\\e43_kfw_audit.csv": "bb9cab460012425b6550ff33e463665507bbbfab2546269addd76e87568b897f",
+  "main\\e43_kfw_by_length.csv": "27f74402476ec31eb5ac8c254e9d55b31d8954941976549dead7d90e0ebd1f4e",
+  "main\\e44_operations.csv": "75e73c82d134af8c433e1041ea72b52418cf3fea9edbcd6c41ddddb54c9d017d",
+  "main\\e45_episode_summary.csv": "bde4ee336e80642237e9854fdbfc08e4b483adc1915f4703cb156be4eda89527",
+  "main\\e45_episodes.csv": "4ecdecc2630e50e2ffceadf2409400a3b242109f4708930fd9902f2092b8afeb",
+  "main\\e45_loo.csv": "d1f75a2aac5e1139a069e4207688baef4b852f0bd2bfbcfc3943248a7b982155",
+  "main\\e46_compute.csv": "ac2aa7357135d35a153ed6756d003af95f8ca6a00e618cec9d7257de1c267ef0",
+  "main\\r4_kfw_windows.csv.gz": "5f6c43b57db5e0dd8863f887945c7cebf6af27214b1b3a8d48387e477860f587",
+  "main\\r4_summary.txt": "df5b58ba83fde4a9b83c7176609b102dc72d04882fa574775f1ff169b25c4f56",
+  "main\\r4_windows.csv.gz": "b65ab031b8946f12c05c9d18d4e99178342e100035a81a11d7e48b62b2285517",
+  "r5_kfw_windows.csv.gz": "53096d8e0c65e35288eaedbbeb19c153a930b149464b4df45f3b09298d153a48",
+  "r5_summary.txt": "81a4ae24805aef5717fcf4463cd42ac0ccce6d47d61c2cfd5f646302fd190fb4",
+  "returns\\e41b_paired.csv": "05b843141e3e3052918f1400b3a93341f30a9f623c482fd77747597147637389",
+  "returns\\e41b_untrusted.csv": "af6bb0d23d66d94fa81986911ed4bd5791399a3a7aa2f4457979bd717667b16b",
+  "returns\\r41_summary.txt": "c43dcc0f2e916d78e3b572996c786abec28cd9837966d56ddc0ce0c0b4ceecd7",
+  "returns\\r41_windows.csv.gz": "c06cdebc39b19207cf3a3843d48762dda36443b8463493c376f7ef2ab1fa2f76"
+ }
+}

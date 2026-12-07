@@ -1,0 +1,64 @@
+======================================================================
+MINE A
+======================================================================
+rows: 440,793   entities: 58   locations: 4
+time range: 2023-08-04 14:46:00 -> 2024-11-30 12:05:00
+
+[1] rows with exclude_from_modeling = 1: 0 (0.00%)
+    of which carry a PM2.5 value used by load(): 0
+
+    PM2.5/PM10 ratio: median 0.818, p10 0.714, p90 1.000
+    rows with PM2.5 > PM10: 22
+    rows with TSP < PM10 (physically impossible if TSP is total dust): 139,682 of 432,027
+
+[2] one-minute PM2.5 readings per valid hour (current loader): median 1, p10 1, min 1
+    valid hours with fewer than 15 readings: 83,893 (96.3%)
+    valid hours with fewer than 30 readings: 84,634 (97.1%)
+    valid hours with fewer than 45 readings: 84,845 (97.4%)
+
+    Effect on segments and gaps (variant A should match the paper: 109 segments, 99,300 positions):
+                                         variant  segments  entities  hourly_positions  valid_pm25_hours  interior_gaps  gaps_over_6h  gap_len_median  gap_len_p90
+       A  current loader (all rows, >=1 reading)       109        50             99300             85715           1668           907             8.0         15.0
+     B  QC-excluded rows dropped, >=1 readings/h       109        50             99300             85715           1668           907             8.0         15.0
+    C  QC-excluded rows dropped, >=15 readings/h        12         9              3167              2700            139            19             2.0          8.2
+    C  QC-excluded rows dropped, >=30 readings/h        10         8              2199              2134             12             3             4.0         11.5
+    C  QC-excluded rows dropped, >=45 readings/h        10         8              2196              2126             12             3             4.0         12.4
+
+[3] sensor concurrency (current loader hours)
+         hours  median_sensors  max_sensors  share_hours_ge2  share_hours_ge3
+    loc                                                                      
+    1     2619             4.0           12             87.9             73.8
+    2      484            11.0           15             99.6             99.4
+    3      221            12.0           15             99.1             99.1
+    4     6219            11.0           14             98.1             97.3
+    (share_hours_ge2 high -> a correlated-outage test across neighbouring sensors is possible)
+
+======================================================================
+MINE B
+======================================================================
+hours: 17,544   range: 2020-01-01 00:00:00 -> 2021-12-31 23:00:00
+time step: median 0 days 01:00:00, irregular steps: 0
+missing PM2.5 hours: 587 (3.35%)
+PM2.5 gap lengths:
+    gap_h  runs  hours
+        1   126    126
+      2-3     9     23
+      4-6     5     26
+     7-12     1      8
+    13-24     0      0
+      >24     4    404
+outage_event_id: 142 events, 584 hours
+major_outage_event_id: 4 events, 404 hours
+Share of PM2.5-missing hours in which each other variable is still recorded:
+                 variable  available_while_pm25_missing_pct
+               pm10_ug_m3                               0.3
+                so2_ug_m3                               0.5
+                no2_ug_m3                               0.5
+                 o3_ug_m3                               0.5
+                 co_mg_m3                               0.3
+            temperature_c                             100.0
+    relative_humidity_pct                             100.0
+           wind_speed_m_s                             100.0
+         precipitation_mm                             100.0
+PM2.5 values consistent with a mean of 5 integer readings: 94.7%; only with a mean of 4: 5.0%; neither: 0.3%
+    (a proxy for sub-hourly completeness; ask the data provider for the official rule)

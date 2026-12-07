@@ -1,0 +1,10 @@
+variable,available_while_pm25_missing_pct
+pm10_ug_m3,0.3
+so2_ug_m3,0.5
+no2_ug_m3,0.5
+o3_ug_m3,0.5
+co_mg_m3,0.3
+temperature_c,100.0
+relative_humidity_pct,100.0
+wind_speed_m_s,100.0
+precipitation_mm,100.0

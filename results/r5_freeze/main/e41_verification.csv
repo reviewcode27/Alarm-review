@@ -1,0 +1,26 @@
+check,k,cases,failures,passed,note
+"V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence",2,32766,0,True,lengths 1..14
+"V2 reachable (h,up,down) states (count in note; bound 2(2k+1))",2,7,0,True,7 reachable vs bound 10; reduced form has 4
+V3 EX sound: definite => equals the uninterrupted alarm,2,1048576,0,True,"length 9, all masks, all initial states"
+V4 per-hour evidence: observer definite <=> every consistent sequence agrees,2,209952,0,True,"length 8, all admitted-set sequences, all initial states"
+V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0),2,2048,0,True,1252 of 2048 sequences wrong when the corrupted reading is trusted
+V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states,2,2048,0,True,
+V6a L >= k free hours: EX definite exactly from the first run of k equal readings,2,8160,0,True,"all initial states, L = k..k+3, returns of length 1..8"
+"V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k",2,4,0,True,
+"V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence",3,32766,0,True,lengths 1..14
+"V2 reachable (h,up,down) states (count in note; bound 2(2k+1))",3,11,0,True,11 reachable vs bound 14; reduced form has 6
+V3 EX sound: definite => equals the uninterrupted alarm,3,1572864,0,True,"length 9, all masks, all initial states"
+V4 per-hour evidence: observer definite <=> every consistent sequence agrees,3,91854,0,True,"length 7, all admitted-set sequences, all initial states"
+V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0),3,2048,0,True,720 of 2048 sequences wrong when the corrupted reading is trusted
+V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states,3,2048,0,True,
+V6a L >= k free hours: EX definite exactly from the first run of k equal readings,3,12240,0,True,"all initial states, L = k..k+3, returns of length 1..8"
+"V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k",3,12,0,True,
+"V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence",4,16382,0,True,lengths 1..13
+"V2 reachable (h,up,down) states (count in note; bound 2(2k+1))",4,15,0,True,15 reachable vs bound 18; reduced form has 8
+V3 EX sound: definite => equals the uninterrupted alarm,4,524288,0,True,"length 8, all masks, all initial states"
+V4 per-hour evidence: observer definite <=> every consistent sequence agrees,4,34992,0,True,"length 6, all admitted-set sequences, all initial states"
+V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0),4,896,0,True,160 of 896 sequences wrong when the corrupted reading is trusted
+V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states,4,896,0,True,
+V6a L >= k free hours: EX definite exactly from the first run of k equal readings,4,16320,0,True,"all initial states, L = k..k+3, returns of length 1..8"
+"V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k",4,24,0,True,
+"V7 contradictory evidence: empty set flagged, falls back to EX, never contradicts EX",3,1,0,True,conflicts flagged: 1

@@ -1,0 +1,470 @@
+Observer: v3 (2026-12-04): plausibility gate + return confirmation
+Reading data ...
+Spatial evidence: neighbour medians and per-sensor calibration ... (6 s)
+   sensor / neighbour-median ratio ranges (training hours):
+   entity_id                      group  train_hours_with_neighbours                       source  median_ratio ratio_range_q0.95 ratio_range_q0.99 ratio_range_q0.999
+   loc1_SP10 Mine A sub-hourly (loc1-3)                          166 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc1_SP11 Mine A sub-hourly (loc1-3)                          149 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc1_SP12 Mine A sub-hourly (loc1-3)                          519                       sensor         1.100         0.68-2.08         0.55-3.64         0.48-11.77
+   loc1_SP13 Mine A sub-hourly (loc1-3)                          525                       sensor         1.062         0.67-2.01         0.47-2.80          0.37-4.09
+   loc1_SP14 Mine A sub-hourly (loc1-3)                          728                       sensor         0.985         0.61-1.74         0.50-2.37          0.41-2.86
+   loc1_SP15 Mine A sub-hourly (loc1-3)                         1248                       sensor         0.701         0.30-1.04         0.23-1.40          0.12-3.22
+    loc1_SP2 Mine A sub-hourly (loc1-3)                          856                       sensor         1.039         0.41-1.81         0.33-2.47          0.22-4.12
+    loc1_SP3 Mine A sub-hourly (loc1-3)                          383                       sensor         1.000         0.65-2.44         0.47-3.11          0.23-3.61
+    loc1_SP4 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc1_SP5 Mine A sub-hourly (loc1-3)                          165 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc1_SP6 Mine A sub-hourly (loc1-3)                          662                       sensor         0.957         0.58-1.50         0.43-2.14          0.32-6.50
+    loc1_SP7 Mine A sub-hourly (loc1-3)                          906                       sensor         1.263         0.68-5.23         0.43-8.43         0.29-12.41
+    loc1_SP8 Mine A sub-hourly (loc1-3)                         1549                       sensor         1.086         0.46-2.76         0.29-4.13          0.19-7.31
+    loc2_SP1 Mine A sub-hourly (loc1-3)                          261                       sensor         1.106         0.84-1.68         0.75-2.33          0.63-2.45
+   loc2_SP10 Mine A sub-hourly (loc1-3)                          304                       sensor         0.951         0.60-1.50         0.28-1.84          0.22-1.95
+   loc2_SP11 Mine A sub-hourly (loc1-3)                          335                       sensor         1.044         0.88-1.41         0.81-1.54          0.75-1.61
+   loc2_SP12 Mine A sub-hourly (loc1-3)                          334                       sensor         1.189         0.97-1.56         0.83-1.64          0.70-1.73
+   loc2_SP13 Mine A sub-hourly (loc1-3)                          335                       sensor         0.146         0.12-0.27         0.12-0.32          0.12-0.38
+   loc2_SP14 Mine A sub-hourly (loc1-3)                          335                       sensor         1.007         0.81-1.49         0.74-1.80          0.72-1.94
+   loc2_SP15 Mine A sub-hourly (loc1-3)                          133 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc2_SP2 Mine A sub-hourly (loc1-3)                          113 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc2_SP3 Mine A sub-hourly (loc1-3)                          333                       sensor         1.066         0.81-1.32         0.72-1.41          0.66-1.62
+    loc2_SP4 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc2_SP5 Mine A sub-hourly (loc1-3)                          334                       sensor         0.970         0.73-1.30         0.67-1.49          0.58-1.95
+    loc2_SP6 Mine A sub-hourly (loc1-3)                          335                       sensor         0.931         0.69-1.11         0.65-1.22          0.55-1.30
+    loc2_SP7 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc2_SP8 Mine A sub-hourly (loc1-3)                          335                       sensor         1.031         0.71-1.29         0.58-1.48          0.57-1.70
+    loc2_SP9 Mine A sub-hourly (loc1-3)                          321                       sensor         0.936         0.54-1.55         0.38-1.81          0.35-2.14
+    loc3_SP1 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP10 Mine A sub-hourly (loc1-3)                          138 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP11 Mine A sub-hourly (loc1-3)                          152 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP12 Mine A sub-hourly (loc1-3)                          152 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP13 Mine A sub-hourly (loc1-3)                          152 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP14 Mine A sub-hourly (loc1-3)                          151 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+   loc3_SP15 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP2 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP3 Mine A sub-hourly (loc1-3)                          151 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP4 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP5 Mine A sub-hourly (loc1-3)                          151 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP6 Mine A sub-hourly (loc1-3)                          152 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP7 Mine A sub-hourly (loc1-3)                          152 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP8 Mine A sub-hourly (loc1-3)                          151 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc3_SP9 Mine A sub-hourly (loc1-3)                          151 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc4_SP1       Mine A hourly (loc4)                         4137                       sensor         1.118         0.75-2.08         0.58-3.16         0.41-11.21
+   loc4_SP10       Mine A hourly (loc4)                         4270                       sensor         1.000         0.57-2.86         0.43-4.31          0.33-6.43
+   loc4_SP11       Mine A hourly (loc4)                         4023                       sensor         1.000         0.50-1.75         0.29-2.33         0.19-12.41
+   loc4_SP12       Mine A hourly (loc4)                         4287                       sensor         1.250         0.84-2.25         0.67-3.76         0.50-10.87
+   loc4_SP13       Mine A hourly (loc4)                         2798                       sensor         1.000         0.67-1.80         0.50-2.33          0.43-6.18
+   loc4_SP14       Mine A hourly (loc4)                         4280                       sensor         1.000         0.67-1.86         0.50-2.82          0.33-5.59
+   loc4_SP15       Mine A hourly (loc4)                         4211                       sensor         0.966         0.50-1.45         0.32-1.83          0.20-2.74
+    loc4_SP2       Mine A hourly (loc4)                         3990                       sensor         1.000         0.53-1.60         0.40-2.50          0.32-4.98
+    loc4_SP3       Mine A hourly (loc4)                         2459                       sensor         1.000         0.44-1.67         0.25-2.17         0.13-15.22
+    loc4_SP4       Mine A hourly (loc4)                         4049                       sensor         0.852         0.50-1.50         0.40-2.50          0.25-5.14
+    loc4_SP5       Mine A hourly (loc4)                         2538                       sensor         1.000         0.67-1.50         0.50-2.03          0.26-8.32
+    loc4_SP6       Mine A hourly (loc4)                         3055                       sensor         1.000         0.60-1.57         0.50-2.00          0.24-8.39
+    loc4_SP7 Mine A sub-hourly (loc1-3)                            0 class (too few sensor hours)         1.000         0.16-2.26         0.13-5.08         0.11-15.40
+    loc4_SP8       Mine A hourly (loc4)                         2280                       sensor         1.080         0.82-1.50         0.64-1.79          0.46-2.00
+    loc4_SP9       Mine A hourly (loc4)                         1807                       sensor         1.000         0.67-1.32         0.50-2.00          0.50-2.11
+   are neighbours reporting during REAL gaps?
+                        group gap_class  gaps  gap_hours  share_gap_hours_with_neighbours_pct
+         Mine A hourly (loc4)     1-2 h   409        660                                 97.9
+         Mine A hourly (loc4)     3-6 h   279       1193                                 84.6
+         Mine A hourly (loc4)      >6 h   777      10001                                 81.6
+   Mine A sub-hourly (loc1-3)     1-2 h    40         59                                 94.9
+   Mine A sub-hourly (loc1-3)     3-6 h    33        143                                 88.8
+   Mine A sub-hourly (loc1-3)      >6 h   130       1529                                 87.6
+
+Matched windows: 497 series, 8 workers ... (8 s)  [slow part]
+   13,756,019 records (862 s)
+
+Checks (all must be 0):
+   wrong VERIFIED (EX) hours:                                         0
+   windows with a wrong constrained state but no broken assumption:    0
+
+Selection on TRAINING windows (rule: fewest wrong hours with UNKNOWN <= D4C), then held-out results:
+               selected_on family            selected            evaluated_on                 policy  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct
+      Mine A train [tau49]    EXe          EXe q=0.95    Mine A train [tau49] D4C contradiction-only   0.0699    0.0437    0.1217      3.909             0.66
+      Mine A train [tau49]    EXe          EXe q=0.95    Mine A train [tau49]         D4R re-confirm   0.0669    0.0406    0.1099      4.945             0.51
+      Mine A train [tau49]    EXe          EXe q=0.95    Mine A train [tau49]             EXe q=0.95   0.0021    0.0000    0.0055      2.605             0.02
+      Mine A train [tau49]    EXe          EXe q=0.95     Mine A test [tau49] D4C contradiction-only   0.0281    0.0041    0.0681      3.900             0.28
+      Mine A train [tau49]    EXe          EXe q=0.95     Mine A test [tau49]         D4R re-confirm   0.0257    0.0048    0.0692      4.955             0.19
+      Mine A train [tau49]    EXe          EXe q=0.95     Mine A test [tau49]             EXe q=0.95   0.0000    0.0000    0.0000      2.699             0.00
+      Mine A train [tau49]    EXe          EXe q=0.95      Mine A all [tau49] D4C contradiction-only   0.0673    0.0387    0.1116      3.932             0.67
+      Mine A train [tau49]    EXe          EXe q=0.95      Mine A all [tau49]         D4R re-confirm   0.0641    0.0400    0.1122      4.975             0.51
+      Mine A train [tau49]    EXe          EXe q=0.95      Mine A all [tau49]             EXe q=0.95   0.0020    0.0000    0.0053      2.716             0.02
+      Mine A train [tau49]    EXb          EXb q=0.95    Mine A train [tau49] D4C contradiction-only   0.0699    0.0437    0.1217      3.909             0.66
+      Mine A train [tau49]    EXb          EXb q=0.95    Mine A train [tau49]         D4R re-confirm   0.0669    0.0406    0.1099      4.945             0.51
+      Mine A train [tau49]    EXb          EXb q=0.95    Mine A train [tau49]             EXb q=0.95   0.0021    0.0000    0.0052      2.605             0.02
+      Mine A train [tau49]    EXb          EXb q=0.95     Mine A test [tau49] D4C contradiction-only   0.0281    0.0041    0.0681      3.900             0.28
+      Mine A train [tau49]    EXb          EXb q=0.95     Mine A test [tau49]         D4R re-confirm   0.0257    0.0048    0.0692      4.955             0.19
+      Mine A train [tau49]    EXb          EXb q=0.95     Mine A test [tau49]             EXb q=0.95   0.0000    0.0000    0.0000      2.699             0.00
+      Mine A train [tau49]    EXb          EXb q=0.95      Mine A all [tau49] D4C contradiction-only   0.0673    0.0387    0.1116      3.932             0.67
+      Mine A train [tau49]    EXb          EXb q=0.95      Mine A all [tau49]         D4R re-confirm   0.0641    0.0400    0.1122      4.975             0.51
+      Mine A train [tau49]    EXb          EXb q=0.95      Mine A all [tau49]             EXb q=0.95   0.0020    0.0000    0.0048      2.716             0.02
+      Mine A train [tau49]    EXs         EXs sq=0.95    Mine A train [tau49] D4C contradiction-only   0.0699    0.0437    0.1217      3.909             0.66
+      Mine A train [tau49]    EXs         EXs sq=0.95    Mine A train [tau49]         D4R re-confirm   0.0669    0.0406    0.1099      4.945             0.51
+      Mine A train [tau49]    EXs         EXs sq=0.95    Mine A train [tau49]            EXs sq=0.95   0.0000    0.0000    0.0000      0.913             0.00
+      Mine A train [tau49]    EXs         EXs sq=0.95     Mine A test [tau49] D4C contradiction-only   0.0281    0.0041    0.0681      3.900             0.28
+      Mine A train [tau49]    EXs         EXs sq=0.95     Mine A test [tau49]         D4R re-confirm   0.0257    0.0048    0.0692      4.955             0.19
+      Mine A train [tau49]    EXs         EXs sq=0.95     Mine A test [tau49]            EXs sq=0.95   0.0000    0.0000    0.0000      0.691             0.00
+      Mine A train [tau49]    EXs         EXs sq=0.95      Mine A all [tau49] D4C contradiction-only   0.0673    0.0387    0.1116      3.932             0.67
+      Mine A train [tau49]    EXs         EXs sq=0.95      Mine A all [tau49]         D4R re-confirm   0.0641    0.0400    0.1122      4.975             0.51
+      Mine A train [tau49]    EXs         EXs sq=0.95      Mine A all [tau49]            EXs sq=0.95   0.0005    0.0000    0.0015      0.948             0.01
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95    Mine A train [tau49] D4C contradiction-only   0.0699    0.0437    0.1217      3.909             0.66
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95    Mine A train [tau49]         D4R re-confirm   0.0669    0.0406    0.1099      4.945             0.51
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95    Mine A train [tau49]     EXf q=0.99 sq=0.95   0.0000    0.0000    0.0000      0.867             0.00
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95     Mine A test [tau49] D4C contradiction-only   0.0281    0.0041    0.0681      3.900             0.28
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95     Mine A test [tau49]         D4R re-confirm   0.0257    0.0048    0.0692      4.955             0.19
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95     Mine A test [tau49]     EXf q=0.99 sq=0.95   0.0000    0.0000    0.0000      0.694             0.00
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95      Mine A all [tau49] D4C contradiction-only   0.0673    0.0387    0.1116      3.932             0.67
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95      Mine A all [tau49]         D4R re-confirm   0.0641    0.0400    0.1122      4.975             0.51
+      Mine A train [tau49]    EXf  EXf q=0.99 sq=0.95      Mine A all [tau49]     EXf q=0.99 sq=0.95   0.0005    0.0000    0.0015      0.916             0.01
+   Mine A train [classQ90]    EXe           EXe q=0.9 Mine A train [classQ90] D4C contradiction-only   0.1439    0.1052    0.2003      3.958             1.50
+   Mine A train [classQ90]    EXe           EXe q=0.9 Mine A train [classQ90]         D4R re-confirm   0.1355    0.0946    0.1851      4.982             1.11
+   Mine A train [classQ90]    EXe           EXe q=0.9 Mine A train [classQ90]              EXe q=0.9   0.0124    0.0061    0.0174      3.112             0.12
+   Mine A train [classQ90]    EXe           EXe q=0.9  Mine A test [classQ90] D4C contradiction-only   0.0800    0.0404    0.1389      3.926             0.76
+   Mine A train [classQ90]    EXe           EXe q=0.9  Mine A test [classQ90]         D4R re-confirm   0.0756    0.0322    0.1395      4.988             0.50
+   Mine A train [classQ90]    EXe           EXe q=0.9  Mine A test [classQ90]              EXe q=0.9   0.0092    0.0017    0.0199      3.599             0.09
+   Mine A train [classQ90]    EXe           EXe q=0.9   Mine A all [classQ90] D4C contradiction-only   0.1385    0.0950    0.1984      3.978             1.47
+   Mine A train [classQ90]    EXe           EXe q=0.9   Mine A all [classQ90]         D4R re-confirm   0.1303    0.0918    0.1784      5.014             1.08
+   Mine A train [classQ90]    EXe           EXe q=0.9   Mine A all [classQ90]              EXe q=0.9   0.0132    0.0064    0.0210      3.278             0.12
+   Mine A train [classQ90]    EXb           EXb q=0.9 Mine A train [classQ90] D4C contradiction-only   0.1439    0.1052    0.2003      3.958             1.50
+   Mine A train [classQ90]    EXb           EXb q=0.9 Mine A train [classQ90]         D4R re-confirm   0.1355    0.0946    0.1851      4.982             1.11
+   Mine A train [classQ90]    EXb           EXb q=0.9 Mine A train [classQ90]              EXb q=0.9   0.0124    0.0064    0.0184      3.112             0.12
+   Mine A train [classQ90]    EXb           EXb q=0.9  Mine A test [classQ90] D4C contradiction-only   0.0800    0.0404    0.1389      3.926             0.76
+   Mine A train [classQ90]    EXb           EXb q=0.9  Mine A test [classQ90]         D4R re-confirm   0.0756    0.0322    0.1395      4.988             0.50
+   Mine A train [classQ90]    EXb           EXb q=0.9  Mine A test [classQ90]              EXb q=0.9   0.0092    0.0016    0.0200      3.599             0.09
+   Mine A train [classQ90]    EXb           EXb q=0.9   Mine A all [classQ90] D4C contradiction-only   0.1385    0.0950    0.1984      3.978             1.47
+   Mine A train [classQ90]    EXb           EXb q=0.9   Mine A all [classQ90]         D4R re-confirm   0.1303    0.0918    0.1784      5.014             1.08
+   Mine A train [classQ90]    EXb           EXb q=0.9   Mine A all [classQ90]              EXb q=0.9   0.0132    0.0063    0.0204      3.278             0.12
+   Mine A train [classQ90]    EXs         EXs sq=0.99 Mine A train [classQ90] D4C contradiction-only   0.1439    0.1052    0.2003      3.958             1.50
+   Mine A train [classQ90]    EXs         EXs sq=0.99 Mine A train [classQ90]         D4R re-confirm   0.1355    0.0946    0.1851      4.982             1.11
+   Mine A train [classQ90]    EXs         EXs sq=0.99 Mine A train [classQ90]            EXs sq=0.99   0.0006    0.0000    0.0015      2.879             0.01
+   Mine A train [classQ90]    EXs         EXs sq=0.99  Mine A test [classQ90] D4C contradiction-only   0.0800    0.0404    0.1389      3.926             0.76
+   Mine A train [classQ90]    EXs         EXs sq=0.99  Mine A test [classQ90]         D4R re-confirm   0.0756    0.0322    0.1395      4.988             0.50
+   Mine A train [classQ90]    EXs         EXs sq=0.99  Mine A test [classQ90]            EXs sq=0.99   0.0037    0.0000    0.0108      3.099             0.04
+   Mine A train [classQ90]    EXs         EXs sq=0.99   Mine A all [classQ90] D4C contradiction-only   0.1385    0.0950    0.1984      3.978             1.47
+   Mine A train [classQ90]    EXs         EXs sq=0.99   Mine A all [classQ90]         D4R re-confirm   0.1303    0.0918    0.1784      5.014             1.08
+   Mine A train [classQ90]    EXs         EXs sq=0.99   Mine A all [classQ90]            EXs sq=0.99   0.0013    0.0002    0.0024      3.029             0.01
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99 Mine A train [classQ90] D4C contradiction-only   0.1439    0.1052    0.2003      3.958             1.50
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99 Mine A train [classQ90]         D4R re-confirm   0.1355    0.0946    0.1851      4.982             1.11
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99 Mine A train [classQ90]    EXf q=0.999 sq=0.99   0.0006    0.0000    0.0015      2.867             0.01
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99  Mine A test [classQ90] D4C contradiction-only   0.0800    0.0404    0.1389      3.926             0.76
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99  Mine A test [classQ90]         D4R re-confirm   0.0756    0.0322    0.1395      4.988             0.50
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99  Mine A test [classQ90]    EXf q=0.999 sq=0.99   0.0037    0.0000    0.0106      3.090             0.04
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99   Mine A all [classQ90] D4C contradiction-only   0.1385    0.0950    0.1984      3.978             1.47
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99   Mine A all [classQ90]         D4R re-confirm   0.1303    0.0918    0.1784      5.014             1.08
+   Mine A train [classQ90]    EXf EXf q=0.999 sq=0.99   Mine A all [classQ90]    EXf q=0.999 sq=0.99   0.0016    0.0005    0.0027      3.016             0.02
+          Mine B first 70%    EXe           EXe q=0.9        Mine B first 70% D4C contradiction-only   0.3010    0.1791    0.4263      3.937             3.37
+          Mine B first 70%    EXe           EXe q=0.9        Mine B first 70%         D4R re-confirm   0.2852    0.1601    0.4195      4.885             2.56
+          Mine B first 70%    EXe           EXe q=0.9        Mine B first 70%              EXe q=0.9   0.0378    0.0177    0.0630      4.132             0.37
+          Mine B first 70%    EXe           EXe q=0.9         Mine B last 30% D4C contradiction-only   0.1790    0.0000    0.4510      3.876             1.88
+          Mine B first 70%    EXe           EXe q=0.9         Mine B last 30%         D4R re-confirm   0.1694    0.0000    0.4742      4.872             1.36
+          Mine B first 70%    EXe           EXe q=0.9         Mine B last 30%              EXe q=0.9   0.0229    0.0000    0.0588      3.547             0.22
+          Mine B first 70%    EXb           EXb q=0.9        Mine B first 70% D4C contradiction-only   0.3010    0.1791    0.4263      3.937             3.37
+          Mine B first 70%    EXb           EXb q=0.9        Mine B first 70%         D4R re-confirm   0.2852    0.1601    0.4195      4.885             2.56
+          Mine B first 70%    EXb           EXb q=0.9        Mine B first 70%              EXb q=0.9   0.0378    0.0167    0.0609      4.132             0.37
+          Mine B first 70%    EXb           EXb q=0.9         Mine B last 30% D4C contradiction-only   0.1790    0.0000    0.4510      3.876             1.88
+          Mine B first 70%    EXb           EXb q=0.9         Mine B last 30%         D4R re-confirm   0.1694    0.0000    0.4742      4.872             1.36
+          Mine B first 70%    EXb           EXb q=0.9         Mine B last 30%              EXb q=0.9   0.0229    0.0000    0.0571      3.547             0.22
+
+Two-tier output of the selected full method (VERIFIED by EX, otherwise CONDITIONAL, otherwise UNKNOWN):
+                    scope    conditional_from  windows  verified_pct  conditional_pct  unknown_pct  conditional_wrong_pct  wrong_h_per_window  unknown_h_per_window
+      Mine A test [tau49]  EXf q=0.99 sq=0.95    14533          59.0             37.7          3.4                   0.00              0.0000                 0.694
+       Mine A all [tau49]  EXf q=0.99 sq=0.95   127573          58.8             36.8          4.4                   0.01              0.0005                 0.916
+   Mine A test [classQ90] EXf q=0.999 sq=0.99    14533          58.5             26.6         14.9                   0.07              0.0037                 3.090
+    Mine A all [classQ90] EXf q=0.999 sq=0.99   127573          58.3             27.1         14.6                   0.03              0.0016                 3.016
+          Mine B last 30%           EXb q=0.9     6380          59.1             23.7         17.2                   0.47              0.0229                 3.547
+
+Theorem 4 check (true trajectory broke an assumption vs windows with a wrong state):
+                     scope               policy  windows  true_trajectory_excluded_pct  windows_with_wrong_pct  detected_violation_pct
+     Mine A all [classQ90]            EXb q=0.9   127573                        55.145                   0.319                   8.107
+     Mine A all [classQ90]           EXb q=0.95   127573                        38.793                   0.199                   4.452
+     Mine A all [classQ90]           EXb q=0.99   127573                        12.391                   0.072                   0.983
+     Mine A all [classQ90]          EXb q=0.999   127573                         1.467                   0.008                   0.096
+     Mine A all [classQ90]            EXe q=0.9   127573                        53.464                   0.319                   8.107
+     Mine A all [classQ90]           EXe q=0.95   127573                        37.073                   0.199                   4.452
+     Mine A all [classQ90]           EXe q=0.99   127573                        11.355                   0.072                   0.983
+     Mine A all [classQ90]          EXe q=0.999   127573                         1.275                   0.008                   0.096
+     Mine A all [classQ90]    EXf q=0.9 sq=0.95   127573                        59.032                   0.424                  15.090
+     Mine A all [classQ90]    EXf q=0.9 sq=0.99   127573                        55.796                   0.281                  10.452
+     Mine A all [classQ90]   EXf q=0.9 sq=0.999   127573                        55.296                   0.294                   8.840
+     Mine A all [classQ90]   EXf q=0.95 sq=0.95   127573                        46.863                   0.325                   8.428
+     Mine A all [classQ90]   EXf q=0.95 sq=0.99   127573                        40.151                   0.177                   5.714
+     Mine A all [classQ90]  EXf q=0.95 sq=0.999   127573                        39.139                   0.169                   4.867
+     Mine A all [classQ90]   EXf q=0.99 sq=0.95   127573                        31.438                   0.293                   1.710
+     Mine A all [classQ90]   EXf q=0.99 sq=0.99   127573                        17.287                   0.099                   1.159
+     Mine A all [classQ90]  EXf q=0.99 sq=0.999   127573                        13.628                   0.055                   1.037
+     Mine A all [classQ90]  EXf q=0.999 sq=0.95   127573                        27.387                   0.272                   0.114
+     Mine A all [classQ90]  EXf q=0.999 sq=0.99   127573                        10.167                   0.057                   0.096
+     Mine A all [classQ90] EXf q=0.999 sq=0.999   127573                         3.737                   0.008                   0.096
+     Mine A all [classQ90]          EXs sq=0.95   127573                        27.226                   0.272                   0.000
+     Mine A all [classQ90]          EXs sq=0.99   127573                         9.681                   0.053                   0.000
+     Mine A all [classQ90]         EXs sq=0.999   127573                         2.764                   0.000                   0.000
+        Mine A all [tau49]            EXb q=0.9   127573                        55.145                   0.067                   8.107
+        Mine A all [tau49]           EXb q=0.95   127573                        38.793                   0.038                   4.452
+        Mine A all [tau49]           EXb q=0.99   127573                        12.391                   0.021                   0.983
+        Mine A all [tau49]          EXb q=0.999   127573                         1.467                   0.002                   0.096
+        Mine A all [tau49]            EXe q=0.9   127573                        53.464                   0.067                   8.107
+        Mine A all [tau49]           EXe q=0.95   127573                        37.073                   0.038                   4.452
+        Mine A all [tau49]           EXe q=0.99   127573                        11.355                   0.021                   0.983
+        Mine A all [tau49]          EXe q=0.999   127573                         1.275                   0.002                   0.096
+        Mine A all [tau49]    EXf q=0.9 sq=0.95   127573                        59.032                   0.035                  15.090
+        Mine A all [tau49]    EXf q=0.9 sq=0.99   127573                        55.796                   0.037                  10.452
+        Mine A all [tau49]   EXf q=0.9 sq=0.999   127573                        55.296                   0.049                   8.840
+        Mine A all [tau49]   EXf q=0.95 sq=0.95   127573                        46.863                   0.018                   8.428
+        Mine A all [tau49]   EXf q=0.95 sq=0.99   127573                        40.151                   0.019                   5.714
+        Mine A all [tau49]  EXf q=0.95 sq=0.999   127573                        39.139                   0.019                   4.867
+        Mine A all [tau49]   EXf q=0.99 sq=0.95   127573                        31.438                   0.016                   1.710
+        Mine A all [tau49]   EXf q=0.99 sq=0.99   127573                        17.287                   0.016                   1.159
+        Mine A all [tau49]  EXf q=0.99 sq=0.999   127573                        13.628                   0.015                   1.037
+        Mine A all [tau49]  EXf q=0.999 sq=0.95   127573                        27.387                   0.016                   0.114
+        Mine A all [tau49]  EXf q=0.999 sq=0.99   127573                        10.167                   0.016                   0.096
+        Mine A all [tau49] EXf q=0.999 sq=0.999   127573                         3.737                   0.013                   0.096
+        Mine A all [tau49]          EXs sq=0.95   127573                        27.226                   0.016                   0.000
+        Mine A all [tau49]          EXs sq=0.99   127573                         9.681                   0.016                   0.000
+        Mine A all [tau49]         EXs sq=0.999   127573                         2.764                   0.013                   0.000
+    Mine A test [classQ90]            EXb q=0.9    14533                        63.387                   0.296                   8.498
+    Mine A test [classQ90]           EXb q=0.95    14533                        49.171                   0.200                   4.872
+    Mine A test [classQ90]           EXb q=0.99    14533                        18.379                   0.124                   1.376
+    Mine A test [classQ90]          EXb q=0.999    14533                         2.973                   0.028                   0.117
+    Mine A test [classQ90]            EXe q=0.9    14533                        61.969                   0.296                   8.498
+    Mine A test [classQ90]           EXe q=0.95    14533                        47.719                   0.200                   4.872
+    Mine A test [classQ90]           EXe q=0.99    14533                        17.161                   0.124                   1.376
+    Mine A test [classQ90]          EXe q=0.999    14533                         2.766                   0.028                   0.117
+    Mine A test [classQ90]    EXf q=0.9 sq=0.95    14533                        68.479                   0.317                  19.783
+    Mine A test [classQ90]    EXf q=0.9 sq=0.99    14533                        64.605                   0.372                  11.849
+    Mine A test [classQ90]   EXf q=0.9 sq=0.999    14533                        63.807                   0.344                   9.503
+    Mine A test [classQ90]   EXf q=0.95 sq=0.95    14533                        59.403                   0.275                  11.037
+    Mine A test [classQ90]   EXf q=0.95 sq=0.99    14533                        51.221                   0.275                   6.757
+    Mine A test [classQ90]  EXf q=0.95 sq=0.999    14533                        49.763                   0.200                   5.422
+    Mine A test [classQ90]   EXf q=0.99 sq=0.95    14533                        48.373                   0.220                   2.814
+    Mine A test [classQ90]   EXf q=0.99 sq=0.99    14533                        28.074                   0.220                   1.672
+    Mine A test [classQ90]  EXf q=0.99 sq=0.999    14533                        21.028                   0.124                   1.404
+    Mine A test [classQ90]  EXf q=0.999 sq=0.95    14533                        46.880                   0.124                   0.117
+    Mine A test [classQ90]  EXf q=0.999 sq=0.99    14533                        22.487                   0.124                   0.117
+    Mine A test [classQ90] EXf q=0.999 sq=0.999    14533                         9.441                   0.028                   0.117
+    Mine A test [classQ90]          EXs sq=0.95    14533                        46.666                   0.124                   0.000
+    Mine A test [classQ90]          EXs sq=0.99    14533                        21.730                   0.124                   0.000
+    Mine A test [classQ90]         EXs sq=0.999    14533                         6.970                   0.000                   0.000
+       Mine A test [tau49]            EXb q=0.9    14533                        63.387                   0.014                   8.498
+       Mine A test [tau49]           EXb q=0.95    14533                        49.171                   0.000                   4.872
+       Mine A test [tau49]           EXb q=0.99    14533                        18.379                   0.000                   1.376
+       Mine A test [tau49]          EXb q=0.999    14533                         2.973                   0.000                   0.117
+       Mine A test [tau49]            EXe q=0.9    14533                        61.969                   0.014                   8.498
+       Mine A test [tau49]           EXe q=0.95    14533                        47.719                   0.000                   4.872
+       Mine A test [tau49]           EXe q=0.99    14533                        17.161                   0.000                   1.376
+       Mine A test [tau49]          EXe q=0.999    14533                         2.766                   0.000                   0.117
+       Mine A test [tau49]    EXf q=0.9 sq=0.95    14533                        68.479                   0.014                  19.783
+       Mine A test [tau49]    EXf q=0.9 sq=0.99    14533                        64.605                   0.014                  11.849
+       Mine A test [tau49]   EXf q=0.9 sq=0.999    14533                        63.807                   0.014                   9.503
+       Mine A test [tau49]   EXf q=0.95 sq=0.95    14533                        59.403                   0.000                  11.037
+       Mine A test [tau49]   EXf q=0.95 sq=0.99    14533                        51.221                   0.000                   6.757
+       Mine A test [tau49]  EXf q=0.95 sq=0.999    14533                        49.763                   0.000                   5.422
+       Mine A test [tau49]   EXf q=0.99 sq=0.95    14533                        48.373                   0.000                   2.814
+       Mine A test [tau49]   EXf q=0.99 sq=0.99    14533                        28.074                   0.000                   1.672
+       Mine A test [tau49]  EXf q=0.99 sq=0.999    14533                        21.028                   0.000                   1.404
+       Mine A test [tau49]  EXf q=0.999 sq=0.95    14533                        46.880                   0.000                   0.117
+       Mine A test [tau49]  EXf q=0.999 sq=0.99    14533                        22.487                   0.000                   0.117
+       Mine A test [tau49] EXf q=0.999 sq=0.999    14533                         9.441                   0.000                   0.117
+       Mine A test [tau49]          EXs sq=0.95    14533                        46.666                   0.000                   0.000
+       Mine A test [tau49]          EXs sq=0.99    14533                        21.730                   0.000                   0.000
+       Mine A test [tau49]         EXs sq=0.999    14533                         6.970                   0.000                   0.000
+   Mine A train [classQ90]            EXb q=0.9    91804                        53.202                   0.298                   8.165
+   Mine A train [classQ90]           EXb q=0.95    91804                        35.988                   0.184                   4.488
+   Mine A train [classQ90]           EXb q=0.99    91804                        10.868                   0.061                   0.953
+   Mine A train [classQ90]          EXb q=0.999    91804                         1.204                   0.000                   0.085
+   Mine A train [classQ90]            EXe q=0.9    91804                        51.400                   0.298                   8.165
+   Mine A train [classQ90]           EXe q=0.95    91804                        34.132                   0.184                   4.488
+   Mine A train [classQ90]           EXe q=0.99    91804                         9.849                   0.061                   0.953
+   Mine A train [classQ90]          EXe q=0.999    91804                         1.042                   0.000                   0.085
+   Mine A train [classQ90]    EXf q=0.9 sq=0.95    91804                        56.345                   0.405                  14.474
+   Mine A train [classQ90]    EXf q=0.9 sq=0.99    91804                        53.584                   0.252                  10.336
+   Mine A train [classQ90]   EXf q=0.9 sq=0.999    91804                        53.280                   0.259                   8.813
+   Mine A train [classQ90]   EXf q=0.95 sq=0.95    91804                        42.988                   0.292                   7.971
+   Mine A train [classQ90]   EXf q=0.95 sq=0.99    91804                        36.898                   0.152                   5.624
+   Mine A train [classQ90]  EXf q=0.95 sq=0.999    91804                        36.160                   0.155                   4.878
+   Mine A train [classQ90]   EXf q=0.99 sq=0.95    91804                        26.453                   0.260                   1.497
+   Mine A train [classQ90]   EXf q=0.99 sq=0.99    91804                        14.076                   0.065                   1.100
+   Mine A train [classQ90]  EXf q=0.99 sq=0.999    91804                        11.495                   0.037                   1.003
+   Mine A train [classQ90]  EXf q=0.999 sq=0.95    91804                        21.851                   0.244                   0.099
+   Mine A train [classQ90]  EXf q=0.999 sq=0.99    91804                         6.759                   0.034                   0.085
+   Mine A train [classQ90] EXf q=0.999 sq=0.999    91804                         2.264                   0.000                   0.085
+   Mine A train [classQ90]          EXs sq=0.95    91804                        21.665                   0.244                   0.000
+   Mine A train [classQ90]          EXs sq=0.99    91804                         6.300                   0.034                   0.000
+   Mine A train [classQ90]         EXs sq=0.999    91804                         1.493                   0.000                   0.000
+      Mine A train [tau49]            EXb q=0.9    91804                        53.202                   0.065                   8.165
+      Mine A train [tau49]           EXb q=0.95    91804                        35.988                   0.030                   4.488
+      Mine A train [tau49]           EXb q=0.99    91804                        10.868                   0.013                   0.953
+      Mine A train [tau49]          EXb q=0.999    91804                         1.204                   0.000                   0.085
+      Mine A train [tau49]            EXe q=0.9    91804                        51.400                   0.065                   8.165
+      Mine A train [tau49]           EXe q=0.95    91804                        34.132                   0.030                   4.488
+      Mine A train [tau49]           EXe q=0.99    91804                         9.849                   0.013                   0.953
+      Mine A train [tau49]          EXe q=0.999    91804                         1.042                   0.000                   0.085
+      Mine A train [tau49]    EXf q=0.9 sq=0.95    91804                        56.345                   0.021                  14.474
+      Mine A train [tau49]    EXf q=0.9 sq=0.99    91804                        53.584                   0.023                  10.336
+      Mine A train [tau49]   EXf q=0.9 sq=0.999    91804                        53.280                   0.039                   8.813
+      Mine A train [tau49]   EXf q=0.95 sq=0.95    91804                        42.988                   0.003                   7.971
+      Mine A train [tau49]   EXf q=0.95 sq=0.99    91804                        36.898                   0.004                   5.624
+      Mine A train [tau49]  EXf q=0.95 sq=0.999    91804                        36.160                   0.004                   4.878
+      Mine A train [tau49]   EXf q=0.99 sq=0.95    91804                        26.453                   0.000                   1.497
+      Mine A train [tau49]   EXf q=0.99 sq=0.99    91804                        14.076                   0.000                   1.100
+      Mine A train [tau49]  EXf q=0.99 sq=0.999    91804                        11.495                   0.000                   1.003
+      Mine A train [tau49]  EXf q=0.999 sq=0.95    91804                        21.851                   0.000                   0.099
+      Mine A train [tau49]  EXf q=0.999 sq=0.99    91804                         6.759                   0.000                   0.085
+      Mine A train [tau49] EXf q=0.999 sq=0.999    91804                         2.264                   0.000                   0.085
+      Mine A train [tau49]          EXs sq=0.95    91804                        21.665                   0.000                   0.000
+      Mine A train [tau49]          EXs sq=0.99    91804                         6.300                   0.000                   0.000
+      Mine A train [tau49]         EXs sq=0.999    91804                         1.493                   0.000                   0.000
+                Mine B all            EXb q=0.9    25756                        43.085                   1.483                   7.303
+                Mine B all           EXb q=0.95    25756                        27.636                   0.749                   3.789
+                Mine B all           EXb q=0.99    25756                         7.509                   0.171                   0.808
+                Mine B all          EXb q=0.999    25756                         1.332                   0.008                   0.105
+                Mine B all            EXe q=0.9    25756                        42.724                   1.483                   7.303
+                Mine B all           EXe q=0.95    25756                        27.364                   0.749                   3.789
+                Mine B all           EXe q=0.99    25756                         7.125                   0.171                   0.808
+                Mine B all          EXe q=0.999    25756                         1.173                   0.008                   0.105
+          Mine B first 70%            EXb q=0.9    18407                        47.623                   1.233                   8.540
+          Mine B first 70%           EXb q=0.95    18407                        30.809                   0.766                   4.411
+          Mine B first 70%           EXb q=0.99    18407                         8.676                   0.147                   0.864
+          Mine B first 70%          EXb q=0.999    18407                         1.407                   0.011                   0.081
+          Mine B first 70%            EXe q=0.9    18407                        47.237                   1.233                   8.540
+          Mine B first 70%           EXe q=0.95    18407                        30.461                   0.766                   4.411
+          Mine B first 70%           EXe q=0.99    18407                         8.366                   0.147                   0.864
+          Mine B first 70%          EXe q=0.999    18407                         1.244                   0.011                   0.081
+           Mine B last 30%            EXb q=0.9     6380                        28.480                   1.034                   3.903
+           Mine B last 30%           EXb q=0.95     6380                        17.226                   0.596                   2.194
+           Mine B last 30%           EXb q=0.99     6380                         4.279                   0.078                   0.674
+           Mine B last 30%          EXb q=0.999     6380                         0.784                   0.000                   0.188
+           Mine B last 30%            EXe q=0.9     6380                        28.260                   1.034                   3.903
+           Mine B last 30%           EXe q=0.95     6380                        17.132                   0.596                   2.194
+           Mine B last 30%           EXe q=0.99     6380                         3.652                   0.078                   0.674
+           Mine B last 30%          EXe q=0.999     6380                         0.611                   0.000                   0.188
+
+Share of masked hours where spatial evidence alone decides the side of the threshold:
+                     scope                      group  outage_hours  spatially_decided_hours  spatially_decided_pct
+     Mine A all [classQ90]       Mine A hourly (loc4)        854369                   247137                   28.9
+     Mine A all [classQ90] Mine A sub-hourly (loc1-3)        257748                    84860                   32.9
+        Mine A all [tau49]       Mine A hourly (loc4)        854369                   431264                   50.5
+        Mine A all [tau49] Mine A sub-hourly (loc1-3)        257748                    84100                   32.6
+    Mine A test [classQ90]       Mine A hourly (loc4)        113102                    27794                   24.6
+    Mine A test [classQ90] Mine A sub-hourly (loc1-3)         13400                      721                    5.4
+       Mine A test [tau49]       Mine A hourly (loc4)        113102                    56403                   49.9
+       Mine A test [tau49] Mine A sub-hourly (loc1-3)         13400                      721                    5.4
+   Mine A train [classQ90]       Mine A hourly (loc4)        614183                   193548                   31.5
+   Mine A train [classQ90] Mine A sub-hourly (loc1-3)        183275                    67955                   37.1
+      Mine A train [tau49]       Mine A hourly (loc4)        614183                   320132                   52.1
+      Mine A train [tau49] Mine A sub-hourly (loc1-3)        183275                    67206                   36.7
+                Mine B all                     Mine B        221062                        0                    0.0
+          Mine B first 70%                     Mine B        158031                        0                    0.0
+           Mine B last 30%                     Mine B         54858                        0                    0.0
+
+Mine A test [tau49]: full ablation (per outage window, outage + 12 h)
+                   policy  windows  wrong_h  wrong_lo  wrong_hi  unknown_h  post_unknown_h  first_wrong_pct  withheld_alert_h  bound_violation_pct
+                 D2 timer    14533   0.0782    0.0160    0.2046      0.000           0.000             0.82             0.000                0.000
+                  D4 hold    14533   0.0399    0.0088    0.0947      3.883           0.000             0.72             0.018                0.000
+   D4C contradiction-only    14533   0.0281    0.0041    0.0681      3.900           0.016             0.28             0.024                0.000
+           D4R re-confirm    14533   0.0257    0.0048    0.0692      4.955           1.071             0.19             0.027                0.000
+                 EX exact    14533   0.0000    0.0000    0.0000      8.496           1.706             0.00             0.049                0.000
+                EXb q=0.9    14533   0.0001    0.0000    0.0006      1.847           0.317             0.00             0.049                8.498
+               EXb q=0.95    14533   0.0000    0.0000    0.0000      2.699           0.432             0.00             0.049                4.872
+               EXb q=0.99    14533   0.0000    0.0000    0.0000      4.622           0.727             0.00             0.049                1.376
+              EXb q=0.999    14533   0.0000    0.0000    0.0000      7.176           1.292             0.00             0.049                0.117
+                EXe q=0.9    14533   0.0001    0.0000    0.0005      1.847           0.317             0.00             0.049                8.498
+               EXe q=0.95    14533   0.0000    0.0000    0.0000      2.699           0.432             0.00             0.049                4.872
+               EXe q=0.99    14533   0.0000    0.0000    0.0000      4.622           0.727             0.00             0.049                1.376
+              EXe q=0.999    14533   0.0000    0.0000    0.0000      7.176           1.292             0.00             0.049                0.117
+        EXf q=0.9 sq=0.95    14533   0.0001    0.0000    0.0006      0.756           0.149             0.00             0.049               19.783
+        EXf q=0.9 sq=0.99    14533   0.0001    0.0000    0.0005      0.877           0.162             0.00             0.049               11.849
+       EXf q=0.9 sq=0.999    14533   0.0001    0.0000    0.0005      1.400           0.237             0.00             0.049                9.503
+       EXf q=0.95 sq=0.95    14533   0.0000    0.0000    0.0000      0.720           0.148             0.00             0.049               11.037
+       EXf q=0.95 sq=0.99    14533   0.0000    0.0000    0.0000      1.003           0.189             0.00             0.049                6.757
+      EXf q=0.95 sq=0.999    14533   0.0000    0.0000    0.0000      1.909           0.311             0.00             0.049                5.422
+       EXf q=0.99 sq=0.95    14533   0.0000    0.0000    0.0000      0.694           0.148             0.00             0.049                2.814
+       EXf q=0.99 sq=0.99    14533   0.0000    0.0000    0.0000      1.208           0.232             0.00             0.049                1.672
+      EXf q=0.99 sq=0.999    14533   0.0000    0.0000    0.0000      3.017           0.503             0.00             0.049                1.404
+      EXf q=0.999 sq=0.95    14533   0.0000    0.0000    0.0000      0.690           0.147             0.00             0.049                0.117
+      EXf q=0.999 sq=0.99    14533   0.0000    0.0000    0.0000      1.282           0.250             0.00             0.049                0.117
+     EXf q=0.999 sq=0.999    14533   0.0000    0.0000    0.0000      4.064           0.765             0.00             0.049                0.117
+              EXs sq=0.95    14533   0.0000    0.0000    0.0000      0.691           0.147             0.00             0.049                0.000
+              EXs sq=0.99    14533   0.0000    0.0000    0.0000      1.290           0.251             0.00             0.049                0.000
+             EXs sq=0.999    14533   0.0000    0.0000    0.0000      4.382           0.854             0.00             0.049                0.000
+
+Mine A test [classQ90]: full ablation (per outage window, outage + 12 h)
+                   policy  windows  wrong_h  wrong_lo  wrong_hi  unknown_h  post_unknown_h  first_wrong_pct  withheld_alert_h  bound_violation_pct
+                 D2 timer    14533   0.1841    0.0855    0.3258      0.000           0.000             1.80             0.000                0.000
+                  D4 hold    14533   0.1017    0.0511    0.1684      3.883           0.000             1.56             0.042                0.000
+   D4C contradiction-only    14533   0.0800    0.0404    0.1389      3.926           0.042             0.76             0.054                0.000
+           D4R re-confirm    14533   0.0756    0.0322    0.1395      4.988           1.105             0.50             0.058                0.000
+                 EX exact    14533   0.0000    0.0000    0.0000      8.589           1.770             0.00             0.111                0.000
+                EXb q=0.9    14533   0.0092    0.0016    0.0200      3.599           0.629             0.09             0.102                8.498
+               EXb q=0.95    14533   0.0071    0.0000    0.0156      4.566           0.773             0.06             0.104                4.872
+               EXb q=0.99    14533   0.0035    0.0000    0.0102      6.503           1.163             0.03             0.108                1.376
+              EXb q=0.999    14533   0.0003    0.0000    0.0008      8.259           1.645             0.00             0.111                0.117
+                EXe q=0.9    14533   0.0092    0.0017    0.0199      3.599           0.629             0.09             0.102                8.498
+               EXe q=0.95    14533   0.0071    0.0000    0.0168      4.566           0.773             0.06             0.104                4.872
+               EXe q=0.99    14533   0.0035    0.0000    0.0104      6.503           1.163             0.03             0.108                1.376
+              EXe q=0.999    14533   0.0003    0.0000    0.0008      8.259           1.645             0.00             0.111                0.117
+        EXf q=0.9 sq=0.95    14533   0.0096    0.0015    0.0169      1.246           0.240             0.10             0.102               19.783
+        EXf q=0.9 sq=0.99    14533   0.0114    0.0018    0.0227      1.991           0.365             0.12             0.100               11.849
+       EXf q=0.9 sq=0.999    14533   0.0094    0.0016    0.0193      3.092           0.538             0.10             0.102                9.503
+       EXf q=0.95 sq=0.95    14533   0.0094    0.0000    0.0186      1.300           0.260             0.10             0.102               11.037
+       EXf q=0.95 sq=0.99    14533   0.0094    0.0000    0.0188      2.363           0.438             0.10             0.102                6.757
+      EXf q=0.95 sq=0.999    14533   0.0071    0.0000    0.0147      3.853           0.659             0.06             0.104                5.422
+       EXf q=0.99 sq=0.95    14533   0.0069    0.0000    0.0155      1.359           0.283             0.07             0.104                2.814
+       EXf q=0.99 sq=0.99    14533   0.0069    0.0000    0.0146      2.910           0.578             0.07             0.104                1.672
+      EXf q=0.99 sq=0.999    14533   0.0035    0.0000    0.0113      5.339           0.985             0.03             0.108                1.404
+      EXf q=0.999 sq=0.95    14533   0.0037    0.0000    0.0108      1.377           0.288             0.04             0.108                0.117
+      EXf q=0.999 sq=0.99    14533   0.0037    0.0000    0.0106      3.090           0.625             0.04             0.108                0.117
+     EXf q=0.999 sq=0.999    14533   0.0003    0.0000    0.0008      6.372           1.278             0.00             0.111                0.117
+              EXs sq=0.95    14533   0.0037    0.0000    0.0105      1.377           0.288             0.04             0.108                0.000
+              EXs sq=0.99    14533   0.0037    0.0000    0.0108      3.099           0.627             0.04             0.108                0.000
+             EXs sq=0.999    14533   0.0000    0.0000    0.0000      6.497           1.319             0.00             0.111                0.000
+
+Mine B last 30%: full ablation (per outage window, outage + 12 h)
+                   policy  windows  wrong_h  wrong_lo  wrong_hi  unknown_h  post_unknown_h  first_wrong_pct  withheld_alert_h  bound_violation_pct
+                 D2 timer     6380   0.4859       0.0    1.1579      0.000           0.000             4.97             0.000                0.000
+                  D4 hold     6380   0.2431       0.0    0.5822      3.798           0.000             4.55             0.173                0.000
+   D4C contradiction-only     6380   0.1790       0.0    0.4510      3.876           0.078             1.88             0.207                0.000
+           D4R re-confirm     6380   0.1694       0.0    0.4742      4.872           1.074             1.36             0.229                0.000
+                 EX exact     6380   0.0000       0.0    0.0000      8.434           1.733             0.00             0.398                0.000
+                EXb q=0.9     6380   0.0229       0.0    0.0571      3.547           0.534             0.22             0.355                3.903
+               EXb q=0.95     6380   0.0122       0.0    0.0350      4.665           0.694             0.13             0.378                2.194
+               EXb q=0.99     6380   0.0024       0.0    0.0073      6.340           0.972             0.02             0.396                0.674
+              EXb q=0.999     6380   0.0000       0.0    0.0000      7.471           1.293             0.00             0.398                0.188
+                EXe q=0.9     6380   0.0229       0.0    0.0588      3.547           0.534             0.22             0.355                3.903
+               EXe q=0.95     6380   0.0122       0.0    0.0338      4.665           0.694             0.13             0.378                2.194
+               EXe q=0.99     6380   0.0024       0.0    0.0072      6.340           0.972             0.02             0.396                0.674
+              EXe q=0.999     6380   0.0000       0.0    0.0000      7.471           1.293             0.00             0.398                0.188
+
+Operator burden on the recorded series (real gaps) ... (935 s)
+                                   scope                 policy  hours  unknown_pct_all_hours  unknown_pct_while_data_present
+            Mine A hourly (loc4) [tau49]                D4 hold  78355                   6.81                            0.00
+            Mine A hourly (loc4) [tau49] D4C contradiction-only  78355                   6.92                            0.10
+            Mine A hourly (loc4) [tau49]         D4R re-confirm  78355                   9.27                            2.07
+            Mine A hourly (loc4) [tau49]               EX exact  78355                  14.78                            2.89
+            Mine A hourly (loc4) [tau49]              EXb q=0.9  78355                   4.77                            0.94
+            Mine A hourly (loc4) [tau49]     EXf q=0.99 sq=0.95  78355                   3.26                            0.67
+            Mine A hourly (loc4) [tau49]    EXf q=0.999 sq=0.99  78355                   4.71                            1.03
+      Mine A sub-hourly (loc1-3) [tau49]                D4 hold  20945                   3.58                            0.00
+      Mine A sub-hourly (loc1-3) [tau49] D4C contradiction-only  20945                   3.69                            0.08
+      Mine A sub-hourly (loc1-3) [tau49]         D4R re-confirm  20945                   5.00                            1.31
+      Mine A sub-hourly (loc1-3) [tau49]               EX exact  20945                   8.18                            1.67
+      Mine A sub-hourly (loc1-3) [tau49]              EXb q=0.9  20945                   2.49                            0.50
+      Mine A sub-hourly (loc1-3) [tau49]     EXf q=0.99 sq=0.95  20945                   2.04                            0.44
+      Mine A sub-hourly (loc1-3) [tau49]    EXf q=0.999 sq=0.99  20945                   3.83                            0.80
+         Mine A hourly (loc4) [classQ90]                D4 hold  78355                   6.81                            0.00
+         Mine A hourly (loc4) [classQ90] D4C contradiction-only  78355                   7.42                            0.50
+         Mine A hourly (loc4) [classQ90]         D4R re-confirm  78355                   9.58                            2.34
+         Mine A hourly (loc4) [classQ90]               EX exact  78355                  15.43                            3.42
+         Mine A hourly (loc4) [classQ90]              EXb q=0.9  78355                   7.65                            1.86
+         Mine A hourly (loc4) [classQ90]     EXf q=0.99 sq=0.95  78355                   5.79                            1.58
+         Mine A hourly (loc4) [classQ90]    EXf q=0.999 sq=0.99  78355                   7.45                            2.03
+   Mine A sub-hourly (loc1-3) [classQ90]                D4 hold  20945                   3.58                            0.00
+   Mine A sub-hourly (loc1-3) [classQ90] D4C contradiction-only  20945                   3.69                            0.08
+   Mine A sub-hourly (loc1-3) [classQ90]         D4R re-confirm  20945                   4.99                            1.29
+   Mine A sub-hourly (loc1-3) [classQ90]               EX exact  20945                   8.18                            1.66
+   Mine A sub-hourly (loc1-3) [classQ90]              EXb q=0.9  20945                   2.44                            0.47
+   Mine A sub-hourly (loc1-3) [classQ90]     EXf q=0.99 sq=0.95  20945                   2.00                            0.43
+   Mine A sub-hourly (loc1-3) [classQ90]    EXf q=0.999 sq=0.99  20945                   3.81                            0.79
+                                  Mine B                D4 hold  17544                   2.18                            0.00
+                                  Mine B D4C contradiction-only  17544                   2.18                            0.00
+                                  Mine B         D4R re-confirm  17544                   2.27                            0.06
+                                  Mine B               EX exact  17544                   2.71                            0.28
+                                  Mine B              EXb q=0.9  17544                   2.49                            0.17

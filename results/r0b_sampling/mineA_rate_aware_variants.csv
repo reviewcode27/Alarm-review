@@ -1,0 +1,4 @@
+variant,segments,entities,hourly_positions,valid_pm25_hours,interior_gaps,gaps_over_6h,gap_len_median,gap_len_p90
+A  current loader (>=1 reading),109,50,99300,85715,1668,907,8.0,15.0
+"D  rate-aware, >= 50% of expected readings",104,49,94125,80760,1627,883,8.0,15.0
+"D  rate-aware, >= 75% of expected readings",105,49,94071,80655,1626,884,8.0,16.0

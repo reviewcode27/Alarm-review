@@ -1,0 +1,6 @@
+variant,segments,entities,hourly_positions,valid_pm25_hours,interior_gaps,gaps_over_6h,gap_len_median,gap_len_p90
+"A  current loader (all rows, >=1 reading)",109,50,99300,85715,1668,907,8.0,15.0
+"B  QC-excluded rows dropped, >=1 readings/h",109,50,99300,85715,1668,907,8.0,15.0
+"C  QC-excluded rows dropped, >=15 readings/h",12,9,3167,2700,139,19,2.0,8.200000000000003
+"C  QC-excluded rows dropped, >=30 readings/h",10,8,2199,2134,12,3,4.0,11.500000000000002
+"C  QC-excluded rows dropped, >=45 readings/h",10,8,2196,2126,12,3,4.0,12.400000000000002

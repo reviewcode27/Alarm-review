@@ -1,0 +1,29 @@
+scope,policy,windows,stale_pct,contradicting_windows,wrong_h,unknown_h,falsified_windows_pct
+Mine A test [classQ90],D2 timer,14533,47.5,421,0.1841,0.0,0.0
+Mine A test [classQ90],D4C contradiction-only,14533,11.6,421,0.08,3.93,0.0
+Mine A test [classQ90],D4R re-confirm,14533,11.6,421,0.0756,4.99,0.0
+Mine A test [classQ90],EX,14533,0.0,421,0.0,8.59,0.0
+Mine A test [classQ90],EX-u,14533,0.0,421,0.0,8.67,0.0
+Mine A test [classQ90],KF mean + alert,14533,32.8,421,0.223,0.0,0.0
+Mine A test [classQ90],LOCF + alert,14533,29.2,421,0.3044,0.0,0.0
+Mine A test [classQ90],Linear interp + alert (hindsight),14533,24.2,421,0.1301,0.0,0.0
+Mine A test [classQ90],Observer-Empirical,14533,0.2,421,0.0037,3.09,0.12
+Mine A test [classQ90],Observer-Empirical (v3),14533,0.2,421,0.0037,3.09,0.0
+Mine A test [classQ90],Observer-Empirical-u,14533,0.2,421,0.0037,3.13,0.12
+Mine A test [classQ90],Observer-KF,14533,0.7,421,0.0054,4.16,0.0
+Mine A test [classQ90],Observer-KF-u,14533,0.7,421,0.0054,4.21,0.0
+Mine A test [classQ90],Reference (uninterrupted),14533,0.0,421,0.0,0.0,0.0
+Mine B last 30%,D2 timer,8174,68.6,385,0.3884,0.0,0.0
+Mine B last 30%,D4C contradiction-only,8174,20.5,385,0.1402,3.91,0.0
+Mine B last 30%,D4R re-confirm,8174,20.5,385,0.1322,4.92,0.0
+Mine B last 30%,EX,8174,0.0,385,0.0,8.5,0.0
+Mine B last 30%,EX-u,8174,0.0,385,0.0,8.58,0.0
+Mine B last 30%,KF mean + alert,8174,52.5,385,0.4195,0.0,0.0
+Mine B last 30%,LOCF + alert,8174,52.5,385,0.4195,0.0,0.0
+Mine B last 30%,Linear interp + alert (hindsight),8174,20.5,385,0.2559,0.0,0.0
+Mine B last 30%,Observer-Empirical,8174,2.6,385,0.0146,3.7,5.13
+Mine B last 30%,Observer-Empirical (v3),8174,2.6,385,0.0182,3.66,0.0
+Mine B last 30%,Observer-Empirical-u,8174,2.6,385,0.0147,3.73,6.57
+Mine B last 30%,Observer-KF,8174,4.4,385,0.0283,2.95,0.0
+Mine B last 30%,Observer-KF-u,8174,4.4,385,0.0283,2.98,0.0
+Mine B last 30%,Reference (uninterrupted),8174,0.0,385,0.0,0.0,0.0

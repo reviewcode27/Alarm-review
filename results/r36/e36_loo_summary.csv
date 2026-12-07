@@ -1,0 +1,27 @@
+scope,policy,clusters,risk_min,risk_median,risk_max,coverage_min,coverage_max,removing_this_lowers_risk_most
+Mine A test [classQ90],Fusion AND q=0.9,17,0.01151,0.03052,0.03407,88.75693,90.43673,loc4_SP4
+Mine A test [classQ90],Fusion OR q=0.9,17,0.03434,0.06104,0.06735,94.72786,95.63534,loc4_SP10
+Mine A test [classQ90],Observer | KF q=0.9,17,0.01019,0.03303,0.03668,78.87955,80.43426,loc4_SP10
+Mine A test [classQ90],Observer | KF-W q=0.9,17,0.0,0.01425,0.01576,69.08303,70.24829,loc4_SP10
+Mine A test [classQ90],Observer | SAITS q=0.9,17,0.01373,0.03146,0.03504,94.09843,95.03051,loc4_SP4
+Mine A test [classQ90],Observer | SAITS-W q=0.9,17,0.0,0.0025,0.00275,81.34426,82.76501,loc4_SP4
+Mine A test [classQ90],Ours q=0.999 sq=0.99,17,0.0,0.02181,0.02397,83.63019,86.27842,loc4_SP4
+Mine A test [classQ90],Point | KF,17,1.01326,1.06965,1.20212,100.0,100.0,loc4_SP4
+Mine A test [classQ90],Point | SAITS,17,0.28183,0.37882,0.41431,100.0,100.0,loc4_SP10
+Mine A test [classQ90],Reconfirm | KF q=0.9,17,0.00798,0.02917,0.03256,72.89971,74.81574,loc4_SP10
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,17,0.0,0.01605,0.01772,61.13811,62.50954,loc4_SP10
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,17,0.00339,0.01086,0.01214,89.36633,90.72232,loc4_SP4
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,17,0.0,0.0,0.0,72.98688,74.6735,loc1_SP12
+Mine B last 30%,Fusion AND q=0.9,32,0.00811,0.01631,0.01658,74.86521,75.59673,B-w97
+Mine B last 30%,Fusion OR q=0.9,32,0.08641,0.12403,0.12711,84.91016,85.8008,B-w97
+Mine B last 30%,Observer | KF q=0.9,32,0.07413,0.10717,0.10991,78.46635,79.30397,B-w97
+Mine B last 30%,Observer | KF-W q=0.9,32,0.0485,0.08554,0.08694,71.3683,71.95711,B-w97
+Mine B last 30%,Observer | SAITS q=0.9,32,0.0234,0.03514,0.03582,77.82257,78.5892,B-w99
+Mine B last 30%,Observer | SAITS-W q=0.9,32,0.0,0.0,0.0,65.33495,65.76059,B-w100
+Mine B last 30%,Ours q=0.9,32,0.07105,0.11013,0.11303,81.79263,82.80832,B-w97
+Mine B last 30%,Point | KF,32,1.69509,2.07537,2.12755,100.0,100.0,B-w100
+Mine B last 30%,Point | SAITS,32,1.19506,1.51673,1.55487,100.0,100.0,B-w97
+Mine B last 30%,Reconfirm | KF q=0.9,32,0.06357,0.1,0.10224,72.22019,73.19195,B-w97
+Mine B last 30%,Reconfirm | KF-W q=0.9,32,0.04937,0.09083,0.09239,63.79932,64.48307,B-w97
+Mine B last 30%,Reconfirm | SAITS q=0.9,32,0.00614,0.01476,0.01506,69.9361,70.75528,B-w100
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,32,0.0,0.0,0.0,57.59039,58.07982,B-w100

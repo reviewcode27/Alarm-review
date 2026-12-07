@@ -1,0 +1,47 @@
+check,passed,value
+"V: V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence (k=2)",True,
+"V: V2 reachable (h,up,down) states (count in note; bound 2(2k+1)) (k=2)",True,
+V: V3 EX sound: definite => equals the uninterrupted alarm (k=2),True,
+V: V4 per-hour evidence: observer definite <=> every consistent sequence agrees (k=2),True,
+V: V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0) (k=2),True,
+V: V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states (k=2),True,
+V: V6a L >= k free hours: EX definite exactly from the first run of k equal readings (k=2),True,
+"V: V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k (k=2)",True,
+"V: V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence (k=3)",True,
+"V: V2 reachable (h,up,down) states (count in note; bound 2(2k+1)) (k=3)",True,
+V: V3 EX sound: definite => equals the uninterrupted alarm (k=3),True,
+V: V4 per-hour evidence: observer definite <=> every consistent sequence agrees (k=3),True,
+V: V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0) (k=3),True,
+V: V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states (k=3),True,
+V: V6a L >= k free hours: EX definite exactly from the first run of k equal readings (k=3),True,
+"V: V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k (k=3)",True,
+"V: V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence (k=4)",True,
+"V: V2 reachable (h,up,down) states (count in note; bound 2(2k+1)) (k=4)",True,
+V: V3 EX sound: definite => equals the uninterrupted alarm (k=4),True,
+V: V4 per-hour evidence: observer definite <=> every consistent sequence agrees (k=4),True,
+V: V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0) (k=4),True,
+V: V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states (k=4),True,
+V: V6a L >= k free hours: EX definite exactly from the first run of k equal readings (k=4),True,
+"V: V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k (k=4)",True,
+"V: V7 contradictory evidence: empty set flagged, falls back to EX, never contradicts EX (k=3)",True,
+oracle O1_cases,True,8000.0
+oracle O1_mismatch_hours,True,0.0
+oracle O2_cases,True,2762.0
+oracle O2_wrong_hours,True,0.0
+oracle O3_cases,True,4778.0
+oracle O3_wrong_hours,True,0.0
+oracle O3_integrity,True,0.0
+oracle O4_cases,True,2389.0
+oracle O4_mismatch_hours,True,0.0
+oracle O4_v3_equal,True,0.0
+R1 missing-candidate-missing-candidate-trusted,True,
+R2 consecutive rejected candidates,True,
+R3 readings within tolerance across the threshold,True,
+R4 latch persists across a rejected candidate,True,
+R5 unexplained confirmed return -> exact observer,True,
+R6 loosely confirmed return never narrows the set,True,
+R7 Round 4 code is r4 v1.4,True,
+"planted error detected: double advancement, no-evidence branch",True,
+"planted error detected: double advancement, evidence branch",True,
+planted error detected: rejected candidate treated as trusted,True,
+planted error detected: confirmation ignores the tolerance,True,

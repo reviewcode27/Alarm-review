@@ -1,0 +1,85 @@
+selected_on,family,selected,evaluated_on,policy,wrong_h,wrong_lo,wrong_hi,unknown_h,first_wrong_pct
+Mine A train [tau49],EXe,EXe q=0.95,Mine A train [tau49],D4C contradiction-only,0.0699,0.0437,0.1217,3.909,0.66
+Mine A train [tau49],EXe,EXe q=0.95,Mine A train [tau49],D4R re-confirm,0.0669,0.0406,0.1099,4.945,0.51
+Mine A train [tau49],EXe,EXe q=0.95,Mine A train [tau49],EXe q=0.95,0.0021,0.0,0.0055,2.508,0.02
+Mine A train [tau49],EXe,EXe q=0.95,Mine A test [tau49],D4C contradiction-only,0.0281,0.0041,0.0681,3.9,0.28
+Mine A train [tau49],EXe,EXe q=0.95,Mine A test [tau49],D4R re-confirm,0.0257,0.0048,0.0692,4.955,0.19
+Mine A train [tau49],EXe,EXe q=0.95,Mine A test [tau49],EXe q=0.95,0.0,0.0,0.0,2.564,0.0
+Mine A train [tau49],EXe,EXe q=0.95,Mine A all [tau49],D4C contradiction-only,0.0673,0.0387,0.1116,3.932,0.67
+Mine A train [tau49],EXe,EXe q=0.95,Mine A all [tau49],D4R re-confirm,0.0641,0.04,0.1122,4.975,0.51
+Mine A train [tau49],EXe,EXe q=0.95,Mine A all [tau49],EXe q=0.95,0.002,0.0,0.0054,2.613,0.02
+Mine A train [tau49],EXb,EXb q=0.95,Mine A train [tau49],D4C contradiction-only,0.0699,0.0437,0.1217,3.909,0.66
+Mine A train [tau49],EXb,EXb q=0.95,Mine A train [tau49],D4R re-confirm,0.0669,0.0406,0.1099,4.945,0.51
+Mine A train [tau49],EXb,EXb q=0.95,Mine A train [tau49],EXb q=0.95,0.0021,0.0001,0.0053,2.42,0.03
+Mine A train [tau49],EXb,EXb q=0.95,Mine A test [tau49],D4C contradiction-only,0.0281,0.0041,0.0681,3.9,0.28
+Mine A train [tau49],EXb,EXb q=0.95,Mine A test [tau49],D4R re-confirm,0.0257,0.0048,0.0692,4.955,0.19
+Mine A train [tau49],EXb,EXb q=0.95,Mine A test [tau49],EXb q=0.95,0.0002,0.0,0.0006,2.472,0.01
+Mine A train [tau49],EXb,EXb q=0.95,Mine A all [tau49],D4C contradiction-only,0.0673,0.0387,0.1116,3.932,0.67
+Mine A train [tau49],EXb,EXb q=0.95,Mine A all [tau49],D4R re-confirm,0.0641,0.04,0.1122,4.975,0.51
+Mine A train [tau49],EXb,EXb q=0.95,Mine A all [tau49],EXb q=0.95,0.002,0.0001,0.0049,2.524,0.03
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A train [tau49],D4C contradiction-only,0.0699,0.0437,0.1217,3.909,0.66
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A train [tau49],D4R re-confirm,0.0669,0.0406,0.1099,4.945,0.51
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A train [tau49],EXs sq=0.95,0.0,0.0,0.0,0.913,0.0
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A test [tau49],D4C contradiction-only,0.0281,0.0041,0.0681,3.9,0.28
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A test [tau49],D4R re-confirm,0.0257,0.0048,0.0692,4.955,0.19
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A test [tau49],EXs sq=0.95,0.0,0.0,0.0,0.691,0.0
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A all [tau49],D4C contradiction-only,0.0673,0.0387,0.1116,3.932,0.67
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A all [tau49],D4R re-confirm,0.0641,0.04,0.1122,4.975,0.51
+Mine A train [tau49],EXs,EXs sq=0.95,Mine A all [tau49],EXs sq=0.95,0.0005,0.0,0.0015,0.948,0.01
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A train [tau49],D4C contradiction-only,0.0699,0.0437,0.1217,3.909,0.66
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A train [tau49],D4R re-confirm,0.0669,0.0406,0.1099,4.945,0.51
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A train [tau49],EXf q=0.99 sq=0.95,0.0,0.0,0.0001,0.862,0.0
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A test [tau49],D4C contradiction-only,0.0281,0.0041,0.0681,3.9,0.28
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A test [tau49],D4R re-confirm,0.0257,0.0048,0.0692,4.955,0.19
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A test [tau49],EXf q=0.99 sq=0.95,0.0,0.0,0.0,0.694,0.0
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A all [tau49],D4C contradiction-only,0.0673,0.0387,0.1116,3.932,0.67
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A all [tau49],D4R re-confirm,0.0641,0.04,0.1122,4.975,0.51
+Mine A train [tau49],EXf,EXf q=0.99 sq=0.95,Mine A all [tau49],EXf q=0.99 sq=0.95,0.0005,0.0,0.0015,0.911,0.01
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A train [classQ90],D4C contradiction-only,0.1439,0.1052,0.2003,3.958,1.5
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A train [classQ90],D4R re-confirm,0.1355,0.0946,0.1851,4.982,1.11
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A train [classQ90],EXe q=0.95,0.0078,0.0039,0.0115,3.893,0.07
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A test [classQ90],D4C contradiction-only,0.08,0.0404,0.1389,3.926,0.76
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A test [classQ90],D4R re-confirm,0.0756,0.0322,0.1395,4.988,0.5
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A test [classQ90],EXe q=0.95,0.0073,0.0,0.0169,4.429,0.08
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A all [classQ90],D4C contradiction-only,0.1385,0.095,0.1984,3.978,1.47
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A all [classQ90],D4R re-confirm,0.1303,0.0918,0.1784,5.014,1.08
+Mine A train [classQ90],EXe,EXe q=0.95,Mine A all [classQ90],EXe q=0.95,0.0081,0.0039,0.0118,4.1,0.08
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A train [classQ90],D4C contradiction-only,0.1439,0.1052,0.2003,3.958,1.5
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A train [classQ90],D4R re-confirm,0.1355,0.0946,0.1851,4.982,1.11
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A train [classQ90],EXb q=0.95,0.0088,0.0044,0.0121,3.771,0.15
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A test [classQ90],D4C contradiction-only,0.08,0.0404,0.1389,3.926,0.76
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A test [classQ90],D4R re-confirm,0.0756,0.0322,0.1395,4.988,0.5
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A test [classQ90],EXb q=0.95,0.0083,0.0014,0.017,4.263,0.13
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A all [classQ90],D4C contradiction-only,0.1385,0.095,0.1984,3.978,1.47
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A all [classQ90],D4R re-confirm,0.1303,0.0918,0.1784,5.014,1.08
+Mine A train [classQ90],EXb,EXb q=0.95,Mine A all [classQ90],EXb q=0.95,0.009,0.0047,0.0133,3.97,0.15
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A train [classQ90],D4C contradiction-only,0.1439,0.1052,0.2003,3.958,1.5
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A train [classQ90],D4R re-confirm,0.1355,0.0946,0.1851,4.982,1.11
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A train [classQ90],EXs sq=0.99,0.0006,0.0,0.0015,2.879,0.01
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A test [classQ90],D4C contradiction-only,0.08,0.0404,0.1389,3.926,0.76
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A test [classQ90],D4R re-confirm,0.0756,0.0322,0.1395,4.988,0.5
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A test [classQ90],EXs sq=0.99,0.0037,0.0,0.0108,3.099,0.04
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A all [classQ90],D4C contradiction-only,0.1385,0.095,0.1984,3.978,1.47
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A all [classQ90],D4R re-confirm,0.1303,0.0918,0.1784,5.014,1.08
+Mine A train [classQ90],EXs,EXs sq=0.99,Mine A all [classQ90],EXs sq=0.99,0.0013,0.0002,0.0024,3.029,0.01
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A train [classQ90],D4C contradiction-only,0.1439,0.1052,0.2003,3.958,1.5
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A train [classQ90],D4R re-confirm,0.1355,0.0946,0.1851,4.982,1.11
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A train [classQ90],EXf q=0.999 sq=0.99,0.0006,0.0,0.0015,2.865,0.01
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A test [classQ90],D4C contradiction-only,0.08,0.0404,0.1389,3.926,0.76
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A test [classQ90],D4R re-confirm,0.0756,0.0322,0.1395,4.988,0.5
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A test [classQ90],EXf q=0.999 sq=0.99,0.0037,0.0,0.0106,3.088,0.04
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A all [classQ90],D4C contradiction-only,0.1385,0.095,0.1984,3.978,1.47
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A all [classQ90],D4R re-confirm,0.1303,0.0918,0.1784,5.014,1.08
+Mine A train [classQ90],EXf,EXf q=0.999 sq=0.99,Mine A all [classQ90],EXf q=0.999 sq=0.99,0.0017,0.0005,0.0028,3.014,0.02
+Mine B first 70%,EXe,EXe q=0.9,Mine B first 70%,D4C contradiction-only,0.301,0.1791,0.4263,3.937,3.37
+Mine B first 70%,EXe,EXe q=0.9,Mine B first 70%,D4R re-confirm,0.2852,0.1601,0.4195,4.885,2.56
+Mine B first 70%,EXe,EXe q=0.9,Mine B first 70%,EXe q=0.9,0.0393,0.019,0.0652,3.886,0.45
+Mine B first 70%,EXe,EXe q=0.9,Mine B last 30%,D4C contradiction-only,0.179,0.0,0.451,3.876,1.88
+Mine B first 70%,EXe,EXe q=0.9,Mine B last 30%,D4R re-confirm,0.1694,0.0,0.4742,4.872,1.36
+Mine B first 70%,EXe,EXe q=0.9,Mine B last 30%,EXe q=0.9,0.0237,0.0,0.0607,3.272,0.24
+Mine B first 70%,EXb,EXb q=0.9,Mine B first 70%,D4C contradiction-only,0.301,0.1791,0.4263,3.937,3.37
+Mine B first 70%,EXb,EXb q=0.9,Mine B first 70%,D4R re-confirm,0.2852,0.1601,0.4195,4.885,2.56
+Mine B first 70%,EXb,EXb q=0.9,Mine B first 70%,EXb q=0.9,0.0404,0.0191,0.0646,3.83,0.54
+Mine B first 70%,EXb,EXb q=0.9,Mine B last 30%,D4C contradiction-only,0.179,0.0,0.451,3.876,1.88
+Mine B first 70%,EXb,EXb q=0.9,Mine B last 30%,D4R re-confirm,0.1694,0.0,0.4742,4.872,1.36
+Mine B first 70%,EXb,EXb q=0.9,Mine B last 30%,EXb q=0.9,0.0243,0.0,0.0603,3.245,0.3

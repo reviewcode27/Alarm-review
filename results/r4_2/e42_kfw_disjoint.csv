@@ -1,0 +1,9 @@
+scope,q,windows,window_error_pct,boot_lo_pct,boot_hi_pct,traj_coverage_pct,coverage_pct,budget_pct
+Mine A test [classQ90],0.8,14533,0.055,0.0,0.172,76.03,73.6,20.0
+Mine A test [classQ90],0.9,14533,0.055,0.0,0.17,87.6,69.1,10.0
+Mine A test [classQ90],0.95,14533,0.055,0.0,0.171,93.17,65.9,5.0
+Mine A test [classQ90],0.99,14533,0.0,0.0,0.0,98.05,61.0,1.0
+Mine B last 30%,0.8,8174,0.575,0.173,1.082,85.97,77.8,20.0
+Mine B last 30%,0.9,8174,0.355,0.025,0.729,91.69,73.7,10.0
+Mine B last 30%,0.95,8174,0.33,0.0,0.711,94.38,70.4,5.0
+Mine B last 30%,0.99,8174,0.22,0.0,0.561,98.43,64.1,1.0

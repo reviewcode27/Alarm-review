@@ -1,0 +1,61 @@
+scope,gap_class,policy,gaps,hours,definite,unsupported,provably_wrong,unsupported_at_return,provably_wrong_at_return,unsupported_pct_of_definite,meaning_of_unsupported
+Mine A hourly (loc4) [classQ90],1-2 h,D4 hold,409,5528,5317,900,0,92,0,16.93,definite state with no evidence
+Mine A hourly (loc4) [classQ90],1-2 h,D4C contradiction-only,409,5528,5292,875,0,86,0,16.53,definite state with no evidence
+Mine A hourly (loc4) [classQ90],1-2 h,D4R re-confirm,409,5528,5199,782,0,67,0,15.04,definite state with no evidence
+Mine A hourly (loc4) [classQ90],1-2 h,Ours,409,5528,5029,612,0,43,0,12.17,CONDITIONAL (calibrated evidence)
+Mine A hourly (loc4) [classQ90],3-6 h,D4 hold,279,4509,4397,1695,0,279,0,38.55,definite state with no evidence
+Mine A hourly (loc4) [classQ90],3-6 h,D4C contradiction-only,279,4509,4380,1678,0,276,0,38.31,definite state with no evidence
+Mine A hourly (loc4) [classQ90],3-6 h,D4R re-confirm,279,4509,4268,1566,0,262,0,36.69,definite state with no evidence
+Mine A hourly (loc4) [classQ90],3-6 h,Ours,279,4509,3508,806,0,114,0,22.98,CONDITIONAL (calibrated evidence)
+Mine A hourly (loc4) [classQ90],>6 h,D4 hold,777,19241,13761,5900,0,777,0,42.87,definite state with no evidence
+Mine A hourly (loc4) [classQ90],>6 h,D4C contradiction-only,777,19241,13225,5364,0,641,0,40.56,definite state with no evidence
+Mine A hourly (loc4) [classQ90],>6 h,D4R re-confirm,777,19241,11415,3554,0,0,0,31.13,definite state with no evidence
+Mine A hourly (loc4) [classQ90],>6 h,Ours,777,19241,14010,6149,0,374,0,43.89,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [classQ90],1-2 h,D4 hold,40,539,538,27,0,5,0,5.02,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],1-2 h,D4C contradiction-only,40,539,538,27,0,5,0,5.02,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],1-2 h,D4R re-confirm,40,539,536,25,0,4,0,4.66,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],1-2 h,Ours,40,539,527,16,0,2,0,3.04,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [classQ90],3-6 h,D4 hold,33,511,506,159,0,33,0,31.42,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],3-6 h,D4C contradiction-only,33,511,506,159,0,33,0,31.42,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],3-6 h,D4R re-confirm,33,511,506,159,0,33,0,31.42,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],3-6 h,Ours,33,511,453,106,0,23,0,23.4,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [classQ90],>6 h,D4 hold,130,3075,2306,861,0,130,0,37.34,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],>6 h,D4C contradiction-only,130,3075,2277,832,0,121,0,36.54,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],>6 h,D4R re-confirm,130,3075,1986,541,0,0,0,27.24,definite state with no evidence
+Mine A sub-hourly (loc1-3) [classQ90],>6 h,Ours,130,3075,2301,856,0,59,0,37.2,CONDITIONAL (calibrated evidence)
+Mine A hourly (loc4) [tau49],1-2 h,D4 hold,409,5528,5317,656,0,58,0,12.34,definite state with no evidence
+Mine A hourly (loc4) [tau49],1-2 h,D4C contradiction-only,409,5528,5317,656,0,58,0,12.34,definite state with no evidence
+Mine A hourly (loc4) [tau49],1-2 h,D4R re-confirm,409,5528,5223,562,0,39,0,10.76,definite state with no evidence
+Mine A hourly (loc4) [tau49],1-2 h,Ours,409,5528,5383,722,0,49,0,13.41,CONDITIONAL (calibrated evidence)
+Mine A hourly (loc4) [tau49],3-6 h,D4 hold,279,4509,4397,1542,0,279,0,35.07,definite state with no evidence
+Mine A hourly (loc4) [tau49],3-6 h,D4C contradiction-only,279,4509,4397,1542,0,279,0,35.07,definite state with no evidence
+Mine A hourly (loc4) [tau49],3-6 h,D4R re-confirm,279,4509,4279,1424,0,262,0,33.28,definite state with no evidence
+Mine A hourly (loc4) [tau49],3-6 h,Ours,279,4509,4195,1340,0,223,0,31.94,CONDITIONAL (calibrated evidence)
+Mine A hourly (loc4) [tau49],>6 h,D4 hold,777,19241,13761,5609,0,777,0,40.76,definite state with no evidence
+Mine A hourly (loc4) [tau49],>6 h,D4C contradiction-only,777,19241,13679,5527,0,751,0,40.41,definite state with no evidence
+Mine A hourly (loc4) [tau49],>6 h,D4R re-confirm,777,19241,11680,3528,0,0,0,30.21,definite state with no evidence
+Mine A hourly (loc4) [tau49],>6 h,Ours,777,19241,16761,8609,0,591,0,51.36,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [tau49],1-2 h,D4 hold,40,539,538,21,0,4,0,3.9,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],1-2 h,D4C contradiction-only,40,539,538,21,0,4,0,3.9,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],1-2 h,D4R re-confirm,40,539,536,19,0,3,0,3.54,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],1-2 h,Ours,40,539,534,17,0,3,0,3.18,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [tau49],3-6 h,D4 hold,33,511,506,160,0,33,0,31.62,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],3-6 h,D4C contradiction-only,33,511,506,160,0,33,0,31.62,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],3-6 h,D4R re-confirm,33,511,506,160,0,33,0,31.62,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],3-6 h,Ours,33,511,481,135,0,28,0,28.07,CONDITIONAL (calibrated evidence)
+Mine A sub-hourly (loc1-3) [tau49],>6 h,D4 hold,130,3075,2306,864,0,130,0,37.47,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],>6 h,D4C contradiction-only,130,3075,2277,835,0,121,0,36.67,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],>6 h,D4R re-confirm,130,3075,1983,541,0,0,0,27.28,definite state with no evidence
+Mine A sub-hourly (loc1-3) [tau49],>6 h,Ours,130,3075,2651,1209,0,90,0,45.61,CONDITIONAL (calibrated evidence)
+Mine B,1-2 h,D4 hold,130,1694,1693,25,0,5,0,1.48,definite state with no evidence
+Mine B,1-2 h,D4C contradiction-only,130,1694,1693,25,0,5,0,1.48,definite state with no evidence
+Mine B,1-2 h,D4R re-confirm,130,1694,1693,25,0,5,0,1.48,definite state with no evidence
+Mine B,1-2 h,Ours,130,1694,1676,8,0,0,0,0.48,CONDITIONAL (calibrated evidence)
+Mine B,3-6 h,D4 hold,10,161,161,47,0,10,0,29.19,definite state with no evidence
+Mine B,3-6 h,D4C contradiction-only,10,161,161,47,0,10,0,29.19,definite state with no evidence
+Mine B,3-6 h,D4R re-confirm,10,161,161,47,0,10,0,29.19,definite state with no evidence
+Mine B,3-6 h,Ours,10,161,138,24,0,5,0,17.39,CONDITIONAL (calibrated evidence)
+Mine B,>6 h,D4 hold,5,472,86,38,0,5,0,44.19,definite state with no evidence
+Mine B,>6 h,D4C contradiction-only,5,472,86,38,0,5,0,44.19,definite state with no evidence
+Mine B,>6 h,D4R re-confirm,5,472,64,16,0,0,0,25.0,definite state with no evidence
+Mine B,>6 h,Ours,5,472,62,14,0,0,0,22.58,CONDITIONAL (calibrated evidence)

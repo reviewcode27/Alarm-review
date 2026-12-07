@@ -1,0 +1,13 @@
+scope,scenario,metric,v3,v4,diff,lo,hi,windows_falsified_pct
+Mine A test [classQ90],random,wrong_h_per_window,0.0037,0.0037,0.0,0.0,0.0,0.12
+Mine A test [classQ90],random,unknown_h_per_window,3.0895,3.0906,0.001,0.0002,0.002,0.12
+Mine A test [classQ90],spike_return,wrong_h_per_window,0.0101,0.0099,-0.0002,-0.0006,0.0,4.92
+Mine A test [classQ90],spike_return,unknown_h_per_window,3.6077,3.6807,0.0731,0.0484,0.0969,4.92
+Mine A test [classQ90],stuck_return,wrong_h_per_window,0.008,0.008,0.0,0.0,0.0,0.0
+Mine A test [classQ90],stuck_return,unknown_h_per_window,3.1051,3.1051,0.0,0.0,0.0,0.0
+Mine B last 30%,random,wrong_h_per_window,0.0182,0.0146,-0.0037,-0.0076,-0.0006,5.13
+Mine B last 30%,random,unknown_h_per_window,3.6638,3.7014,0.0376,0.0171,0.0635,5.13
+Mine B last 30%,spike_return,wrong_h_per_window,0.0279,0.0279,0.0,0.0,0.0,0.09
+Mine B last 30%,spike_return,unknown_h_per_window,4.2851,4.2865,0.0015,0.0,0.0041,0.09
+Mine B last 30%,stuck_return,wrong_h_per_window,0.0314,0.0314,0.0,0.0,0.0,0.0
+Mine B last 30%,stuck_return,unknown_h_per_window,3.8643,3.8643,0.0,0.0,0.0,0.0

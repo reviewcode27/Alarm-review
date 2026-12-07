@@ -1,0 +1,287 @@
+r4 v1 (2026-12-04): verification, untrusted return, conformal audit, operations, episodes, compute
+Observer: v3 (2026-12-04): plausibility gate + return confirmation
+
+E4.1 Formal verification (exhaustive) ...
+   [PASS] k=2 V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence: 32,766 cases, 0 failures (lengths 1..14)
+   [PASS] k=2 V2 reachable (h,up,down) states (count in note; bound 2(2k+1)): 7 cases, 0 failures (7 reachable vs bound 10; reduced form has 4)
+   [PASS] k=2 V3 EX sound: definite => equals the uninterrupted alarm: 1,048,576 cases, 0 failures (length 9, all masks, all initial states)
+   [PASS] k=2 V4 per-hour evidence: observer definite <=> every consistent sequence agrees: 209,952 cases, 0 failures (length 8, all admitted-set sequences, all initial states)
+   [PASS] k=2 V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0): 2,048 cases, 0 failures (1252 of 2048 sequences wrong when the corrupted reading is trusted)
+   [PASS] k=2 V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states: 2,048 cases, 0 failures
+   [PASS] k=2 V6a L >= k free hours: EX definite exactly from the first run of k equal readings: 8,160 cases, 0 failures (all initial states, L = k..k+3, returns of length 1..8)
+   [PASS] k=2 V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k: 4 cases, 0 failures
+   [PASS] k=3 V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence: 32,766 cases, 0 failures (lengths 1..14)
+   [PASS] k=3 V2 reachable (h,up,down) states (count in note; bound 2(2k+1)): 11 cases, 0 failures (11 reachable vs bound 14; reduced form has 6)
+   [PASS] k=3 V3 EX sound: definite => equals the uninterrupted alarm: 1,572,864 cases, 0 failures (length 9, all masks, all initial states)
+   [PASS] k=3 V4 per-hour evidence: observer definite <=> every consistent sequence agrees: 91,854 cases, 0 failures (length 7, all admitted-set sequences, all initial states)
+   [PASS] k=3 V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0): 2,048 cases, 0 failures (720 of 2048 sequences wrong when the corrupted reading is trusted)
+   [PASS] k=3 V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states: 2,048 cases, 0 failures
+   [PASS] k=3 V6a L >= k free hours: EX definite exactly from the first run of k equal readings: 12,240 cases, 0 failures (all initial states, L = k..k+3, returns of length 1..8)
+   [PASS] k=3 V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k: 12 cases, 0 failures
+   [PASS] k=4 V1 reduced (h,r) alarm = (h,up,down) alarm, every binary sequence: 16,382 cases, 0 failures (lengths 1..13)
+   [PASS] k=4 V2 reachable (h,up,down) states (count in note; bound 2(2k+1)): 15 cases, 0 failures (15 reachable vs bound 18; reduced form has 8)
+   [PASS] k=4 V3 EX sound: definite => equals the uninterrupted alarm: 524,288 cases, 0 failures (length 8, all masks, all initial states)
+   [PASS] k=4 V4 per-hour evidence: observer definite <=> every consistent sequence agrees: 34,992 cases, 0 failures (length 6, all admitted-set sequences, all initial states)
+   [PASS] k=4 V5a one corrupted reading TRUSTED: sequences with a wrong definite state (expected > 0): 896 cases, 0 failures (160 of 896 sequences wrong when the corrupted reading is trusted)
+   [PASS] k=4 V5b one corrupted reading marked UNTRUSTED (both sides): wrong definite states: 896 cases, 0 failures
+   [PASS] k=4 V6a L >= k free hours: EX definite exactly from the first run of k equal readings: 16,320 cases, 0 failures (all initial states, L = k..k+3, returns of length 1..8)
+   [PASS] k=4 V6b L < k free hours from (h, r): EX definite at the end of the gap <=> r + L < k: 24 cases, 0 failures
+   [PASS] k=3 V7 contradictory evidence: empty set flagged, falls back to EX, never contradicts EX: 1 cases, 0 failures (conflicts flagged: 1)
+
+Reading data ... (64 s)
+   observer settings (from Round 2b, chosen on training windows): classQ90: q=0.999 sq=0.99; tau49: q=0.99 sq=0.95; MineB: q=0.9
+   Observer-KF level (chosen on training data in Round 3): Mine A q=0.9, Mine B q=0.8
+   confirmation tolerance = training hourly log-change bound at q=0.999: Mine A hourly (loc4): 2.111, Mine A sub-hourly (loc1-3): 2.157, Mine B: 1.475
+   thresholds: Mine A hourly (loc4): 29.0, Mine A sub-hourly (loc1-3): 49.8; Mine B 86.2
+
+Matched windows: 31 jobs, 8 workers ... (90 s)  [slow part]
+   658,503 policy-window records, 476,847 KF-W audit records (159 s)
+
+Checks on the data (all must be 0):
+   bit-mask EX vs published EX, differing hours: 0
+   recovery limit (L >= k): windows where EX's UNKNOWN hours after the return differ from the prediction: 0 of 19,114
+   EX wrong hours (random outages): 0
+   EX-u wrong hours in corrupted-return windows where no corrupted reading was trusted: 0
+   integrity: constrained set outside EX's set (hours): 0
+   (evidence conflicts flagged and sent back to EX: 0 hours)
+
+E4.2 Untrusted return: wrong / UNKNOWN hours per window (cluster-bootstrap 95% CI)
+                 scope     scenario                 policy  wrong_h  wrong_lo  wrong_hi  unknown_h  returns_rejected_pct  corrupt_trusted_pct
+Mine A test [classQ90]       random D4C contradiction-only   0.0800    0.0384    0.1394      3.926                  0.00                 0.00
+Mine A test [classQ90]       random                     EX   0.0000    0.0000    0.0000      8.589                  0.00                 0.00
+Mine A test [classQ90]       random                   EX-u   0.0000    0.0000    0.0000      8.667                  0.34                 0.00
+Mine A test [classQ90]       random     Observer-Empirical   0.0037    0.0000    0.0117      3.090                  0.00                 0.00
+Mine A test [classQ90]       random   Observer-Empirical-u   0.0037    0.0000    0.0112      3.134                  0.34                 0.00
+Mine A test [classQ90]       random            Observer-KF   0.0054    0.0000    0.0126      4.160                  0.00                 0.00
+Mine A test [classQ90]       random          Observer-KF-u   0.0054    0.0000    0.0134      4.208                  0.34                 0.00
+Mine A test [classQ90] spike_return D4C contradiction-only   0.1078    0.0534    0.1858      5.483                  0.00                 0.00
+Mine A test [classQ90] spike_return                     EX   0.0069    0.0033    0.0104      9.646                  0.00                 0.00
+Mine A test [classQ90] spike_return                   EX-u   0.0064    0.0032    0.0098      9.670                 28.23                71.77
+Mine A test [classQ90] spike_return     Observer-Empirical   0.0101    0.0039    0.0185      3.608                  0.00                 0.00
+Mine A test [classQ90] spike_return   Observer-Empirical-u   0.0101    0.0036    0.0182      3.549                 28.23                71.77
+Mine A test [classQ90] spike_return            Observer-KF   0.0123    0.0041    0.0218      4.723                  0.00                 0.00
+Mine A test [classQ90] spike_return          Observer-KF-u   0.0118    0.0038    0.0221      4.736                 28.23                71.77
+Mine A test [classQ90] stuck_return D4C contradiction-only   0.1148    0.0541    0.1957      3.928                  0.00                 0.00
+Mine A test [classQ90] stuck_return                     EX   0.0035    0.0016    0.0065      8.613                  0.00                 0.00
+Mine A test [classQ90] stuck_return                   EX-u   0.0031    0.0015    0.0060      8.701                  1.38                98.62
+Mine A test [classQ90] stuck_return     Observer-Empirical   0.0080    0.0019    0.0167      3.105                  0.00                 0.00
+Mine A test [classQ90] stuck_return   Observer-Empirical-u   0.0072    0.0018    0.0161      3.150                  1.38                98.62
+Mine A test [classQ90] stuck_return            Observer-KF   0.0115    0.0037    0.0231      4.184                  0.00                 0.00
+Mine A test [classQ90] stuck_return          Observer-KF-u   0.0102    0.0037    0.0189      4.241                  1.38                98.62
+       Mine B last 30%       random D4C contradiction-only   0.1402    0.0494    0.2458      3.906                  0.00                 0.00
+       Mine B last 30%       random                     EX   0.0000    0.0000    0.0000      8.501                  0.00                 0.00
+       Mine B last 30%       random                   EX-u   0.0000    0.0000    0.0000      8.579                  0.11                 0.00
+       Mine B last 30%       random     Observer-Empirical   0.0182    0.0034    0.0374      3.664                  0.00                 0.00
+       Mine B last 30%       random   Observer-Empirical-u   0.0185    0.0035    0.0362      3.688                  0.11                 0.00
+       Mine B last 30%       random            Observer-KF   0.0283    0.0103    0.0499      2.947                  0.00                 0.00
+       Mine B last 30%       random          Observer-KF-u   0.0283    0.0100    0.0483      2.984                  0.11                 0.00
+       Mine B last 30% spike_return D4C contradiction-only   0.1735    0.0727    0.3101      4.583                  0.00                 0.00
+       Mine B last 30% spike_return                     EX   0.0094    0.0033    0.0168      8.972                  0.00                 0.00
+       Mine B last 30% spike_return                   EX-u   0.0084    0.0034    0.0154      9.309                 38.39                61.61
+       Mine B last 30% spike_return     Observer-Empirical   0.0279    0.0081    0.0551      4.285                  0.00                 0.00
+       Mine B last 30% spike_return   Observer-Empirical-u   0.1052    0.0540    0.1756      4.181                 38.39                61.61
+       Mine B last 30% spike_return            Observer-KF   0.0398    0.0152    0.0702      3.181                  0.00                 0.00
+       Mine B last 30% spike_return          Observer-KF-u   0.0377    0.0145    0.0651      3.287                 38.39                61.61
+       Mine B last 30% stuck_return D4C contradiction-only   0.2247    0.0898    0.3795      3.877                  0.00                 0.00
+       Mine B last 30% stuck_return                     EX   0.0075    0.0021    0.0136      8.543                  0.00                 0.00
+       Mine B last 30% stuck_return                   EX-u   0.0057    0.0015    0.0119      8.691                  7.88                92.12
+       Mine B last 30% stuck_return     Observer-Empirical   0.0314    0.0110    0.0577      3.864                  0.00                 0.00
+       Mine B last 30% stuck_return   Observer-Empirical-u   0.0358    0.0089    0.0709      3.767                  7.88                92.12
+       Mine B last 30% stuck_return            Observer-KF   0.0427    0.0153    0.0736      2.982                  0.00                 0.00
+       Mine B last 30% stuck_return          Observer-KF-u   0.0373    0.0130    0.0643      3.050                  7.88                92.12
+
+   paired change from the untrusted-return rule (-u minus published):
+                 scope     scenario          published            untrusted               metric  published_mean  untrusted_mean    diff  diff_lo  diff_hi
+Mine A test [classQ90]       random                 EX                 EX-u   wrong_h_per_window          0.0000          0.0000  0.0000   0.0000   0.0000
+Mine A test [classQ90]       random                 EX                 EX-u unknown_h_per_window          8.5887          8.6669  0.0782   0.0763   0.0807
+Mine A test [classQ90] spike_return                 EX                 EX-u   wrong_h_per_window          0.0069          0.0064 -0.0006  -0.0012  -0.0001
+Mine A test [classQ90] spike_return                 EX                 EX-u unknown_h_per_window          9.6459          9.6699  0.0240   0.0195   0.0283
+Mine A test [classQ90] stuck_return                 EX                 EX-u   wrong_h_per_window          0.0035          0.0031 -0.0004  -0.0008  -0.0002
+Mine A test [classQ90] stuck_return                 EX                 EX-u unknown_h_per_window          8.6133          8.7014  0.0881   0.0839   0.0916
+       Mine B last 30%       random                 EX                 EX-u   wrong_h_per_window          0.0000          0.0000  0.0000   0.0000   0.0000
+       Mine B last 30%       random                 EX                 EX-u unknown_h_per_window          8.5015          8.5789  0.0774   0.0750   0.0802
+       Mine B last 30% spike_return                 EX                 EX-u   wrong_h_per_window          0.0094          0.0084 -0.0010  -0.0021  -0.0001
+       Mine B last 30% spike_return                 EX                 EX-u unknown_h_per_window          8.9719          9.3089  0.3370   0.2878   0.3890
+       Mine B last 30% stuck_return                 EX                 EX-u   wrong_h_per_window          0.0075          0.0057 -0.0017  -0.0033  -0.0004
+       Mine B last 30% stuck_return                 EX                 EX-u unknown_h_per_window          8.5431          8.6910  0.1479   0.1178   0.1816
+Mine A test [classQ90]       random        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0054          0.0054  0.0000   0.0000   0.0000
+Mine A test [classQ90]       random        Observer-KF        Observer-KF-u unknown_h_per_window          4.1603          4.2085  0.0482   0.0430   0.0544
+Mine A test [classQ90] spike_return        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0123          0.0118 -0.0006  -0.0012  -0.0001
+Mine A test [classQ90] spike_return        Observer-KF        Observer-KF-u unknown_h_per_window          4.7229          4.7360  0.0131   0.0112   0.0149
+Mine A test [classQ90] stuck_return        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0115          0.0102 -0.0013  -0.0029  -0.0003
+Mine A test [classQ90] stuck_return        Observer-KF        Observer-KF-u unknown_h_per_window          4.1835          4.2408  0.0572   0.0509   0.0639
+       Mine B last 30%       random        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0283          0.0283  0.0000   0.0000   0.0000
+       Mine B last 30%       random        Observer-KF        Observer-KF-u unknown_h_per_window          2.9470          2.9837  0.0367   0.0317   0.0415
+       Mine B last 30% spike_return        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0398          0.0377 -0.0021  -0.0041  -0.0005
+       Mine B last 30% spike_return        Observer-KF        Observer-KF-u unknown_h_per_window          3.1813          3.2869  0.1056   0.0884   0.1238
+       Mine B last 30% stuck_return        Observer-KF        Observer-KF-u   wrong_h_per_window          0.0427          0.0373 -0.0054  -0.0100  -0.0014
+       Mine B last 30% stuck_return        Observer-KF        Observer-KF-u unknown_h_per_window          2.9823          3.0504  0.0681   0.0524   0.0850
+Mine A test [classQ90]       random Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0037          0.0037  0.0000   0.0000   0.0000
+Mine A test [classQ90]       random Observer-Empirical Observer-Empirical-u unknown_h_per_window          3.0895          3.1339  0.0444   0.0361   0.0524
+Mine A test [classQ90] spike_return Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0101          0.0101  0.0000  -0.0004   0.0005
+Mine A test [classQ90] spike_return Observer-Empirical Observer-Empirical-u unknown_h_per_window          3.6077          3.5492 -0.0584  -0.0729  -0.0424
+Mine A test [classQ90] stuck_return Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0080          0.0072 -0.0008  -0.0016  -0.0002
+Mine A test [classQ90] stuck_return Observer-Empirical Observer-Empirical-u unknown_h_per_window          3.1051          3.1500  0.0449   0.0355   0.0544
+       Mine B last 30%       random Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0182          0.0185  0.0002   0.0000   0.0006
+       Mine B last 30%       random Observer-Empirical Observer-Empirical-u unknown_h_per_window          3.6638          3.6877  0.0239   0.0145   0.0325
+       Mine B last 30% spike_return Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0279          0.1052  0.0773   0.0409   0.1215
+       Mine B last 30% spike_return Observer-Empirical Observer-Empirical-u unknown_h_per_window          4.2851          4.1806 -0.1045  -0.1464  -0.0686
+       Mine B last 30% stuck_return Observer-Empirical Observer-Empirical-u   wrong_h_per_window          0.0314          0.0358  0.0044  -0.0013   0.0116
+       Mine B last 30% stuck_return Observer-Empirical Observer-Empirical-u unknown_h_per_window          3.8643          3.7669 -0.0974  -0.1226  -0.0684
+
+E4.3 Conformal audit of window-level Kalman evidence (KF-W)
+                 scope  variant    q                  design  windows  traj_coverage_pct  window_error_pct  nominal_error_pct  cp_upper_pct  boot_lo_pct  boot_hi_pct  shown_h
+Mine A test [classQ90] disjoint 0.80        all test windows    14533              74.69             0.062               20.0         0.118        0.000        0.183    15.33
+Mine A test [classQ90] disjoint 0.80 non-overlapping (per L)     2011              73.05             0.000               20.0         0.183        0.000        0.000    15.22
+Mine A test [classQ90] disjoint 0.90        all test windows    14533              87.21             0.055               10.0         0.108        0.000        0.174    14.34
+Mine A test [classQ90] disjoint 0.90 non-overlapping (per L)     2011              87.17             0.000               10.0         0.183        0.000        0.000    14.28
+Mine A test [classQ90] disjoint 0.95        all test windows    14533              93.13             0.055                5.0         0.108        0.000        0.173    13.61
+Mine A test [classQ90] disjoint 0.95 non-overlapping (per L)     2011              93.29             0.000                5.0         0.183        0.000        0.000    13.62
+Mine A test [classQ90] disjoint 0.99        all test windows    14533              98.27             0.000                1.0         0.025        0.000        0.000    12.62
+Mine A test [classQ90] disjoint 0.99 non-overlapping (per L)     2011              98.66             0.000                1.0         0.183        0.000        0.000    12.71
+Mine A test [classQ90]      r36 0.80        all test windows    14533              73.84             0.103               20.0         0.170        0.000        0.241    15.47
+Mine A test [classQ90]      r36 0.80 non-overlapping (per L)     2011              72.30             0.050               20.0         0.277        0.000        0.150    15.32
+Mine A test [classQ90]      r36 0.90        all test windows    14533              86.43             0.055               10.0         0.108        0.000        0.177    14.48
+Mine A test [classQ90]      r36 0.90 non-overlapping (per L)     2011              86.33             0.000               10.0         0.183        0.000        0.000    14.39
+Mine A test [classQ90]      r36 0.95        all test windows    14533              92.69             0.055                5.0         0.108        0.000        0.172    13.72
+Mine A test [classQ90]      r36 0.95 non-overlapping (per L)     2011              93.29             0.000                5.0         0.183        0.000        0.000    13.70
+Mine A test [classQ90]      r36 0.99        all test windows    14533              97.82             0.000                1.0         0.025        0.000        0.000    12.76
+Mine A test [classQ90]      r36 0.99 non-overlapping (per L)     2011              98.46             0.000                1.0         0.183        0.000        0.000    12.81
+Mine A test [classQ90]   strict 0.80        all test windows    14533              73.84             0.103               20.0         0.170        0.000        0.256    15.47
+Mine A test [classQ90]   strict 0.80 non-overlapping (per L)     2011              72.30             0.050               20.0         0.277        0.000        0.158    15.32
+Mine A test [classQ90]   strict 0.90        all test windows    14533              86.43             0.055               10.0         0.108        0.000        0.184    14.48
+Mine A test [classQ90]   strict 0.90 non-overlapping (per L)     2011              86.33             0.000               10.0         0.183        0.000        0.000    14.39
+Mine A test [classQ90]   strict 0.95        all test windows    14533              92.69             0.055                5.0         0.108        0.000        0.173    13.72
+Mine A test [classQ90]   strict 0.95 non-overlapping (per L)     2011              93.29             0.000                5.0         0.183        0.000        0.000    13.70
+Mine A test [classQ90]   strict 0.99        all test windows    14533              97.82             0.000                1.0         0.025        0.000        0.000    12.76
+Mine A test [classQ90]   strict 0.99 non-overlapping (per L)     2011              98.46             0.000                1.0         0.183        0.000        0.000    12.81
+       Mine B last 30% disjoint 0.80        all test windows     8174              87.11             0.502               20.0         0.680        0.121        0.950    15.90
+       Mine B last 30% disjoint 0.80 non-overlapping (per L)     1171              87.79             0.256               20.0         0.747        0.000        0.563    16.01
+       Mine B last 30% disjoint 0.90        all test windows     8174              93.30             0.330               10.0         0.480        0.000        0.736    14.78
+       Mine B last 30% disjoint 0.90 non-overlapping (per L)     1171              92.83             0.256               10.0         0.747        0.000        0.579    14.94
+       Mine B last 30% disjoint 0.95        all test windows     8174              95.56             0.330                5.0         0.480        0.000        0.686    14.05
+       Mine B last 30% disjoint 0.95 non-overlapping (per L)     1171              94.79             0.256                5.0         0.747        0.000        0.543    14.18
+       Mine B last 30% disjoint 0.99        all test windows     8174              99.35             0.000                1.0         0.045        0.000        0.000    12.94
+       Mine B last 30% disjoint 0.99 non-overlapping (per L)     1171              99.74             0.000                1.0         0.315        0.000        0.000    13.00
+       Mine B last 30%      r36 0.80        all test windows     8174              87.50             0.538               20.0         0.722        0.134        1.014    15.97
+       Mine B last 30%      r36 0.80 non-overlapping (per L)     1171              88.13             0.256               20.0         0.747        0.000        0.557    16.09
+       Mine B last 30%      r36 0.90        all test windows     8174              93.59             0.330               10.0         0.480        0.000        0.757    14.79
+       Mine B last 30%      r36 0.90 non-overlapping (per L)     1171              93.34             0.256               10.0         0.747        0.000        0.544    14.95
+       Mine B last 30%      r36 0.95        all test windows     8174              95.79             0.330                5.0         0.480        0.000        0.706    14.12
+       Mine B last 30%      r36 0.95 non-overlapping (per L)     1171              94.79             0.256                5.0         0.747        0.000        0.533    14.27
+       Mine B last 30%      r36 0.99        all test windows     8174              99.19             0.000                1.0         0.045        0.000        0.000    12.98
+       Mine B last 30%      r36 0.99 non-overlapping (per L)     1171              99.57             0.000                1.0         0.315        0.000        0.000    13.03
+       Mine B last 30%   strict 0.80        all test windows     8174              87.50             0.538               20.0         0.722        0.158        1.036    15.97
+       Mine B last 30%   strict 0.80 non-overlapping (per L)     1171              88.13             0.256               20.0         0.747        0.000        0.559    16.09
+       Mine B last 30%   strict 0.90        all test windows     8174              93.59             0.330               10.0         0.480        0.000        0.736    14.79
+       Mine B last 30%   strict 0.90 non-overlapping (per L)     1171              93.34             0.256               10.0         0.747        0.000        0.556    14.95
+       Mine B last 30%   strict 0.95        all test windows     8174              95.79             0.330                5.0         0.480        0.000        0.699    14.12
+       Mine B last 30%   strict 0.95 non-overlapping (per L)     1171              94.79             0.256                5.0         0.747        0.000        0.583    14.27
+       Mine B last 30%   strict 0.99        all test windows     8174              99.19             0.000                1.0         0.045        0.000        0.000    12.98
+       Mine B last 30%   strict 0.99 non-overlapping (per L)     1171              99.57             0.000                1.0         0.315        0.000        0.000    13.03
+
+   calibration windows per outage length (variant: L=1 / 6 / 12 / 24):
+   Mine A test [classQ90] / Mine A hourly (loc4) | disjoint: 1412 / 1147 / 942 / 677
+   Mine A test [classQ90] / Mine A hourly (loc4) | r36: 5855 / 5737 / 5605 / 5365
+   Mine A test [classQ90] / Mine A hourly (loc4) | strict: 5855 / 5737 / 5605 / 5365
+   Mine A test [classQ90] / Mine A sub-hourly (loc1-3) | disjoint: 456 / 372 / 301 / 215
+   Mine A test [classQ90] / Mine A sub-hourly (loc1-3) | r36: 1824 / 1765 / 1706 / 1603
+   Mine A test [classQ90] / Mine A sub-hourly (loc1-3) | strict: 1824 / 1765 / 1706 / 1603
+   Mine B last 30% | disjoint: 406 / 328 / 263 / 186
+   Mine B last 30% | r36: 1682 / 1634 / 1582 / 1488
+   Mine B last 30% | strict: 1682 / 1634 / 1582 / 1488
+
+E4.4 Operational metrics (random outages)
+                 scope      subset                            policy  N_A_h  A_N_h  A_U_h  missed_alert_pct  withheld_alert_pct  false_alert_pct  onset_delay_median_h  onset_missed_pct  transitions_per_window  exceedance_alert_pct
+Mine A test [classQ90] all windows                          D2 timer  0.081  0.103  0.000             43.20                0.00             0.39                   0.0             38.38                   0.057                 17.97
+Mine A test [classQ90] all windows            D4C contradiction-only  0.032  0.048  0.054             19.90               22.46             0.16                   0.0             36.86                   0.058                 17.95
+Mine A test [classQ90] all windows                    D4R re-confirm  0.032  0.044  0.058             18.38               24.16             0.15                   0.0             37.14                   0.058                 17.85
+Mine A test [classQ90] all windows                                EX  0.000  0.000  0.111              0.00               46.56             0.00                   0.0             38.79                   0.057                 16.60
+Mine A test [classQ90] all windows                              EX-u  0.000  0.000  0.112              0.00               46.62             0.00                   0.0             38.79                   0.057                 16.57
+Mine A test [classQ90] all windows                   KF mean + alert  0.145  0.078  0.000             32.53                0.00             0.71                   0.0             28.47                   0.081                 21.26
+Mine A test [classQ90] all windows                      LOCF + alert  0.238  0.066  0.000             27.67                0.00             1.16                   0.0             23.52                   0.102                 23.80
+Mine A test [classQ90] all windows Linear interp + alert (hindsight)  0.053  0.078  0.000             32.41                0.00             0.26                   0.0             28.61                   0.078                 23.80
+Mine A test [classQ90] all windows                Observer-Empirical  0.000  0.004  0.108              1.55               45.01             0.00                   0.0             38.79                   0.057                 16.60
+Mine A test [classQ90] all windows              Observer-Empirical-u  0.000  0.004  0.108              1.55               45.07             0.00                   0.0             38.79                   0.057                 16.57
+Mine A test [classQ90] all windows                       Observer-KF  0.000  0.005  0.106              2.24               44.32             0.00                   0.0             38.79                   0.057                 16.60
+Mine A test [classQ90] all windows                     Observer-KF-u  0.000  0.005  0.106              2.24               44.38             0.00                   0.0             38.79                   0.057                 16.57
+Mine A test [classQ90] all windows         Reference (uninterrupted)  0.000  0.000  0.000              0.00                0.00             0.00                   0.0              0.00                   0.099                 30.38
+       Mine B last 30% all windows                          D2 timer  0.174  0.214  0.000             27.18                0.00             0.88                   0.0             25.26                   0.110                 53.80
+       Mine B last 30% all windows            D4C contradiction-only  0.062  0.078  0.183              9.89               23.16             0.31                   0.0             25.26                   0.111                 48.91
+       Mine B last 30% all windows                    D4R re-confirm  0.060  0.072  0.201              9.16               25.52             0.30                   0.0             26.17                   0.111                 47.55
+       Mine B last 30% all windows                                EX  0.000  0.000  0.357              0.00               45.32             0.00                   0.0             27.07                   0.110                 39.53
+       Mine B last 30% all windows                              EX-u  0.000  0.000  0.359              0.00               45.51             0.00                   0.0             27.07                   0.110                 39.35
+       Mine B last 30% all windows                   KF mean + alert  0.253  0.167  0.000             21.17                0.00             1.27                   0.0             16.39                   0.147                 57.53
+       Mine B last 30% all windows                      LOCF + alert  0.253  0.167  0.000             21.17                0.00             1.27                   0.0             16.39                   0.147                 57.53
+       Mine B last 30% all windows Linear interp + alert (hindsight)  0.093  0.163  0.000             20.67                0.00             0.47                   0.0             19.55                   0.133                 60.52
+       Mine B last 30% all windows                Observer-Empirical  0.001  0.017  0.317              2.14               40.25             0.01                   0.0             26.77                   0.111                 41.60
+       Mine B last 30% all windows              Observer-Empirical-u  0.001  0.017  0.317              2.17               40.21             0.01                   0.0             26.17                   0.112                 41.48
+       Mine B last 30% all windows                       Observer-KF  0.004  0.025  0.301              3.12               38.21             0.02                   0.0             26.47                   0.112                 41.86
+       Mine B last 30% all windows                     Observer-KF-u  0.004  0.025  0.303              3.12               38.38             0.02                   0.0             26.47                   0.112                 41.70
+       Mine B last 30% all windows         Reference (uninterrupted)  0.000  0.000  0.000              0.00                0.00             0.00                   0.0              0.00                   0.179                 69.93
+Mine A test [classQ90]   high dust                          D2 timer  0.776  0.993  0.000             62.92                0.00             3.40                   1.0             65.96                   0.245                 14.03
+Mine A test [classQ90]   high dust            D4C contradiction-only  0.310  0.457  0.516             28.99               32.72             1.36                   1.0             63.36                   0.260                 13.98
+Mine A test [classQ90]   high dust                    D4R re-confirm  0.303  0.422  0.555             26.77               35.19             1.33                   1.0             63.83                   0.260                 13.80
+Mine A test [classQ90]   high dust                                EX  0.000  0.000  1.070              0.00               67.83             0.00                   1.0             66.67                   0.245                 11.58
+Mine A test [classQ90]   high dust                              EX-u  0.000  0.000  1.071              0.00               67.91             0.00                   1.0             66.67                   0.245                 11.53
+Mine A test [classQ90]   high dust                   KF mean + alert  0.809  0.748  0.000             47.38                0.00             3.54                   0.0             48.94                   0.362                 19.93
+Mine A test [classQ90]   high dust                      LOCF + alert  1.153  0.636  0.000             40.30                0.00             5.05                   0.0             40.43                   0.457                 24.28
+Mine A test [classQ90]   high dust Linear interp + alert (hindsight)  0.277  0.745  0.000             47.21                0.00             1.21                   0.0             49.17                   0.371                 23.08
+Mine A test [classQ90]   high dust                Observer-Empirical  0.000  0.036  1.034              2.26               65.56             0.00                   1.0             66.67                   0.246                 11.58
+Mine A test [classQ90]   high dust              Observer-Empirical-u  0.000  0.036  1.036              2.26               65.65             0.00                   1.0             66.67                   0.246                 11.53
+Mine A test [classQ90]   high dust                       Observer-KF  0.000  0.052  1.019              3.27               64.56             0.00                   1.0             66.67                   0.245                 11.58
+Mine A test [classQ90]   high dust                     Observer-KF-u  0.000  0.052  1.020              3.27               64.64             0.00                   1.0             66.67                   0.245                 11.53
+Mine A test [classQ90]   high dust         Reference (uninterrupted)  0.000  0.000  0.000              0.00                0.00             0.00                   0.0              0.00                   0.650                 36.26
+       Mine B last 30%   high dust                          D2 timer  1.842  2.265  0.000             31.96                0.00            11.71                   2.0             39.07                   0.718                 56.47
+       Mine B last 30%   high dust            D4C contradiction-only  0.651  0.824  1.930             11.63               27.23             4.14                   3.0             39.07                   0.731                 50.15
+       Mine B last 30%   high dust                    D4R re-confirm  0.627  0.763  2.127             10.77               30.01             3.99                   3.0             40.47                   0.731                 48.41
+       Mine B last 30%   high dust                                EX  0.000  0.000  3.777              0.00               53.29             0.00                   4.0             41.86                   0.718                 38.23
+       Mine B last 30%   high dust                              EX-u  0.000  0.000  3.793              0.00               53.51             0.00                   4.0             41.86                   0.718                 38.01
+       Mine B last 30%   high dust                   KF mean + alert  2.294  1.765  0.000             24.90                0.00            14.58                   0.0             25.35                   1.021                 61.13
+       Mine B last 30%   high dust                      LOCF + alert  2.294  1.765  0.000             24.90                0.00            14.58                   0.0             25.35                   1.021                 61.13
+       Mine B last 30%   high dust Linear interp + alert (hindsight)  0.955  1.723  0.000             24.31                0.00             6.07                   0.0             30.23                   0.964                 64.83
+       Mine B last 30%   high dust                Observer-Empirical  0.014  0.179  3.354              2.52               47.33             0.09                   4.0             41.40                   0.728                 40.88
+       Mine B last 30%   high dust              Observer-Empirical-u  0.014  0.181  3.352              2.56               47.29             0.09                   4.0             40.47                   0.739                 40.73
+       Mine B last 30%   high dust                       Observer-KF  0.039  0.260  3.185              3.67               44.94             0.25                   3.0             40.93                   0.741                 41.21
+       Mine B last 30%   high dust                     Observer-KF-u  0.039  0.260  3.199              3.67               45.14             0.25                   3.0             40.93                   0.741                 41.01
+       Mine B last 30%   high dust         Reference (uninterrupted)  0.000  0.000  0.000              0.00                0.00             0.00                   0.0              0.00                   1.450                 77.09
+
+E4.5 Failure episodes (random outages)
+                 scope                 policy  episodes  series  clusters  windows_with_error  wrong_h_total  largest_episode_share_pct       largest_episode  missed_alert_h  false_alert_h  selective_risk_pct  wrong_h_per_window_excl_largest  wrong_h_per_window
+Mine A test [classQ90] D4C contradiction-only        25      10        10                 328           1162                        6.1 loc1_SP12#0 [126-131]             692            470              0.4765                          0.07515             0.07996
+Mine A test [classQ90]     Observer-Empirical         1       1         1                  18             54                      100.0  loc4_SP4#0 [245-247]              54              0              0.0211                          0.00000             0.00372
+Mine A test [classQ90]   Observer-Empirical-u         1       1         1                  18             54                      100.0  loc4_SP4#0 [245-247]              54              0              0.0211                          0.00000             0.00372
+Mine A test [classQ90]            Observer-KF         4       3         3                  27             78                       57.7 loc4_SP10#0 [133-136]              78              0              0.0324                          0.00227             0.00537
+Mine A test [classQ90]          Observer-KF-u         4       3         3                  27             78                       57.7 loc4_SP10#0 [133-136]              78              0              0.0325                          0.00227             0.00537
+       Mine B last 30% D4C contradiction-only        27       1         9                 361           1146                        9.8   MineB [16907-16924]             637            509              0.8375                          0.12695             0.14020
+       Mine B last 30%     Observer-Empirical         6       1         5                  56            149                       35.6   MineB [16437-16441]             138             11              0.1073                          0.01176             0.01823
+       Mine B last 30%   Observer-Empirical-u         8       1         5                  58            151                       35.1   MineB [16437-16441]             140             11              0.1089                          0.01201             0.01847
+       Mine B last 30%            Observer-KF         8       1         7                  75            231                       22.9   MineB [16437-16441]             201             30              0.1597                          0.02181             0.02826
+       Mine B last 30%          Observer-KF-u         8       1         7                  75            231                       22.9   MineB [16437-16441]             201             30              0.1600                          0.02181             0.02826
+                 scope                                                   ratio   full  loo_min  loo_max cluster_at_max
+Mine A test [classQ90]   Observer-Empirical / D4C contradiction-only (wrong h) 0.0465   0.0000   0.0665      loc4_SP10
+Mine A test [classQ90]              Observer-Empirical / Observer-KF (wrong h) 0.6923   0.0000   2.4545      loc4_SP10
+Mine A test [classQ90] Observer-Empirical-u / D4C contradiction-only (wrong h) 0.0465   0.0000   0.0665      loc4_SP10
+       Mine B last 30%   Observer-Empirical / D4C contradiction-only (wrong h) 0.1300   0.1025   0.1440          B-w96
+       Mine B last 30%              Observer-Empirical / Observer-KF (wrong h) 0.6450   0.5393   0.7394          B-w98
+       Mine B last 30% Observer-Empirical-u / D4C contradiction-only (wrong h) 0.1318   0.1046   0.1459          B-w96
+
+E4.6 Compute (single core, this machine) ... (173 s)
+                                                                          item  median_us  p95_us  max_us                                state      n
+                       bit-mask kernel, one sensor, one hourly update (Python)       0.80    0.90   39.30               1 integer, 2k = 6 bits 100000
+interval observer (hourly bound + envelope + endpoint), mean update per window      45.68  153.37  181.56           peak traced memory 5.6 KiB    117
+                             return replay (endpoint evidence), outage L = 1 h      13.20   14.60   19.10            stores 1 hourly intervals    200
+                             return replay (endpoint evidence), outage L = 3 h      51.10   52.32   66.40            stores 3 hourly intervals    200
+                             return replay (endpoint evidence), outage L = 6 h     163.35  187.09  208.90            stores 6 hourly intervals    200
+                            return replay (endpoint evidence), outage L = 12 h     466.85  527.98  550.80           stores 12 hourly intervals    200
+                            return replay (endpoint evidence), outage L = 24 h    1112.60 1211.66 1259.90           stores 24 hourly intervals    200
+                            return replay (endpoint evidence), outage L = 48 h    2381.35 2548.73 2598.80           stores 48 hourly intervals    200
+                            return replay (endpoint evidence), outage L = 96 h    4934.35 5144.96 5281.10           stores 96 hourly intervals    200
+                           return replay (endpoint evidence), outage L = 168 h    8740.40 9141.48 9360.70          stores 168 hourly intervals    200
+             vectorised bit-mask kernel, 10 sensors, one hourly update (NumPy)       1.99     NaN     NaN  0.1 KiB of state (int64 per sensor)    200
+            vectorised bit-mask kernel, 100 sensors, one hourly update (NumPy)       2.33     NaN     NaN  0.8 KiB of state (int64 per sensor)    200
+           vectorised bit-mask kernel, 1000 sensors, one hourly update (NumPy)       5.72     NaN     NaN  7.8 KiB of state (int64 per sensor)    200
+          vectorised bit-mask kernel, 10000 sensors, one hourly update (NumPy)      58.85     NaN     NaN 78.1 KiB of state (int64 per sensor)    200
+   machine: AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD | Windows | Python 3.12.7
+
+Done in 178 s. Outputs in F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r4

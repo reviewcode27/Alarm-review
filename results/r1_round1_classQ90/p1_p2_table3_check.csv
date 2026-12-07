@@ -1,0 +1,16 @@
+run,scope,policy,windows,wrong_h,draft_wrong_h,unknown_h,draft_unknown_h
+current loader,Mine A full,D2 timer,3641,0.054,0.054,0.0,0.0
+current loader,Mine A full,D4 hold,3641,0.054,0.054,0.0,0.0
+current loader,Mine A full,D4R re-confirm,3641,0.0,0.0,2.025,2.03
+current loader,Mine A full,D4C contradiction-only,3641,0.006,0.006,0.064,0.06
+current loader,Mine A full,D4F fast-alert,3641,0.016,0.016,1.961,1.96
+current loader,Mine B full (P90 threshold),D2 timer,792,0.264,,0.0,
+current loader,Mine B full (P90 threshold),D4 hold,792,0.264,,0.0,
+current loader,Mine B full (P90 threshold),D4R re-confirm,792,0.0,,2.076,
+current loader,Mine B full (P90 threshold),D4C contradiction-only,792,0.021,,0.27,
+current loader,Mine B full (P90 threshold),D4F fast-alert,792,0.018,,1.846,
+rate-aware loader,Mine A full,D2 timer,3407,0.055,0.054,0.0,0.0
+rate-aware loader,Mine A full,D4 hold,3407,0.055,0.054,0.0,0.0
+rate-aware loader,Mine A full,D4R re-confirm,3407,0.0,0.0,2.027,2.03
+rate-aware loader,Mine A full,D4C contradiction-only,3407,0.005,0.006,0.068,0.06
+rate-aware loader,Mine A full,D4F fast-alert,3407,0.016,0.016,1.963,1.96

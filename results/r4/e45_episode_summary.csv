@@ -1,0 +1,11 @@
+scope,policy,episodes,series,clusters,windows_with_error,wrong_h_total,largest_episode_share_pct,largest_episode,missed_alert_h,false_alert_h,selective_risk_pct,wrong_h_per_window_excl_largest,wrong_h_per_window
+Mine A test [classQ90],D4C contradiction-only,25,10,10,328,1162,6.1,loc1_SP12#0 [126-131],692,470,0.4765,0.07515,0.07996
+Mine A test [classQ90],Observer-Empirical,1,1,1,18,54,100.0,loc4_SP4#0 [245-247],54,0,0.0211,0.0,0.00372
+Mine A test [classQ90],Observer-Empirical-u,1,1,1,18,54,100.0,loc4_SP4#0 [245-247],54,0,0.0211,0.0,0.00372
+Mine A test [classQ90],Observer-KF,4,3,3,27,78,57.7,loc4_SP10#0 [133-136],78,0,0.0324,0.00227,0.00537
+Mine A test [classQ90],Observer-KF-u,4,3,3,27,78,57.7,loc4_SP10#0 [133-136],78,0,0.0325,0.00227,0.00537
+Mine B last 30%,D4C contradiction-only,27,1,9,361,1146,9.8,MineB [16907-16924],637,509,0.8375,0.12695,0.1402
+Mine B last 30%,Observer-Empirical,6,1,5,56,149,35.6,MineB [16437-16441],138,11,0.1073,0.01176,0.01823
+Mine B last 30%,Observer-Empirical-u,8,1,5,58,151,35.1,MineB [16437-16441],140,11,0.1089,0.01201,0.01847
+Mine B last 30%,Observer-KF,8,1,7,75,231,22.9,MineB [16437-16441],201,30,0.1597,0.02181,0.02826
+Mine B last 30%,Observer-KF-u,8,1,7,75,231,22.9,MineB [16437-16441],201,30,0.16,0.02181,0.02826

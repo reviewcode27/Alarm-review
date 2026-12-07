@@ -1,0 +1,41 @@
+scope,policy,hours,unknown_pct_all_hours,unknown_pct_while_data_present,alert_switches_per_1000h
+Mine A hourly (loc4) [tau49],D2 timer,78355,0.0,0.0,1.56
+Mine A hourly (loc4) [tau49],D4 hold,78355,6.81,0.0,1.68
+Mine A hourly (loc4) [tau49],D4C contradiction-only,78355,6.92,0.1,1.58
+Mine A hourly (loc4) [tau49],D4R re-confirm,78355,9.27,2.07,1.58
+Mine A hourly (loc4) [tau49],D4F fast-alert,78355,9.21,2.0,1.76
+Mine A hourly (loc4) [tau49],EX exact,78355,14.78,2.89,1.66
+Mine A hourly (loc4) [tau49],EXd q=0.999,78355,13.83,2.51,1.66
+Mine A hourly (loc4) [tau49],EXe q=0.999,78355,12.3,2.35,1.66
+Mine A sub-hourly (loc1-3) [tau49],D2 timer,20945,0.0,0.0,11.46
+Mine A sub-hourly (loc1-3) [tau49],D4 hold,20945,3.58,0.0,11.84
+Mine A sub-hourly (loc1-3) [tau49],D4C contradiction-only,20945,3.69,0.08,11.55
+Mine A sub-hourly (loc1-3) [tau49],D4R re-confirm,20945,5.0,1.31,11.46
+Mine A sub-hourly (loc1-3) [tau49],D4F fast-alert,20945,4.92,1.25,11.65
+Mine A sub-hourly (loc1-3) [tau49],EX exact,20945,8.18,1.67,11.6
+Mine A sub-hourly (loc1-3) [tau49],EXd q=0.999,20945,7.8,1.49,11.6
+Mine A sub-hourly (loc1-3) [tau49],EXe q=0.999,20945,7.22,1.43,11.6
+Mine A hourly (loc4) [classQ90],D2 timer,78355,0.0,0.0,8.28
+Mine A hourly (loc4) [classQ90],D4 hold,78355,6.81,0.0,11.27
+Mine A hourly (loc4) [classQ90],D4C contradiction-only,78355,7.42,0.5,10.43
+Mine A hourly (loc4) [classQ90],D4R re-confirm,78355,9.58,2.34,10.16
+Mine A hourly (loc4) [classQ90],D4F fast-alert,78355,8.99,1.82,11.41
+Mine A hourly (loc4) [classQ90],EX exact,78355,15.43,3.42,11.04
+Mine A hourly (loc4) [classQ90],EXd q=0.999,78355,15.06,3.28,11.04
+Mine A hourly (loc4) [classQ90],EXe q=0.999,78355,14.63,3.23,11.04
+Mine A sub-hourly (loc1-3) [classQ90],D2 timer,20945,0.0,0.0,11.36
+Mine A sub-hourly (loc1-3) [classQ90],D4 hold,20945,3.58,0.0,11.75
+Mine A sub-hourly (loc1-3) [classQ90],D4C contradiction-only,20945,3.69,0.08,11.46
+Mine A sub-hourly (loc1-3) [classQ90],D4R re-confirm,20945,4.99,1.29,11.36
+Mine A sub-hourly (loc1-3) [classQ90],D4F fast-alert,20945,4.9,1.24,11.55
+Mine A sub-hourly (loc1-3) [classQ90],EX exact,20945,8.18,1.66,11.41
+Mine A sub-hourly (loc1-3) [classQ90],EXd q=0.999,20945,7.8,1.48,11.41
+Mine A sub-hourly (loc1-3) [classQ90],EXe q=0.999,20945,7.2,1.42,11.41
+Mine B,D2 timer,17544,0.0,0.0,16.53
+Mine B,D4 hold,17544,2.18,0.0,16.76
+Mine B,D4C contradiction-only,17544,2.18,0.0,16.76
+Mine B,D4R re-confirm,17544,2.27,0.06,16.76
+Mine B,D4F fast-alert,17544,2.27,0.06,16.76
+Mine B,EX exact,17544,2.71,0.28,16.53
+Mine B,EXd q=0.999,17544,2.66,0.25,16.53
+Mine B,EXe q=0.999,17544,2.66,0.25,16.53

@@ -1,0 +1,638 @@
+scope,policy,left_out,coverage_pct,risk_pct
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP12,90.14206,0.03047
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP13,90.16955,0.03037
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP14,90.04177,0.0305
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP3,90.1225,0.03025
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP6,90.01031,0.03052
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP7,90.02588,0.03016
+Mine A test [classQ90],Fusion AND q=0.9,loc1_SP8,90.0324,0.03021
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP1,90.01236,0.03224
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP10,90.43673,0.0222
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP11,89.29405,0.03165
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP12,89.66652,0.03341
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP13,89.69712,0.03265
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP14,89.47217,0.03375
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP15,88.75693,0.03385
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP2,89.12763,0.03407
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP3,89.57712,0.03098
+Mine A test [classQ90],Fusion AND q=0.9,loc4_SP4,89.40363,0.01151
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP12,95.63199,0.06098
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP13,95.63534,0.0608
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP14,95.52941,0.06104
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP3,95.58861,0.06056
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP6,95.47825,0.06109
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP7,95.48389,0.05968
+Mine A test [classQ90],Fusion OR q=0.9,loc1_SP8,95.49464,0.06047
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP1,95.2217,0.06472
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP10,95.28659,0.03434
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP11,95.01164,0.06316
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP12,94.8758,0.06705
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP13,95.23439,0.06531
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP14,94.95361,0.06242
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP15,94.72786,0.06735
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP2,94.78446,0.06052
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP3,95.16006,0.06192
+Mine A test [classQ90],Fusion OR q=0.9,loc4_SP4,94.92988,0.04737
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP12,80.16241,0.03299
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP13,80.16904,0.03289
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP14,80.08692,0.03302
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP3,80.1326,0.03276
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP6,80.09523,0.03303
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP7,80.06784,0.03265
+Mine A test [classQ90],Observer | KF q=0.9,loc1_SP8,80.06648,0.03271
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP1,80.43426,0.03475
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP10,80.27335,0.01019
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP11,79.18578,0.03437
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP12,79.86492,0.03612
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP13,79.8278,0.03533
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP14,79.97584,0.03636
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP15,78.87955,0.03668
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP2,79.32641,0.03356
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP3,79.7215,0.03352
+Mine A test [classQ90],Observer | KF q=0.9,loc4_SP4,80.04192,0.02999
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP12,70.04442,0.01404
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP13,70.04378,0.014
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP14,70.00664,0.01404
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP3,70.02389,0.01394
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP6,69.99193,0.01405
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP7,69.98813,0.01389
+Mine A test [classQ90],Observer | KF-W q=0.9,loc1_SP8,69.98237,0.01391
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP1,70.24132,0.01479
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP10,70.24829,0.0
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP11,69.32908,0.01459
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP12,69.95273,0.01533
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP13,69.87279,0.01501
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP14,70.0687,0.01543
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP15,69.08303,0.01557
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP2,69.57319,0.01563
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP3,69.71859,0.01425
+Mine A test [classQ90],Observer | KF-W q=0.9,loc4_SP4,70.11127,0.01576
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP12,95.03051,0.0314
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP13,95.02781,0.03131
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP14,94.93647,0.03142
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP3,94.98486,0.03118
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP6,94.86407,0.03146
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP7,94.8859,0.03109
+Mine A test [classQ90],Observer | SAITS q=0.9,loc1_SP8,94.89399,0.03114
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP1,94.63014,0.03332
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP10,94.70174,0.0212
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP11,94.37383,0.03253
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP12,94.26181,0.03453
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP13,94.58567,0.03364
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP14,94.36684,0.03476
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP15,94.09843,0.03469
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP2,94.14859,0.03504
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP3,94.54997,0.03188
+Mine A test [classQ90],Observer | SAITS q=0.9,loc4_SP4,94.3598,0.01373
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP12,82.6602,0.00246
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP13,82.66883,0.00245
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP14,82.61021,0.00246
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP3,82.61728,0.00244
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP6,82.59706,0.00246
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP7,82.52819,0.00244
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc1_SP8,82.55267,0.00244
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP1,82.76501,0.0026
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP10,82.63805,0.0027
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP11,81.67246,0.00256
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP12,82.02645,0.00271
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP13,82.26358,0.00264
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP14,82.35906,0.00272
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP15,81.34426,0.00274
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP2,81.80053,0.00275
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP3,82.16425,0.0025
+Mine A test [classQ90],Observer | SAITS-W q=0.9,loc4_SP4,82.27612,0.0
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP12,85.47942,0.02142
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP13,85.44788,0.02137
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP14,85.33488,0.02145
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP3,85.39947,0.02128
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP6,85.28271,0.02147
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP7,85.29591,0.02122
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc1_SP8,85.32861,0.02125
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP1,85.25914,0.02269
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP10,86.27842,0.02327
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP11,84.61447,0.02227
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP12,85.42373,0.02338
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP13,84.93802,0.02299
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP14,84.6159,0.02379
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP15,83.63019,0.02395
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP2,84.46547,0.02397
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP3,84.80397,0.02181
+Mine A test [classQ90],Ours q=0.999 sq=0.99,loc4_SP4,84.55682,0.0
+Mine A test [classQ90],Point | KF,loc1_SP12,100.0,1.03852
+Mine A test [classQ90],Point | KF,loc1_SP13,100.0,1.03082
+Mine A test [classQ90],Point | KF,loc1_SP14,100.0,1.07434
+Mine A test [classQ90],Point | KF,loc1_SP3,100.0,1.03386
+Mine A test [classQ90],Point | KF,loc1_SP6,100.0,1.09915
+Mine A test [classQ90],Point | KF,loc1_SP7,100.0,1.03308
+Mine A test [classQ90],Point | KF,loc1_SP8,100.0,1.08815
+Mine A test [classQ90],Point | KF,loc4_SP1,100.0,1.0706
+Mine A test [classQ90],Point | KF,loc4_SP10,100.0,1.03734
+Mine A test [classQ90],Point | KF,loc4_SP11,100.0,1.13082
+Mine A test [classQ90],Point | KF,loc4_SP12,100.0,1.15215
+Mine A test [classQ90],Point | KF,loc4_SP13,100.0,1.02081
+Mine A test [classQ90],Point | KF,loc4_SP14,100.0,1.16085
+Mine A test [classQ90],Point | KF,loc4_SP15,100.0,1.20212
+Mine A test [classQ90],Point | KF,loc4_SP2,100.0,1.06965
+Mine A test [classQ90],Point | KF,loc4_SP3,100.0,1.06705
+Mine A test [classQ90],Point | KF,loc4_SP4,100.0,1.01326
+Mine A test [classQ90],Point | SAITS,loc1_SP12,100.0,0.3421
+Mine A test [classQ90],Point | SAITS,loc1_SP13,100.0,0.34113
+Mine A test [classQ90],Point | SAITS,loc1_SP14,100.0,0.35427
+Mine A test [classQ90],Point | SAITS,loc1_SP3,100.0,0.34967
+Mine A test [classQ90],Point | SAITS,loc1_SP6,100.0,0.37882
+Mine A test [classQ90],Point | SAITS,loc1_SP7,100.0,0.3295
+Mine A test [classQ90],Point | SAITS,loc1_SP8,100.0,0.37503
+Mine A test [classQ90],Point | SAITS,loc4_SP1,100.0,0.39162
+Mine A test [classQ90],Point | SAITS,loc4_SP10,100.0,0.28183
+Mine A test [classQ90],Point | SAITS,loc4_SP11,100.0,0.38973
+Mine A test [classQ90],Point | SAITS,loc4_SP12,100.0,0.41315
+Mine A test [classQ90],Point | SAITS,loc4_SP13,100.0,0.3786
+Mine A test [classQ90],Point | SAITS,loc4_SP14,100.0,0.39888
+Mine A test [classQ90],Point | SAITS,loc4_SP15,100.0,0.41431
+Mine A test [classQ90],Point | SAITS,loc4_SP2,100.0,0.39517
+Mine A test [classQ90],Point | SAITS,loc4_SP3,100.0,0.38263
+Mine A test [classQ90],Point | SAITS,loc4_SP4,100.0,0.40508
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP12,74.47176,0.02914
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP13,74.48315,0.02905
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP14,74.40333,0.02916
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP3,74.45749,0.02893
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP6,74.41804,0.02917
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP7,74.36715,0.02885
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc1_SP8,74.37862,0.02889
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP1,74.81574,0.03065
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP10,74.57763,0.00798
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP11,73.27525,0.03047
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP12,74.14079,0.03193
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP13,74.05874,0.03125
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP14,74.27782,0.03212
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP15,72.89971,0.03256
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP2,73.45326,0.03216
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP3,73.94536,0.02965
+Mine A test [classQ90],Reconfirm | KF q=0.9,loc4_SP4,74.33732,0.02512
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP12,62.27402,0.01579
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP13,62.2797,0.01574
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP14,62.2476,0.01579
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP3,62.27199,0.01567
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP6,62.23649,0.0158
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP7,62.21793,0.01562
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc1_SP8,62.22364,0.01565
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP1,62.50954,0.01662
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP10,62.48383,0.0
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP11,61.43395,0.01647
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP12,62.19837,0.01725
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP13,62.05667,0.0169
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP14,62.31291,0.01735
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP15,61.13811,0.01759
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP2,61.72982,0.01761
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP3,61.90631,0.01605
+Mine A test [classQ90],Reconfirm | KF-W q=0.9,loc4_SP4,62.37063,0.01772
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP12,90.70523,0.01084
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP13,90.72232,0.01081
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP14,90.63369,0.01085
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP3,90.70573,0.01076
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP6,90.58108,0.01086
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP7,90.56689,0.01073
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc1_SP8,90.58671,0.01075
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP1,90.51828,0.01148
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP10,90.41962,0.00864
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP11,89.78462,0.01127
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP12,89.91286,0.01193
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP13,90.08585,0.01164
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP14,90.08317,0.012
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP15,89.36633,0.01204
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP2,89.53367,0.01214
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP3,90.05498,0.01103
+Mine A test [classQ90],Reconfirm | SAITS q=0.9,loc4_SP4,89.86853,0.00339
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP12,74.51346,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP13,74.51324,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP14,74.4708,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP3,74.47701,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP6,74.47162,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP7,74.37318,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc1_SP8,74.40313,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP1,74.6735,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP10,74.4936,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP11,73.28363,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP12,73.93736,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP13,74.08586,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP14,74.24949,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP15,72.98688,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP2,73.49637,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP3,73.93611,0.0
+Mine A test [classQ90],Reconfirm | SAITS-W q=0.9,loc4_SP4,74.24472,0.0
+Mine B last 30%,Fusion AND q=0.9,B-w100,75.59673,0.01641
+Mine B last 30%,Fusion AND q=0.9,B-w101,75.34186,0.01606
+Mine B last 30%,Fusion AND q=0.9,B-w102,75.05542,0.01597
+Mine B last 30%,Fusion AND q=0.9,B-w103,75.29688,0.01634
+Mine B last 30%,Fusion AND q=0.9,B-w104,75.09141,0.01589
+Mine B last 30%,Fusion AND q=0.9,B-w73,74.9666,0.01628
+Mine B last 30%,Fusion AND q=0.9,B-w74,74.9943,0.01601
+Mine B last 30%,Fusion AND q=0.9,B-w75,75.17718,0.01642
+Mine B last 30%,Fusion AND q=0.9,B-w76,74.90765,0.01636
+Mine B last 30%,Fusion AND q=0.9,B-w77,75.15,0.01651
+Mine B last 30%,Fusion AND q=0.9,B-w78,75.1593,0.01651
+Mine B last 30%,Fusion AND q=0.9,B-w79,75.07058,0.01653
+Mine B last 30%,Fusion AND q=0.9,B-w80,74.86521,0.01658
+Mine B last 30%,Fusion AND q=0.9,B-w81,74.95579,0.01656
+Mine B last 30%,Fusion AND q=0.9,B-w82,74.86583,0.01658
+Mine B last 30%,Fusion AND q=0.9,B-w83,75.22772,0.01616
+Mine B last 30%,Fusion AND q=0.9,B-w84,75.05139,0.01593
+Mine B last 30%,Fusion AND q=0.9,B-w85,74.98373,0.01622
+Mine B last 30%,Fusion AND q=0.9,B-w86,75.16487,0.01604
+Mine B last 30%,Fusion AND q=0.9,B-w87,75.09912,0.01652
+Mine B last 30%,Fusion AND q=0.9,B-w88,74.913,0.01636
+Mine B last 30%,Fusion AND q=0.9,B-w89,74.87575,0.01657
+Mine B last 30%,Fusion AND q=0.9,B-w90,74.9409,0.01656
+Mine B last 30%,Fusion AND q=0.9,B-w91,74.98078,0.01602
+Mine B last 30%,Fusion AND q=0.9,B-w92,75.19219,0.0165
+Mine B last 30%,Fusion AND q=0.9,B-w93,75.04452,0.01654
+Mine B last 30%,Fusion AND q=0.9,B-w94,75.09226,0.01603
+Mine B last 30%,Fusion AND q=0.9,B-w95,75.02849,0.01591
+Mine B last 30%,Fusion AND q=0.9,B-w96,75.18869,0.01602
+Mine B last 30%,Fusion AND q=0.9,B-w97,75.50983,0.00811
+Mine B last 30%,Fusion AND q=0.9,B-w98,75.38887,0.00823
+Mine B last 30%,Fusion AND q=0.9,B-w99,75.4635,0.01623
+Mine B last 30%,Fusion OR q=0.9,B-w100,85.8008,0.09256
+Mine B last 30%,Fusion OR q=0.9,B-w101,85.60555,0.12298
+Mine B last 30%,Fusion OR q=0.9,B-w102,85.22331,0.12233
+Mine B last 30%,Fusion OR q=0.9,B-w103,85.39311,0.11312
+Mine B last 30%,Fusion OR q=0.9,B-w104,85.24501,0.12176
+Mine B last 30%,Fusion OR q=0.9,B-w73,85.10649,0.12473
+Mine B last 30%,Fusion OR q=0.9,B-w74,85.14591,0.12265
+Mine B last 30%,Fusion OR q=0.9,B-w75,85.3467,0.12586
+Mine B last 30%,Fusion OR q=0.9,B-w76,84.91016,0.12554
+Mine B last 30%,Fusion OR q=0.9,B-w77,85.38819,0.12643
+Mine B last 30%,Fusion OR q=0.9,B-w78,85.39998,0.12642
+Mine B last 30%,Fusion OR q=0.9,B-w79,85.33793,0.12651
+Mine B last 30%,Fusion OR q=0.9,B-w80,84.93588,0.12711
+Mine B last 30%,Fusion OR q=0.9,B-w81,85.15986,0.12677
+Mine B last 30%,Fusion OR q=0.9,B-w82,84.98427,0.12704
+Mine B last 30%,Fusion OR q=0.9,B-w83,85.47218,0.1237
+Mine B last 30%,Fusion OR q=0.9,B-w84,85.21622,0.12202
+Mine B last 30%,Fusion OR q=0.9,B-w85,85.1125,0.12436
+Mine B last 30%,Fusion OR q=0.9,B-w86,85.37429,0.12286
+Mine B last 30%,Fusion OR q=0.9,B-w87,85.33235,0.12652
+Mine B last 30%,Fusion OR q=0.9,B-w88,85.00968,0.12541
+Mine B last 30%,Fusion OR q=0.9,B-w89,85.04321,0.12695
+Mine B last 30%,Fusion OR q=0.9,B-w90,85.0457,0.12694
+Mine B last 30%,Fusion OR q=0.9,B-w91,85.14052,0.12273
+Mine B last 30%,Fusion OR q=0.9,B-w92,85.35469,0.12648
+Mine B last 30%,Fusion OR q=0.9,B-w93,85.09099,0.12688
+Mine B last 30%,Fusion OR q=0.9,B-w94,85.1925,0.12296
+Mine B last 30%,Fusion OR q=0.9,B-w95,85.19157,0.12187
+Mine B last 30%,Fusion OR q=0.9,B-w96,85.42042,0.1227
+Mine B last 30%,Fusion OR q=0.9,B-w97,85.73335,0.08641
+Mine B last 30%,Fusion OR q=0.9,B-w98,85.56502,0.11892
+Mine B last 30%,Fusion OR q=0.9,B-w99,85.69154,0.09006
+Mine B last 30%,Observer | KF q=0.9,B-w100,79.30397,0.08059
+Mine B last 30%,Observer | KF q=0.9,B-w101,79.11745,0.1063
+Mine B last 30%,Observer | KF q=0.9,B-w102,78.77866,0.10572
+Mine B last 30%,Observer | KF q=0.9,B-w103,78.95414,0.09507
+Mine B last 30%,Observer | KF q=0.9,B-w104,78.81714,0.1052
+Mine B last 30%,Observer | KF q=0.9,B-w73,78.68921,0.10776
+Mine B last 30%,Observer | KF q=0.9,B-w74,78.70887,0.10599
+Mine B last 30%,Observer | KF q=0.9,B-w75,78.97261,0.10866
+Mine B last 30%,Observer | KF q=0.9,B-w76,78.60674,0.10833
+Mine B last 30%,Observer | KF q=0.9,B-w77,79.00615,0.10916
+Mine B last 30%,Observer | KF q=0.9,B-w78,78.93666,0.10926
+Mine B last 30%,Observer | KF q=0.9,B-w79,78.87647,0.10934
+Mine B last 30%,Observer | KF q=0.9,B-w80,78.46635,0.10991
+Mine B last 30%,Observer | KF q=0.9,B-w81,78.73066,0.10954
+Mine B last 30%,Observer | KF q=0.9,B-w82,78.52157,0.10983
+Mine B last 30%,Observer | KF q=0.9,B-w83,79.03893,0.10686
+Mine B last 30%,Observer | KF q=0.9,B-w84,78.76258,0.10547
+Mine B last 30%,Observer | KF q=0.9,B-w85,78.67427,0.10747
+Mine B last 30%,Observer | KF q=0.9,B-w86,78.93433,0.10615
+Mine B last 30%,Observer | KF q=0.9,B-w87,78.86903,0.10935
+Mine B last 30%,Observer | KF q=0.9,B-w88,78.59594,0.10836
+Mine B last 30%,Observer | KF q=0.9,B-w89,78.54205,0.10981
+Mine B last 30%,Observer | KF q=0.9,B-w90,78.60037,0.10972
+Mine B last 30%,Observer | KF q=0.9,B-w91,78.69145,0.10608
+Mine B last 30%,Observer | KF q=0.9,B-w92,78.95031,0.10924
+Mine B last 30%,Observer | KF q=0.9,B-w93,78.75238,0.10951
+Mine B last 30%,Observer | KF q=0.9,B-w94,78.79654,0.1062
+Mine B last 30%,Observer | KF q=0.9,B-w95,78.7215,0.10536
+Mine B last 30%,Observer | KF q=0.9,B-w96,78.94924,0.10605
+Mine B last 30%,Observer | KF q=0.9,B-w97,79.28358,0.07413
+Mine B last 30%,Observer | KF q=0.9,B-w98,79.10728,0.10118
+Mine B last 30%,Observer | KF q=0.9,B-w99,79.155,0.08202
+Mine B last 30%,Observer | KF-W q=0.9,B-w100,71.95711,0.06553
+Mine B last 30%,Observer | KF-W q=0.9,B-w101,71.79922,0.08427
+Mine B last 30%,Observer | KF-W q=0.9,B-w102,71.5413,0.08375
+Mine B last 30%,Observer | KF-W q=0.9,B-w103,71.64392,0.08588
+Mine B last 30%,Observer | KF-W q=0.9,B-w104,71.6013,0.08331
+Mine B last 30%,Observer | KF-W q=0.9,B-w73,71.52766,0.08529
+Mine B last 30%,Observer | KF-W q=0.9,B-w74,71.48919,0.08396
+Mine B last 30%,Observer | KF-W q=0.9,B-w75,71.77993,0.08601
+Mine B last 30%,Observer | KF-W q=0.9,B-w76,71.41929,0.08578
+Mine B last 30%,Observer | KF-W q=0.9,B-w77,71.79207,0.08642
+Mine B last 30%,Observer | KF-W q=0.9,B-w78,71.72134,0.08651
+Mine B last 30%,Observer | KF-W q=0.9,B-w79,71.6928,0.08654
+Mine B last 30%,Observer | KF-W q=0.9,B-w80,71.36954,0.08694
+Mine B last 30%,Observer | KF-W q=0.9,B-w81,71.59787,0.08666
+Mine B last 30%,Observer | KF-W q=0.9,B-w82,71.38753,0.08691
+Mine B last 30%,Observer | KF-W q=0.9,B-w83,71.79629,0.08464
+Mine B last 30%,Observer | KF-W q=0.9,B-w84,71.55535,0.08352
+Mine B last 30%,Observer | KF-W q=0.9,B-w85,71.50061,0.08508
+Mine B last 30%,Observer | KF-W q=0.9,B-w86,71.67874,0.0841
+Mine B last 30%,Observer | KF-W q=0.9,B-w87,71.6686,0.08657
+Mine B last 30%,Observer | KF-W q=0.9,B-w88,71.42244,0.08579
+Mine B last 30%,Observer | KF-W q=0.9,B-w89,71.3683,0.08694
+Mine B last 30%,Observer | KF-W q=0.9,B-w90,71.47316,0.08681
+Mine B last 30%,Observer | KF-W q=0.9,B-w91,71.49171,0.084
+Mine B last 30%,Observer | KF-W q=0.9,B-w92,71.7232,0.08651
+Mine B last 30%,Observer | KF-W q=0.9,B-w93,71.57863,0.08668
+Mine B last 30%,Observer | KF-W q=0.9,B-w94,71.57882,0.08411
+Mine B last 30%,Observer | KF-W q=0.9,B-w95,71.49839,0.08346
+Mine B last 30%,Observer | KF-W q=0.9,B-w96,71.66909,0.08405
+Mine B last 30%,Observer | KF-W q=0.9,B-w97,71.95526,0.0485
+Mine B last 30%,Observer | KF-W q=0.9,B-w98,71.78401,0.08643
+Mine B last 30%,Observer | KF-W q=0.9,B-w99,71.84122,0.05712
+Mine B last 30%,Observer | SAITS q=0.9,B-w100,78.5892,0.02763
+Mine B last 30%,Observer | SAITS q=0.9,B-w101,78.37807,0.03474
+Mine B last 30%,Observer | SAITS q=0.9,B-w102,78.05546,0.03454
+Mine B last 30%,Observer | SAITS q=0.9,B-w103,78.26132,0.03538
+Mine B last 30%,Observer | SAITS q=0.9,B-w104,78.09061,0.03437
+Mine B last 30%,Observer | SAITS q=0.9,B-w73,77.98276,0.0352
+Mine B last 30%,Observer | SAITS q=0.9,B-w74,78.00545,0.03462
+Mine B last 30%,Observer | SAITS q=0.9,B-w75,78.12809,0.03556
+Mine B last 30%,Observer | SAITS q=0.9,B-w76,77.82257,0.03542
+Mine B last 30%,Observer | SAITS q=0.9,B-w77,78.12572,0.03574
+Mine B last 30%,Observer | SAITS q=0.9,B-w78,78.21817,0.0357
+Mine B last 30%,Observer | SAITS q=0.9,B-w79,78.14123,0.03573
+Mine B last 30%,Observer | SAITS q=0.9,B-w80,78.00845,0.03579
+Mine B last 30%,Observer | SAITS q=0.9,B-w81,78.03141,0.03578
+Mine B last 30%,Observer | SAITS q=0.9,B-w82,77.97122,0.03581
+Mine B last 30%,Observer | SAITS q=0.9,B-w83,78.23683,0.03495
+Mine B last 30%,Observer | SAITS q=0.9,B-w84,78.09206,0.03444
+Mine B last 30%,Observer | SAITS q=0.9,B-w85,78.05138,0.03507
+Mine B last 30%,Observer | SAITS q=0.9,B-w86,78.17417,0.0347
+Mine B last 30%,Observer | SAITS q=0.9,B-w87,78.13937,0.03573
+Mine B last 30%,Observer | SAITS q=0.9,B-w88,77.96486,0.03536
+Mine B last 30%,Observer | SAITS q=0.9,B-w89,77.94827,0.03582
+Mine B last 30%,Observer | SAITS q=0.9,B-w90,78.00659,0.03579
+Mine B last 30%,Observer | SAITS q=0.9,B-w91,78.03627,0.03463
+Mine B last 30%,Observer | SAITS q=0.9,B-w92,78.19273,0.03571
+Mine B last 30%,Observer | SAITS q=0.9,B-w93,78.00721,0.03579
+Mine B last 30%,Observer | SAITS q=0.9,B-w94,78.09759,0.03469
+Mine B last 30%,Observer | SAITS q=0.9,B-w95,78.07467,0.03439
+Mine B last 30%,Observer | SAITS q=0.9,B-w96,78.21797,0.03465
+Mine B last 30%,Observer | SAITS q=0.9,B-w97,78.52442,0.02729
+Mine B last 30%,Observer | SAITS q=0.9,B-w98,78.38197,0.02771
+Mine B last 30%,Observer | SAITS q=0.9,B-w99,78.52536,0.0234
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w100,65.76059,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w101,65.62031,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w102,65.43817,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w103,65.51506,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w104,65.48301,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w73,65.46789,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w74,65.41887,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w75,65.62932,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w76,65.35971,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w77,65.64456,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w78,65.62719,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w79,65.60547,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w80,65.40134,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w81,65.53722,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w82,65.36598,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w83,65.6219,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w84,65.46566,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w85,65.40181,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w86,65.53537,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w87,65.59182,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w88,65.39593,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w89,65.33495,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w90,65.45781,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w91,65.40596,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w92,65.57321,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w93,65.45222,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w94,65.46702,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w95,65.41259,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w96,65.47138,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w97,65.73445,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w98,65.61478,0.0
+Mine B last 30%,Observer | SAITS-W q=0.9,B-w99,65.67463,0.0
+Mine B last 30%,Ours q=0.9,B-w100,82.80832,0.08467
+Mine B last 30%,Ours q=0.9,B-w101,82.56934,0.10919
+Mine B last 30%,Ours q=0.9,B-w102,82.22327,0.10858
+Mine B last 30%,Ours q=0.9,B-w103,82.42866,0.09853
+Mine B last 30%,Ours q=0.9,B-w104,82.24582,0.10806
+Mine B last 30%,Ours q=0.9,B-w73,82.09033,0.11073
+Mine B last 30%,Ours q=0.9,B-w74,82.13475,0.10888
+Mine B last 30%,Ours q=0.9,B-w75,82.39579,0.11164
+Mine B last 30%,Ours q=0.9,B-w76,81.99523,0.11133
+Mine B last 30%,Ours q=0.9,B-w77,82.41247,0.11218
+Mine B last 30%,Ours q=0.9,B-w78,82.34112,0.11227
+Mine B last 30%,Ours q=0.9,B-w79,82.26728,0.11238
+Mine B last 30%,Ours q=0.9,B-w80,81.79263,0.11303
+Mine B last 30%,Ours q=0.9,B-w81,82.08425,0.11263
+Mine B last 30%,Ours q=0.9,B-w82,81.87887,0.11291
+Mine B last 30%,Ours q=0.9,B-w83,82.46307,0.1098
+Mine B last 30%,Ours q=0.9,B-w84,82.17556,0.10836
+Mine B last 30%,Ours q=0.9,B-w85,82.04486,0.11047
+Mine B last 30%,Ours q=0.9,B-w86,82.365,0.10905
+Mine B last 30%,Ours q=0.9,B-w87,82.2921,0.11234
+Mine B last 30%,Ours q=0.9,B-w88,81.95782,0.11139
+Mine B last 30%,Ours q=0.9,B-w89,81.9707,0.11278
+Mine B last 30%,Ours q=0.9,B-w90,81.98001,0.11277
+Mine B last 30%,Ours q=0.9,B-w91,82.08503,0.10901
+Mine B last 30%,Ours q=0.9,B-w92,82.35415,0.11226
+Mine B last 30%,Ours q=0.9,B-w93,82.1283,0.11257
+Mine B last 30%,Ours q=0.9,B-w94,82.18717,0.10914
+Mine B last 30%,Ours q=0.9,B-w95,82.14539,0.10823
+Mine B last 30%,Ours q=0.9,B-w96,82.39114,0.10893
+Mine B last 30%,Ours q=0.9,B-w97,82.71876,0.07105
+Mine B last 30%,Ours q=0.9,B-w98,82.57193,0.10445
+Mine B last 30%,Ours q=0.9,B-w99,82.62968,0.08599
+Mine B last 30%,Point | KF,B-w100,100.0,1.69509
+Mine B last 30%,Point | KF,B-w101,100.0,1.99489
+Mine B last 30%,Point | KF,B-w102,100.0,2.03957
+Mine B last 30%,Point | KF,B-w103,100.0,1.77449
+Mine B last 30%,Point | KF,B-w104,100.0,2.04539
+Mine B last 30%,Point | KF,B-w73,100.0,2.09191
+Mine B last 30%,Point | KF,B-w74,100.0,2.05805
+Mine B last 30%,Point | KF,B-w75,100.0,2.03847
+Mine B last 30%,Point | KF,B-w76,100.0,2.10073
+Mine B last 30%,Point | KF,B-w77,100.0,2.12755
+Mine B last 30%,Point | KF,B-w78,100.0,2.12755
+Mine B last 30%,Point | KF,B-w79,100.0,2.12755
+Mine B last 30%,Point | KF,B-w80,100.0,2.12755
+Mine B last 30%,Point | KF,B-w81,100.0,2.12755
+Mine B last 30%,Point | KF,B-w82,100.0,2.12755
+Mine B last 30%,Point | KF,B-w83,100.0,2.08365
+Mine B last 30%,Point | KF,B-w84,100.0,2.04922
+Mine B last 30%,Point | KF,B-w85,100.0,2.08586
+Mine B last 30%,Point | KF,B-w86,100.0,2.06708
+Mine B last 30%,Point | KF,B-w87,100.0,2.12755
+Mine B last 30%,Point | KF,B-w88,100.0,2.10095
+Mine B last 30%,Point | KF,B-w89,100.0,2.12755
+Mine B last 30%,Point | KF,B-w90,100.0,2.12755
+Mine B last 30%,Point | KF,B-w91,100.0,2.05921
+Mine B last 30%,Point | KF,B-w92,100.0,2.12755
+Mine B last 30%,Point | KF,B-w93,100.0,2.12755
+Mine B last 30%,Point | KF,B-w94,100.0,2.04931
+Mine B last 30%,Point | KF,B-w95,100.0,2.03178
+Mine B last 30%,Point | KF,B-w96,100.0,1.95286
+Mine B last 30%,Point | KF,B-w97,100.0,1.74116
+Mine B last 30%,Point | KF,B-w98,100.0,1.79747
+Mine B last 30%,Point | KF,B-w99,100.0,1.76337
+Mine B last 30%,Point | SAITS,B-w100,100.0,1.22355
+Mine B last 30%,Point | SAITS,B-w101,100.0,1.46728
+Mine B last 30%,Point | SAITS,B-w102,100.0,1.49253
+Mine B last 30%,Point | SAITS,B-w103,100.0,1.45146
+Mine B last 30%,Point | SAITS,B-w104,100.0,1.49483
+Mine B last 30%,Point | SAITS,B-w73,100.0,1.52882
+Mine B last 30%,Point | SAITS,B-w74,100.0,1.50408
+Mine B last 30%,Point | SAITS,B-w75,100.0,1.48533
+Mine B last 30%,Point | SAITS,B-w76,100.0,1.53527
+Mine B last 30%,Point | SAITS,B-w77,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w78,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w79,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w80,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w81,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w82,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w83,100.0,1.52278
+Mine B last 30%,Point | SAITS,B-w84,100.0,1.49762
+Mine B last 30%,Point | SAITS,B-w85,100.0,1.5244
+Mine B last 30%,Point | SAITS,B-w86,100.0,1.51068
+Mine B last 30%,Point | SAITS,B-w87,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w88,100.0,1.53543
+Mine B last 30%,Point | SAITS,B-w89,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w90,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w91,100.0,1.50492
+Mine B last 30%,Point | SAITS,B-w92,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w93,100.0,1.55487
+Mine B last 30%,Point | SAITS,B-w94,100.0,1.49725
+Mine B last 30%,Point | SAITS,B-w95,100.0,1.49534
+Mine B last 30%,Point | SAITS,B-w96,100.0,1.27279
+Mine B last 30%,Point | SAITS,B-w97,100.0,1.19506
+Mine B last 30%,Point | SAITS,B-w98,100.0,1.35198
+Mine B last 30%,Point | SAITS,B-w99,100.0,1.32911
+Mine B last 30%,Reconfirm | KF q=0.9,B-w100,73.16763,0.07038
+Mine B last 30%,Reconfirm | KF q=0.9,B-w101,73.01116,0.09862
+Mine B last 30%,Reconfirm | KF q=0.9,B-w102,72.59763,0.09821
+Mine B last 30%,Reconfirm | KF q=0.9,B-w103,72.75574,0.09556
+Mine B last 30%,Reconfirm | KF q=0.9,B-w104,72.6577,0.0977
+Mine B last 30%,Reconfirm | KF q=0.9,B-w73,72.50804,0.10012
+Mine B last 30%,Reconfirm | KF q=0.9,B-w74,72.51251,0.0985
+Mine B last 30%,Reconfirm | KF q=0.9,B-w75,72.83806,0.10086
+Mine B last 30%,Reconfirm | KF q=0.9,B-w76,72.38726,0.10071
+Mine B last 30%,Reconfirm | KF q=0.9,B-w77,72.90145,0.10128
+Mine B last 30%,Reconfirm | KF q=0.9,B-w78,72.81707,0.1014
+Mine B last 30%,Reconfirm | KF q=0.9,B-w79,72.73641,0.10151
+Mine B last 30%,Reconfirm | KF q=0.9,B-w80,72.22019,0.10224
+Mine B last 30%,Reconfirm | KF q=0.9,B-w81,72.55834,0.10176
+Mine B last 30%,Reconfirm | KF q=0.9,B-w82,72.2841,0.10215
+Mine B last 30%,Reconfirm | KF q=0.9,B-w83,72.95205,0.09912
+Mine B last 30%,Reconfirm | KF q=0.9,B-w84,72.58982,0.09797
+Mine B last 30%,Reconfirm | KF q=0.9,B-w85,72.4818,0.09987
+Mine B last 30%,Reconfirm | KF q=0.9,B-w86,72.79276,0.09855
+Mine B last 30%,Reconfirm | KF q=0.9,B-w87,72.72524,0.10153
+Mine B last 30%,Reconfirm | KF q=0.9,B-w88,72.38071,0.10073
+Mine B last 30%,Reconfirm | KF q=0.9,B-w89,72.30395,0.10212
+Mine B last 30%,Reconfirm | KF q=0.9,B-w90,72.39144,0.10199
+Mine B last 30%,Reconfirm | KF q=0.9,B-w91,72.49399,0.09858
+Mine B last 30%,Reconfirm | KF q=0.9,B-w92,72.82265,0.10139
+Mine B last 30%,Reconfirm | KF q=0.9,B-w93,72.57013,0.10174
+Mine B last 30%,Reconfirm | KF q=0.9,B-w94,72.62996,0.09864
+Mine B last 30%,Reconfirm | KF q=0.9,B-w95,72.52293,0.09791
+Mine B last 30%,Reconfirm | KF q=0.9,B-w96,72.7949,0.09847
+Mine B last 30%,Reconfirm | KF q=0.9,B-w97,73.19195,0.06357
+Mine B last 30%,Reconfirm | KF q=0.9,B-w98,72.96846,0.10034
+Mine B last 30%,Reconfirm | KF q=0.9,B-w99,73.00863,0.07215
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w100,64.43591,0.06837
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w101,64.317,0.08937
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w102,64.00556,0.08893
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w103,64.08575,0.09121
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w104,64.08959,0.08842
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w73,63.99946,0.09056
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w74,63.94781,0.08916
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w75,64.27919,0.09124
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w76,63.87835,0.09111
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w77,64.30996,0.09166
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w78,64.2324,0.09177
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w79,64.19393,0.09182
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w80,63.82786,0.09235
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w81,64.08845,0.09197
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w82,63.83531,0.09234
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w83,64.33125,0.08973
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w84,64.03557,0.08866
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w85,63.97961,0.09032
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w86,64.17419,0.08924
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w87,64.16601,0.09186
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w88,63.88194,0.09112
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w89,63.79932,0.09239
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w90,63.93024,0.0922
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w91,63.95988,0.0892
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w92,64.23178,0.09177
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w93,64.05557,0.09202
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w94,64.06008,0.08928
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w95,63.95723,0.08863
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w96,64.15401,0.0892
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w97,64.48307,0.04937
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w98,64.26466,0.09172
+Mine B last 30%,Reconfirm | KF-W q=0.9,B-w99,64.32408,0.0638
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w100,70.75528,0.00614
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w101,70.56912,0.01458
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w102,70.22373,0.0145
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w103,70.41273,0.01486
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w104,70.23472,0.01444
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w73,70.17332,0.01478
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w74,70.14417,0.01455
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w75,70.25077,0.01494
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w76,69.9361,0.01489
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w77,70.2583,0.01501
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w78,70.39232,0.01498
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w79,70.27629,0.01501
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w80,70.07836,0.01505
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w81,70.10442,0.01505
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w82,70.0492,0.01506
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w83,70.39625,0.01467
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w84,70.22685,0.01447
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w85,70.19094,0.01473
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w86,70.34047,0.01457
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w87,70.27071,0.01501
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w88,70.08308,0.01486
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w89,70.03369,0.01506
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w90,70.10753,0.01505
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w91,70.16274,0.01455
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w92,70.35633,0.01499
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w93,70.20246,0.01502
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w94,70.25376,0.01457
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w95,70.20891,0.01445
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w96,70.39629,0.01455
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w97,70.73326,0.01385
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w98,70.54619,0.01407
+Mine B last 30%,Reconfirm | SAITS q=0.9,B-w99,70.69218,0.0104
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w100,58.07186,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w101,57.95053,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w102,57.73526,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w103,57.81967,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w104,57.78341,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w73,57.75545,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w74,57.68903,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w75,57.92054,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w76,57.62947,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w77,57.94032,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w78,57.9124,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w79,57.87207,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w80,57.62947,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w81,57.79762,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w82,57.59039,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w83,57.94236,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w84,57.74687,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w85,57.68372,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w86,57.8355,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w87,57.86649,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w88,57.66426,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w89,57.59411,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w90,57.70641,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w91,57.67716,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w92,57.89689,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w93,57.75543,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w94,57.77069,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w95,57.69839,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w96,57.76777,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w97,58.07982,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w98,57.92419,0.0
+Mine B last 30%,Reconfirm | SAITS-W q=0.9,B-w99,57.986,0.0

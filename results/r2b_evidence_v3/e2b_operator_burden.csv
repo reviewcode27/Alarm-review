@@ -1,0 +1,109 @@
+scope,policy,hours,unknown_pct_all_hours,unknown_pct_while_data_present
+Mine A hourly (loc4) [tau49],D4 hold,78355,6.81,0.0
+Mine A hourly (loc4) [tau49],D4C contradiction-only,78355,6.92,0.1
+Mine A hourly (loc4) [tau49],D4R re-confirm,78355,9.27,2.07
+Mine A hourly (loc4) [tau49],EX exact,78355,14.78,2.89
+Mine A hourly (loc4) [tau49],EXe q=0.9,78355,4.77,0.94
+Mine A hourly (loc4) [tau49],EXb q=0.9,78355,4.77,0.94
+Mine A hourly (loc4) [tau49],EXf q=0.9 sq=0.95,78355,3.11,0.58
+Mine A hourly (loc4) [tau49],EXf q=0.9 sq=0.99,78355,3.81,0.75
+Mine A hourly (loc4) [tau49],EXf q=0.9 sq=0.999,78355,4.5,0.88
+Mine A hourly (loc4) [tau49],EXe q=0.95,78355,5.87,1.15
+Mine A hourly (loc4) [tau49],EXb q=0.95,78355,5.87,1.15
+Mine A hourly (loc4) [tau49],EXf q=0.95 sq=0.95,78355,3.11,0.62
+Mine A hourly (loc4) [tau49],EXf q=0.95 sq=0.99,78355,4.09,0.83
+Mine A hourly (loc4) [tau49],EXf q=0.95 sq=0.999,78355,5.4,1.06
+Mine A hourly (loc4) [tau49],EXe q=0.99,78355,8.53,1.65
+Mine A hourly (loc4) [tau49],EXb q=0.99,78355,8.53,1.65
+Mine A hourly (loc4) [tau49],EXf q=0.99 sq=0.95,78355,3.26,0.67
+Mine A hourly (loc4) [tau49],EXf q=0.99 sq=0.99,78355,4.53,0.98
+Mine A hourly (loc4) [tau49],EXf q=0.99 sq=0.999,78355,7.4,1.47
+Mine A hourly (loc4) [tau49],EXe q=0.999,78355,12.36,2.37
+Mine A hourly (loc4) [tau49],EXb q=0.999,78355,12.36,2.37
+Mine A hourly (loc4) [tau49],EXf q=0.999 sq=0.95,78355,3.38,0.7
+Mine A hourly (loc4) [tau49],EXf q=0.999 sq=0.99,78355,4.71,1.03
+Mine A hourly (loc4) [tau49],EXf q=0.999 sq=0.999,78355,9.77,1.95
+Mine A sub-hourly (loc1-3) [tau49],D4 hold,20945,3.58,0.0
+Mine A sub-hourly (loc1-3) [tau49],D4C contradiction-only,20945,3.69,0.08
+Mine A sub-hourly (loc1-3) [tau49],D4R re-confirm,20945,5.0,1.31
+Mine A sub-hourly (loc1-3) [tau49],EX exact,20945,8.18,1.67
+Mine A sub-hourly (loc1-3) [tau49],EXe q=0.9,20945,2.49,0.5
+Mine A sub-hourly (loc1-3) [tau49],EXb q=0.9,20945,2.49,0.5
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.9 sq=0.95,20945,1.58,0.34
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.9 sq=0.99,20945,2.06,0.4
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.9 sq=0.999,20945,2.2,0.42
+Mine A sub-hourly (loc1-3) [tau49],EXe q=0.95,20945,3.08,0.62
+Mine A sub-hourly (loc1-3) [tau49],EXb q=0.95,20945,3.08,0.62
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.95 sq=0.95,20945,1.64,0.34
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.95 sq=0.99,20945,2.38,0.47
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.95 sq=0.999,20945,2.65,0.54
+Mine A sub-hourly (loc1-3) [tau49],EXe q=0.99,20945,4.94,1.02
+Mine A sub-hourly (loc1-3) [tau49],EXb q=0.99,20945,4.94,1.02
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.99 sq=0.95,20945,2.04,0.44
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.99 sq=0.99,20945,3.06,0.63
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.99 sq=0.999,20945,3.85,0.81
+Mine A sub-hourly (loc1-3) [tau49],EXe q=0.999,20945,7.23,1.44
+Mine A sub-hourly (loc1-3) [tau49],EXb q=0.999,20945,7.23,1.44
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.999 sq=0.95,20945,2.7,0.57
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.999 sq=0.99,20945,3.83,0.8
+Mine A sub-hourly (loc1-3) [tau49],EXf q=0.999 sq=0.999,20945,5.23,1.12
+Mine A hourly (loc4) [classQ90],D4 hold,78355,6.81,0.0
+Mine A hourly (loc4) [classQ90],D4C contradiction-only,78355,7.42,0.5
+Mine A hourly (loc4) [classQ90],D4R re-confirm,78355,9.58,2.34
+Mine A hourly (loc4) [classQ90],EX exact,78355,15.43,3.42
+Mine A hourly (loc4) [classQ90],EXe q=0.9,78355,7.65,1.86
+Mine A hourly (loc4) [classQ90],EXb q=0.9,78355,7.65,1.86
+Mine A hourly (loc4) [classQ90],EXf q=0.9 sq=0.95,78355,5.58,1.43
+Mine A hourly (loc4) [classQ90],EXf q=0.9 sq=0.99,78355,6.17,1.61
+Mine A hourly (loc4) [classQ90],EXf q=0.9 sq=0.999,78355,7.34,1.8
+Mine A hourly (loc4) [classQ90],EXe q=0.95,78355,9.06,2.18
+Mine A hourly (loc4) [classQ90],EXb q=0.95,78355,9.06,2.18
+Mine A hourly (loc4) [classQ90],EXf q=0.95 sq=0.95,78355,5.72,1.54
+Mine A hourly (loc4) [classQ90],EXf q=0.95 sq=0.99,78355,6.6,1.78
+Mine A hourly (loc4) [classQ90],EXf q=0.95 sq=0.999,78355,8.55,2.09
+Mine A hourly (loc4) [classQ90],EXe q=0.99,78355,11.83,2.66
+Mine A hourly (loc4) [classQ90],EXb q=0.99,78355,11.83,2.66
+Mine A hourly (loc4) [classQ90],EXf q=0.99 sq=0.95,78355,5.79,1.58
+Mine A hourly (loc4) [classQ90],EXf q=0.99 sq=0.99,78355,7.04,1.92
+Mine A hourly (loc4) [classQ90],EXf q=0.99 sq=0.999,78355,10.66,2.47
+Mine A hourly (loc4) [classQ90],EXe q=0.999,78355,14.67,3.24
+Mine A hourly (loc4) [classQ90],EXb q=0.999,78355,14.67,3.24
+Mine A hourly (loc4) [classQ90],EXf q=0.999 sq=0.95,78355,6.12,1.67
+Mine A hourly (loc4) [classQ90],EXf q=0.999 sq=0.99,78355,7.45,2.03
+Mine A hourly (loc4) [classQ90],EXf q=0.999 sq=0.999,78355,12.81,2.93
+Mine A sub-hourly (loc1-3) [classQ90],D4 hold,20945,3.58,0.0
+Mine A sub-hourly (loc1-3) [classQ90],D4C contradiction-only,20945,3.69,0.08
+Mine A sub-hourly (loc1-3) [classQ90],D4R re-confirm,20945,4.99,1.29
+Mine A sub-hourly (loc1-3) [classQ90],EX exact,20945,8.18,1.66
+Mine A sub-hourly (loc1-3) [classQ90],EXe q=0.9,20945,2.44,0.47
+Mine A sub-hourly (loc1-3) [classQ90],EXb q=0.9,20945,2.44,0.47
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.9 sq=0.95,20945,1.57,0.33
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.9 sq=0.99,20945,2.04,0.39
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.9 sq=0.999,20945,2.16,0.4
+Mine A sub-hourly (loc1-3) [classQ90],EXe q=0.95,20945,3.05,0.59
+Mine A sub-hourly (loc1-3) [classQ90],EXb q=0.95,20945,3.05,0.59
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.95 sq=0.95,20945,1.62,0.33
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.95 sq=0.99,20945,2.35,0.44
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.95 sq=0.999,20945,2.62,0.51
+Mine A sub-hourly (loc1-3) [classQ90],EXe q=0.99,20945,4.88,0.98
+Mine A sub-hourly (loc1-3) [classQ90],EXb q=0.99,20945,4.88,0.98
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.99 sq=0.95,20945,2.0,0.43
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.99 sq=0.99,20945,3.03,0.62
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.99 sq=0.999,20945,3.82,0.79
+Mine A sub-hourly (loc1-3) [classQ90],EXe q=0.999,20945,7.21,1.43
+Mine A sub-hourly (loc1-3) [classQ90],EXb q=0.999,20945,7.21,1.43
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.999 sq=0.95,20945,2.68,0.56
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.999 sq=0.99,20945,3.81,0.79
+Mine A sub-hourly (loc1-3) [classQ90],EXf q=0.999 sq=0.999,20945,5.19,1.09
+Mine B,D4 hold,17544,2.18,0.0
+Mine B,D4C contradiction-only,17544,2.18,0.0
+Mine B,D4R re-confirm,17544,2.27,0.06
+Mine B,EX exact,17544,2.71,0.28
+Mine B,EXe q=0.9,17544,2.49,0.17
+Mine B,EXb q=0.9,17544,2.49,0.17
+Mine B,EXe q=0.95,17544,2.52,0.18
+Mine B,EXb q=0.95,17544,2.52,0.18
+Mine B,EXe q=0.99,17544,2.62,0.23
+Mine B,EXb q=0.99,17544,2.62,0.23
+Mine B,EXe q=0.999,17544,2.66,0.25
+Mine B,EXb q=0.999,17544,2.66,0.25

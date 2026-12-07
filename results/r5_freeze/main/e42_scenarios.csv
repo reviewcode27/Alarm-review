@@ -1,0 +1,65 @@
+scope,scenario,policy,windows,wrong_h,wrong_lo,wrong_hi,unknown_h,unknown_lo,unknown_hi,missed_alert_h,false_alert_h,returns_rejected_pct,corrupt_trusted_pct,conflict_windows_pct
+Mine A test [classQ90],random,D2 timer,14533,0.1841,0.0968,0.328,0.0,0.0,0.0,0.1034,0.0808,0.0,0.0,0.0
+Mine A test [classQ90],random,D4C contradiction-only,14533,0.08,0.0384,0.1394,3.926,3.844,3.97,0.0476,0.0323,0.0,0.0,0.0
+Mine A test [classQ90],random,D4R re-confirm,14533,0.0756,0.0359,0.136,4.988,4.905,5.042,0.044,0.0316,0.0,0.0,0.0
+Mine A test [classQ90],random,EX,14533,0.0,0.0,0.0,8.589,8.471,8.672,0.0,0.0,0.0,0.0,0.0
+Mine A test [classQ90],random,EX-u,14533,0.0,0.0,0.0,8.667,8.549,8.742,0.0,0.0,0.34,0.0,0.0
+Mine A test [classQ90],random,KF mean + alert,14533,0.223,0.1481,0.3131,0.0,0.0,0.0,0.0778,0.1452,0.0,0.0,0.0
+Mine A test [classQ90],random,LOCF + alert,14533,0.3044,0.1951,0.4325,0.0,0.0,0.0,0.0662,0.2382,0.0,0.0,0.0
+Mine A test [classQ90],random,Linear interp + alert (hindsight),14533,0.1301,0.069,0.217,0.0,0.0,0.0,0.0775,0.0526,0.0,0.0,0.0
+Mine A test [classQ90],random,Observer-Empirical,14533,0.0037,0.0,0.0117,3.091,2.341,4.08,0.0037,0.0,0.34,0.0,0.0
+Mine A test [classQ90],random,Observer-Empirical (v3),14533,0.0037,0.0,0.0112,3.09,2.332,4.063,0.0037,0.0,0.34,0.0,0.0
+Mine A test [classQ90],random,Observer-Empirical-u,14533,0.0037,0.0,0.0111,3.135,2.339,4.208,0.0037,0.0,0.34,0.0,0.0
+Mine A test [classQ90],random,Observer-KF,14533,0.0054,0.0,0.0134,4.16,3.575,4.783,0.0054,0.0,0.0,0.0,0.0
+Mine A test [classQ90],random,Observer-KF-u,14533,0.0054,0.0,0.0133,4.208,3.601,4.86,0.0054,0.0,0.34,0.0,0.0
+Mine A test [classQ90],random,Reference (uninterrupted),14533,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,D4C contradiction-only,14533,0.1078,0.0486,0.1837,5.483,5.369,5.541,0.0431,0.0647,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,D4R re-confirm,14533,0.0927,0.0439,0.1592,5.505,5.401,5.562,0.0431,0.0495,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,EX,14533,0.0069,0.0034,0.0105,9.646,9.532,9.714,0.0,0.0069,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,EX-u,14533,0.0064,0.0033,0.0103,9.67,9.546,9.737,0.0,0.0064,28.23,71.77,0.0
+Mine A test [classQ90],spike_return,Observer-Empirical,14533,0.0099,0.0037,0.0173,3.681,2.844,4.674,0.003,0.0069,28.23,0.0,0.0
+Mine A test [classQ90],spike_return,Observer-Empirical (v3),14533,0.0101,0.0037,0.0171,3.608,2.737,4.694,0.0032,0.0069,28.23,0.0,0.0
+Mine A test [classQ90],spike_return,Observer-Empirical-u,14533,0.0099,0.0036,0.0186,3.623,2.752,4.746,0.0035,0.0064,28.23,71.77,0.0
+Mine A test [classQ90],spike_return,Observer-KF,14533,0.0123,0.004,0.0237,4.723,4.065,5.441,0.0054,0.0069,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,Observer-KF-u,14533,0.0118,0.0038,0.0228,4.736,4.046,5.471,0.0054,0.0064,28.23,71.77,0.0
+Mine A test [classQ90],stuck_return,D4C contradiction-only,14533,0.1148,0.0604,0.1906,3.928,3.846,3.975,0.069,0.0458,0.0,0.0,0.0
+Mine A test [classQ90],stuck_return,D4R re-confirm,14533,0.0861,0.0413,0.1481,5.005,4.906,5.058,0.048,0.0382,0.0,0.0,0.0
+Mine A test [classQ90],stuck_return,EX,14533,0.0035,0.0015,0.0069,8.613,8.494,8.688,0.0023,0.0012,0.0,0.0,0.0
+Mine A test [classQ90],stuck_return,EX-u,14533,0.0031,0.0014,0.0061,8.701,8.586,8.784,0.0021,0.001,1.38,98.62,0.0
+Mine A test [classQ90],stuck_return,Observer-Empirical,14533,0.008,0.0021,0.0173,3.105,2.327,4.095,0.0068,0.0012,1.38,0.0,0.0
+Mine A test [classQ90],stuck_return,Observer-Empirical (v3),14533,0.008,0.0022,0.0168,3.105,2.323,4.171,0.0068,0.0012,1.38,0.0,0.0
+Mine A test [classQ90],stuck_return,Observer-Empirical-u,14533,0.0072,0.0017,0.0154,3.151,2.379,4.122,0.0063,0.001,1.38,98.62,0.0
+Mine A test [classQ90],stuck_return,Observer-KF,14533,0.0115,0.0041,0.0225,4.184,3.584,4.828,0.0103,0.0012,0.0,0.0,0.0
+Mine A test [classQ90],stuck_return,Observer-KF-u,14533,0.0102,0.0037,0.0191,4.241,3.612,4.896,0.0092,0.001,1.38,98.62,0.0
+Mine B last 30%,random,D2 timer,8174,0.3884,0.1395,0.6845,0.0,0.0,0.0,0.2142,0.1742,0.0,0.0,0.0
+Mine B last 30%,random,D4C contradiction-only,8174,0.1402,0.0495,0.2422,3.906,3.795,3.996,0.0779,0.0623,0.0,0.0,0.0
+Mine B last 30%,random,D4R re-confirm,8174,0.1322,0.0549,0.2315,4.917,4.806,4.998,0.0722,0.0601,0.0,0.0,0.0
+Mine B last 30%,random,EX,8174,0.0,0.0,0.0,8.501,8.374,8.601,0.0,0.0,0.0,0.0,0.0
+Mine B last 30%,random,EX-u,8174,0.0,0.0,0.0,8.579,8.452,8.678,0.0,0.0,0.11,0.0,0.0
+Mine B last 30%,random,KF mean + alert,8174,0.4195,0.1642,0.72,0.0,0.0,0.0,0.1669,0.2526,0.0,0.0,0.0
+Mine B last 30%,random,LOCF + alert,8174,0.4195,0.1555,0.714,0.0,0.0,0.0,0.1669,0.2526,0.0,0.0,0.0
+Mine B last 30%,random,Linear interp + alert (hindsight),8174,0.2559,0.0912,0.4532,0.0,0.0,0.0,0.163,0.093,0.0,0.0,0.0
+Mine B last 30%,random,Observer-Empirical,8174,0.0146,0.0032,0.0291,3.701,3.165,4.299,0.0133,0.0012,7.16,0.0,0.0
+Mine B last 30%,random,Observer-Empirical (v3),8174,0.0182,0.004,0.0359,3.664,3.114,4.187,0.0169,0.0013,7.16,0.0,0.0
+Mine B last 30%,random,Observer-Empirical-u,8174,0.0147,0.0035,0.0302,3.73,3.169,4.26,0.0135,0.0012,0.11,0.0,0.0
+Mine B last 30%,random,Observer-KF,8174,0.0283,0.0102,0.0501,2.947,2.376,3.557,0.0246,0.0037,0.0,0.0,0.0
+Mine B last 30%,random,Observer-KF-u,8174,0.0283,0.0103,0.0507,2.984,2.433,3.586,0.0246,0.0037,0.11,0.0,0.0
+Mine B last 30%,random,Reference (uninterrupted),8174,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine B last 30%,spike_return,D4C contradiction-only,8174,0.1735,0.0684,0.3181,4.583,4.418,4.724,0.0713,0.1022,0.0,0.0,0.0
+Mine B last 30%,spike_return,D4R re-confirm,8174,0.1513,0.0643,0.2544,5.148,5.024,5.242,0.071,0.0804,0.0,0.0,0.0
+Mine B last 30%,spike_return,EX,8174,0.0094,0.0034,0.0171,8.972,8.816,9.102,0.0,0.0094,0.0,0.0,0.0
+Mine B last 30%,spike_return,EX-u,8174,0.0084,0.0035,0.015,9.309,9.172,9.428,0.0,0.0084,38.39,61.61,0.0
+Mine B last 30%,spike_return,Observer-Empirical,8174,0.0279,0.0078,0.0528,4.287,3.671,4.921,0.0169,0.011,99.9,0.0,0.0
+Mine B last 30%,spike_return,Observer-Empirical (v3),8174,0.0279,0.0082,0.0537,4.285,3.665,4.859,0.0169,0.011,99.9,0.0,0.0
+Mine B last 30%,spike_return,Observer-Empirical-u,8174,0.0826,0.0351,0.1407,4.512,3.921,5.095,0.015,0.0675,38.39,61.61,0.0
+Mine B last 30%,spike_return,Observer-KF,8174,0.0398,0.0143,0.0686,3.181,2.525,3.764,0.0246,0.0152,0.0,0.0,0.0
+Mine B last 30%,spike_return,Observer-KF-u,8174,0.0377,0.0137,0.0654,3.287,2.684,3.914,0.0245,0.0132,38.39,61.61,0.0
+Mine B last 30%,stuck_return,D4C contradiction-only,8174,0.2247,0.0898,0.3826,3.877,3.761,3.955,0.1236,0.1012,0.0,0.0,0.0
+Mine B last 30%,stuck_return,D4R re-confirm,8174,0.1551,0.0618,0.267,4.942,4.838,5.032,0.0822,0.0729,0.0,0.0,0.0
+Mine B last 30%,stuck_return,EX,8174,0.0075,0.0021,0.0138,8.543,8.389,8.672,0.0037,0.0038,0.0,0.0,0.0
+Mine B last 30%,stuck_return,EX-u,8174,0.0057,0.0013,0.0107,8.691,8.544,8.832,0.0029,0.0028,7.88,92.12,0.0
+Mine B last 30%,stuck_return,Observer-Empirical,8174,0.0314,0.009,0.0589,3.864,3.322,4.433,0.0252,0.0062,51.91,0.0,0.0
+Mine B last 30%,stuck_return,Observer-Empirical (v3),8174,0.0314,0.0099,0.0581,3.864,3.277,4.447,0.0252,0.0062,51.91,0.0,0.0
+Mine B last 30%,stuck_return,Observer-Empirical-u,8174,0.0297,0.0081,0.0557,3.809,3.258,4.421,0.025,0.0048,7.88,92.12,0.0
+Mine B last 30%,stuck_return,Observer-KF,8174,0.0427,0.0154,0.0733,2.982,2.403,3.612,0.0322,0.0105,0.0,0.0,0.0
+Mine B last 30%,stuck_return,Observer-KF-u,8174,0.0373,0.0134,0.0671,3.05,2.434,3.637,0.0292,0.0081,7.88,92.12,0.0

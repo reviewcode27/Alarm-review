@@ -1,0 +1,7 @@
+basis,group,rows_or_hours,q90
+raw training rows (current definition),all,303151,49.0
+raw training rows,hourly loggers (loc4),51470,29.0
+raw training rows,sub-hourly loggers (loc1-3),251681,52.0
+hourly training values (one per sensor-hour),all,62747,33.0
+hourly training values,hourly loggers (loc4),48401,29.0
+hourly training values,sub-hourly loggers (loc1-3),14346,49.8

@@ -1,0 +1,107 @@
+r5 freeze v2 (2026-12-05): r4 v1.4 loose-return rule, checks R6-R7; v1: first freeze run
+Observer: v4 (2026-12-05): falsification latch (latch=False = v3: plausibility gate + return confirmation)
+Round 4 code: r4 v1.4 (2026-12-05): loosely confirmed return (agreement beyond ep_tol) tests the evidence but does not narrow the set; v1.3: final protocol (return always checked against forward evidence; OEMU endpoint at evidence bound); v1.2: falsification latch (observer v4), contradicts/first_wrong, v3 comparison; v1.1: observe_u ep_tol; r4 v1 (2026-12-04): verification, untrusted return, conformal audit, operations, episodes, compute
+A. Checks
+   exhaustive alarm verification (V1-V7, k = 2, 3, 4): 25 of 25 checks pass
+   [PASS] R1 missing-candidate-missing-candidate-trusted
+   [PASS] R2 consecutive rejected candidates
+   [PASS] R3 readings within tolerance across the threshold
+   [PASS] R4 latch persists across a rejected candidate
+   [PASS] R5 unexplained confirmed return -> exact observer
+   [PASS] R6 loosely confirmed return never narrows the set
+   [PASS] R7 Round 4 code is r4 v1.4
+   planted error 'double advancement, no-evidence branch': detected
+   planted error 'double advancement, evidence branch': detected
+   planted error 'rejected candidate treated as trusted': detected
+   planted error 'confirmation ignores the tolerance': detected
+   => ALL CHECKS PASS
+
+B. Main evaluation with the final protocol (536 s)  [slow part]
+
+   Table I rows from the final run (random outages):
+                 scope                            policy  windows  stale_pct  contradicting_windows  wrong_h  unknown_h  falsified_windows_pct
+Mine A test [classQ90]                          D2 timer    14533       47.5                    421   0.1841       0.00                   0.00
+Mine A test [classQ90]            D4C contradiction-only    14533       11.6                    421   0.0800       3.93                   0.00
+Mine A test [classQ90]                    D4R re-confirm    14533       11.6                    421   0.0756       4.99                   0.00
+Mine A test [classQ90]                                EX    14533        0.0                    421   0.0000       8.59                   0.00
+Mine A test [classQ90]                              EX-u    14533        0.0                    421   0.0000       8.67                   0.00
+Mine A test [classQ90]                   KF mean + alert    14533       32.8                    421   0.2230       0.00                   0.00
+Mine A test [classQ90]                      LOCF + alert    14533       29.2                    421   0.3044       0.00                   0.00
+Mine A test [classQ90] Linear interp + alert (hindsight)    14533       24.2                    421   0.1301       0.00                   0.00
+Mine A test [classQ90]                Observer-Empirical    14533        0.2                    421   0.0037       3.09                   0.12
+Mine A test [classQ90]           Observer-Empirical (v3)    14533        0.2                    421   0.0037       3.09                   0.00
+Mine A test [classQ90]              Observer-Empirical-u    14533        0.2                    421   0.0037       3.13                   0.12
+Mine A test [classQ90]                       Observer-KF    14533        0.7                    421   0.0054       4.16                   0.00
+Mine A test [classQ90]                     Observer-KF-u    14533        0.7                    421   0.0054       4.21                   0.00
+Mine A test [classQ90]         Reference (uninterrupted)    14533        0.0                    421   0.0000       0.00                   0.00
+       Mine B last 30%                          D2 timer     8174       68.6                    385   0.3884       0.00                   0.00
+       Mine B last 30%            D4C contradiction-only     8174       20.5                    385   0.1402       3.91                   0.00
+       Mine B last 30%                    D4R re-confirm     8174       20.5                    385   0.1322       4.92                   0.00
+       Mine B last 30%                                EX     8174        0.0                    385   0.0000       8.50                   0.00
+       Mine B last 30%                              EX-u     8174        0.0                    385   0.0000       8.58                   0.00
+       Mine B last 30%                   KF mean + alert     8174       52.5                    385   0.4195       0.00                   0.00
+       Mine B last 30%                      LOCF + alert     8174       52.5                    385   0.4195       0.00                   0.00
+       Mine B last 30% Linear interp + alert (hindsight)     8174       20.5                    385   0.2559       0.00                   0.00
+       Mine B last 30%                Observer-Empirical     8174        2.6                    385   0.0146       3.70                   5.13
+       Mine B last 30%           Observer-Empirical (v3)     8174        2.6                    385   0.0182       3.66                   0.00
+       Mine B last 30%              Observer-Empirical-u     8174        2.6                    385   0.0144       3.75                   6.57
+       Mine B last 30%                       Observer-KF     8174        4.4                    385   0.0283       2.95                   0.00
+       Mine B last 30%                     Observer-KF-u     8174        4.4                    385   0.0283       2.98                   0.00
+       Mine B last 30%         Reference (uninterrupted)     8174        0.0                    385   0.0000       0.00                   0.00
+
+C. Window-level Kalman evidence without the outage length (H = 24 h) (1081 s)
+   calibration outages and real-time radius at q=0.9: Mine A hourly (loc4): n=2,843, c=2.714; Mine A sub-hourly (loc1-3): n=647, c=2.583; Mine B: n=742, c=2.957
+                 scope        variant    q  windows  wrong_windows  window_error_pct  binom_upper_pct_indep_approx  traj_coverage_pct  coverage_pct  budget_pct
+Mine A test [classQ90] known duration 0.80    14533              8             0.055                         0.108              76.03          73.4        20.0
+Mine A test [classQ90] known duration 0.90    14533              8             0.055                         0.108              87.60          68.8        10.0
+Mine A test [classQ90] known duration 0.95    14533              8             0.055                         0.108              93.17          65.5         5.0
+Mine A test [classQ90] known duration 0.99    14533              0             0.000                         0.025              98.05          60.6         1.0
+Mine A test [classQ90]      real-time 0.80    14533              8             0.055                         0.108              80.48          72.5        20.0
+Mine A test [classQ90]      real-time 0.90    14533              8             0.055                         0.108              89.36          68.3        10.0
+Mine A test [classQ90]      real-time 0.95    14533              8             0.055                         0.108              94.09          65.3         5.0
+Mine A test [classQ90]      real-time 0.99    14533              0             0.000                         0.025              98.30          60.5         1.0
+       Mine B last 30% known duration 0.80     8174             47             0.575                         0.764              85.97          77.6        20.0
+       Mine B last 30% known duration 0.90     8174             29             0.355                         0.509              91.69          73.5        10.0
+       Mine B last 30% known duration 0.95     8174             27             0.330                         0.480              94.38          70.1         5.0
+       Mine B last 30% known duration 0.99     8174             18             0.220                         0.348              98.43          63.8         1.0
+       Mine B last 30%      real-time 0.80     8174             43             0.526                         0.708              90.37          76.4        20.0
+       Mine B last 30%      real-time 0.90     8174             27             0.330                         0.480              93.23          72.8        10.0
+       Mine B last 30%      real-time 0.95     8174             27             0.330                         0.480              94.75          70.1         5.0
+       Mine B last 30%      real-time 0.99     8174             18             0.220                         0.348              98.48          63.8         1.0
+
+D. Recorded outages, test periods only (1101 s)
+ scope gap_class                 policy  gaps  hours  shown  unknown  verified  conditional_or_unsupported  contradicted  return_unsupported
+Mine A     1-2 h                     EX    64    516    438       78       438                           0             0                   0
+Mine A     1-2 h            Observer-KF    64    516    498       18       438                          60             0                  38
+Mine A     1-2 h     Observer-Empirical    64    516    494       22       438                          56             0                  34
+Mine A     1-2 h D4C contradiction-only    64    516    514        2       438                          76             0                  42
+Mine A     1-2 h         D4R re-confirm    64    516    500       16       438                          62             0                  39
+Mine A     3-6 h                     EX    24    249    142      107       142                           0             0                   0
+Mine A     3-6 h            Observer-KF    24    249    222       27       142                          80             0                  16
+Mine A     3-6 h     Observer-Empirical    24    249    220       29       142                          78             0                  17
+Mine A     3-6 h D4C contradiction-only    24    249    249        0       142                         107             0                  24
+Mine A     3-6 h         D4R re-confirm    24    249    228       21       142                          86             0                  21
+Mine A      >6 h                     EX   182   4038   1657     2381      1657                           0             0                   0
+Mine A      >6 h            Observer-KF   182   4038   3207      831      1657                        1550             0                  83
+Mine A      >6 h     Observer-Empirical   182   4038   3526      512      1657                        1869             0                 118
+Mine A      >6 h D4C contradiction-only   182   4038   2769     1269      1657                        1112             0                 167
+Mine A      >6 h         D4R re-confirm   182   4038   2400     1638      1657                         743             0                   0
+Mine B     3-6 h                     EX     2     34     24       10        24                           0             0                   0
+Mine B     3-6 h            Observer-KF     2     34     34        0        24                          10             0                   2
+Mine B     3-6 h     Observer-Empirical     2     34     34        0        24                          10             0                   2
+Mine B     3-6 h D4C contradiction-only     2     34     34        0        24                          10             0                   2
+Mine B     3-6 h         D4R re-confirm     2     34     34        0        24                          10             0                   2
+Mine B     1-2 h                     EX    47    518    515        3       515                           0             0                   0
+Mine B     1-2 h            Observer-KF    47    518    518        0       515                           3             0                   3
+Mine B     1-2 h     Observer-Empirical    47    518    518        0       515                           3             0                   3
+Mine B     1-2 h D4C contradiction-only    47    518    518        0       515                           3             0                   3
+Mine B     1-2 h         D4R re-confirm    47    518    518        0       515                           3             0                   3
+Mine B      >6 h                     EX     1    102     12       90        12                           0             0                   0
+Mine B      >6 h            Observer-KF     1    102     13       89        12                           1             0                   0
+Mine B      >6 h     Observer-Empirical     1    102     13       89        12                           1             0                   0
+Mine B      >6 h D4C contradiction-only     1    102     18       84        12                           6             0                   1
+Mine B      >6 h         D4R re-confirm     1    102     16       86        12                           4             0                   0
+
+Manifest: 12 code files, 26 outputs hashed -> F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r5_freeze_v2\manifest.json
+Checks: ALL PASS
+Done in 1102 s. Outputs in F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r5_freeze_v2

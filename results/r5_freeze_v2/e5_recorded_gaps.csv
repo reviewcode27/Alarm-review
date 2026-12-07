@@ -1,0 +1,31 @@
+scope,gap_class,policy,gaps,hours,shown,unknown,verified,conditional_or_unsupported,contradicted,return_unsupported
+Mine A,1-2 h,EX,64,516,438,78,438,0,0,0
+Mine A,1-2 h,Observer-KF,64,516,498,18,438,60,0,38
+Mine A,1-2 h,Observer-Empirical,64,516,494,22,438,56,0,34
+Mine A,1-2 h,D4C contradiction-only,64,516,514,2,438,76,0,42
+Mine A,1-2 h,D4R re-confirm,64,516,500,16,438,62,0,39
+Mine A,3-6 h,EX,24,249,142,107,142,0,0,0
+Mine A,3-6 h,Observer-KF,24,249,222,27,142,80,0,16
+Mine A,3-6 h,Observer-Empirical,24,249,220,29,142,78,0,17
+Mine A,3-6 h,D4C contradiction-only,24,249,249,0,142,107,0,24
+Mine A,3-6 h,D4R re-confirm,24,249,228,21,142,86,0,21
+Mine A,>6 h,EX,182,4038,1657,2381,1657,0,0,0
+Mine A,>6 h,Observer-KF,182,4038,3207,831,1657,1550,0,83
+Mine A,>6 h,Observer-Empirical,182,4038,3526,512,1657,1869,0,118
+Mine A,>6 h,D4C contradiction-only,182,4038,2769,1269,1657,1112,0,167
+Mine A,>6 h,D4R re-confirm,182,4038,2400,1638,1657,743,0,0
+Mine B,3-6 h,EX,2,34,24,10,24,0,0,0
+Mine B,3-6 h,Observer-KF,2,34,34,0,24,10,0,2
+Mine B,3-6 h,Observer-Empirical,2,34,34,0,24,10,0,2
+Mine B,3-6 h,D4C contradiction-only,2,34,34,0,24,10,0,2
+Mine B,3-6 h,D4R re-confirm,2,34,34,0,24,10,0,2
+Mine B,1-2 h,EX,47,518,515,3,515,0,0,0
+Mine B,1-2 h,Observer-KF,47,518,518,0,515,3,0,3
+Mine B,1-2 h,Observer-Empirical,47,518,518,0,515,3,0,3
+Mine B,1-2 h,D4C contradiction-only,47,518,518,0,515,3,0,3
+Mine B,1-2 h,D4R re-confirm,47,518,518,0,515,3,0,3
+Mine B,>6 h,EX,1,102,12,90,12,0,0,0
+Mine B,>6 h,Observer-KF,1,102,13,89,12,1,0,0
+Mine B,>6 h,Observer-Empirical,1,102,13,89,12,1,0,0
+Mine B,>6 h,D4C contradiction-only,1,102,18,84,12,6,0,1
+Mine B,>6 h,D4R re-confirm,1,102,16,86,12,4,0,0

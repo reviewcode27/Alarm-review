@@ -1,0 +1,6 @@
+scope,conditional_from,windows,verified_pct,conditional_pct,unknown_pct,conditional_wrong_pct,wrong_h_per_window,unknown_h_per_window
+Mine A test [tau49],EXf q=0.99 sq=0.95,14533,59.0,37.7,3.4,0.0,0.0,0.694
+Mine A all [tau49],EXf q=0.99 sq=0.95,127573,58.8,36.8,4.4,0.01,0.0005,0.912
+Mine A test [classQ90],EXf q=0.999 sq=0.99,14533,58.5,26.6,14.9,0.07,0.0037,3.088
+Mine A all [classQ90],EXf q=0.999 sq=0.99,127573,58.3,27.1,14.5,0.03,0.0016,3.014
+Mine B last 30%,EXb q=0.9,6380,59.1,25.1,15.8,0.46,0.024,3.255

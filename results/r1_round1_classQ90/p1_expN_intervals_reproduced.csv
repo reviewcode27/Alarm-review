@@ -1,0 +1,17 @@
+scope,policy,measure,estimate,lo,hi
+Mine A full,D4R re-confirm,wrong_hours_removed_pct,100.0,100.0,100.0
+Mine A full,D4R re-confirm,unknown_h_per_window,2.025,2.014,2.044
+Mine A full,D4R re-confirm,unknown_per_wrong_removed,37.426,21.349,64.279
+Mine A full,D4R re-confirm,withheld_alert_h_per_window,0.054,0.029,0.1
+Mine A full,D4C contradiction-only,wrong_hours_removed_pct,88.832,82.985,95.123
+Mine A full,D4C contradiction-only,unknown_h_per_window,0.064,0.037,0.109
+Mine A full,D4C contradiction-only,unknown_per_wrong_removed,1.331,1.189,1.524
+Mine A full,D4C contradiction-only,withheld_alert_h_per_window,0.015,0.007,0.03
+Mine B full (P90 threshold),D4R re-confirm,wrong_hours_removed_pct,100.0,100.0,100.0
+Mine B full (P90 threshold),D4R re-confirm,unknown_h_per_window,2.076,2.039,2.12
+Mine B full (P90 threshold),D4R re-confirm,unknown_per_wrong_removed,7.866,5.509,12.793
+Mine B full (P90 threshold),D4R re-confirm,withheld_alert_h_per_window,0.244,0.136,0.377
+Mine B full (P90 threshold),D4C contradiction-only,wrong_hours_removed_pct,91.866,87.421,95.883
+Mine B full (P90 threshold),D4C contradiction-only,unknown_h_per_window,0.27,0.167,0.392
+Mine B full (P90 threshold),D4C contradiction-only,unknown_per_wrong_removed,1.115,1.048,1.217
+Mine B full (P90 threshold),D4C contradiction-only,withheld_alert_h_per_window,0.126,0.073,0.191

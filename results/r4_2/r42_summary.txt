@@ -1,0 +1,49 @@
+r4.2 v1 (2026-12-05): protocol oracle, falsification latch (observer v4), disjoint KF-W
+Observer: v4 (2026-12-05): falsification latch (latch=False = v3: plausibility gate + return confirmation)
+A. Protocol oracle (random cases with outages, corrupted returns, ties within tolerance):
+   O1 observer = history oracle, per-hour evidence and none: 8,000 runs, 0 differing hours
+   O2 sound when trusted readings are correct and evidence holds: 2,762 cases, 0 wrong hours
+   O3 relational evidence that holds (v4 and -u): 4,778 runs, 0 wrong hours, 0 integrity faults
+   O4 contradicted evidence -> exact observer to the end of the outage: 2,389 cases, 0 differing hours
+   => ALL PASS
+
+C. Window-level Kalman evidence, fitted and calibrated on disjoint halves of the training data (267 s)
+   Kalman variances fitted on the first half of each training series; conformal ranks on the second half
+   calibration outages per length (min-max): Mine A hourly (loc4): 2,843-3,120; Mine A sub-hourly (loc1-3): 647-816; Mine B: 742-855
+                 scope    q  windows  window_error_pct  boot_lo_pct  boot_hi_pct  traj_coverage_pct  coverage_pct  budget_pct
+Mine A test [classQ90] 0.80    14533             0.055        0.000        0.172              76.03          73.6        20.0
+Mine A test [classQ90] 0.90    14533             0.055        0.000        0.170              87.60          69.1        10.0
+Mine A test [classQ90] 0.95    14533             0.055        0.000        0.171              93.17          65.9         5.0
+Mine A test [classQ90] 0.99    14533             0.000        0.000        0.000              98.05          61.0         1.0
+       Mine B last 30% 0.80     8174             0.575        0.173        1.082              85.97          77.8        20.0
+       Mine B last 30% 0.90     8174             0.355        0.025        0.729              91.69          73.7        10.0
+       Mine B last 30% 0.95     8174             0.330        0.000        0.711              94.38          70.4         5.0
+       Mine B last 30% 0.99     8174             0.220        0.000        0.561              98.43          64.1         1.0
+
+B. Round 4 and Round 4.1 rerun with observer v4 (287 s)  [slow part]
+
+B. Observer v4 (falsification latch) against v3, same windows (784 s)
+                 scope     scenario               metric     v3     v4    diff      lo      hi  windows_falsified_pct
+Mine A test [classQ90]       random   wrong_h_per_window 0.0037 0.0037  0.0000  0.0000  0.0000                   0.12
+Mine A test [classQ90]       random unknown_h_per_window 3.0895 3.0906  0.0010  0.0002  0.0020                   0.12
+Mine A test [classQ90] spike_return   wrong_h_per_window 0.0101 0.0099 -0.0002 -0.0006  0.0000                   4.92
+Mine A test [classQ90] spike_return unknown_h_per_window 3.6077 3.6807  0.0731  0.0484  0.0969                   4.92
+Mine A test [classQ90] stuck_return   wrong_h_per_window 0.0080 0.0080  0.0000  0.0000  0.0000                   0.00
+Mine A test [classQ90] stuck_return unknown_h_per_window 3.1051 3.1051  0.0000  0.0000  0.0000                   0.00
+       Mine B last 30%       random   wrong_h_per_window 0.0182 0.0146 -0.0037 -0.0076 -0.0006                   5.13
+       Mine B last 30%       random unknown_h_per_window 3.6638 3.7014  0.0376  0.0171  0.0635                   5.13
+       Mine B last 30% spike_return   wrong_h_per_window 0.0279 0.0279  0.0000  0.0000  0.0000                   0.09
+       Mine B last 30% spike_return unknown_h_per_window 4.2851 4.2865  0.0015  0.0000  0.0041                   0.09
+       Mine B last 30% stuck_return   wrong_h_per_window 0.0314 0.0314  0.0000  0.0000  0.0000                   0.00
+       Mine B last 30% stuck_return unknown_h_per_window 3.8643 3.8643  0.0000  0.0000  0.0000                   0.00
+
+   Table I rows (random outages):
+                 scope                  policy  stale_pct  wrong_h  unknown_h  contradicting_windows
+Mine A test [classQ90]  D4C contradiction-only       11.6   0.0800       3.93                    421
+Mine A test [classQ90]      Observer-Empirical        0.2   0.0037       3.09                    421
+Mine A test [classQ90] Observer-Empirical (v3)        0.2   0.0037       3.09                    421
+       Mine B last 30%  D4C contradiction-only       20.5   0.1402       3.91                    385
+       Mine B last 30%      Observer-Empirical        2.6   0.0146       3.70                    385
+       Mine B last 30% Observer-Empirical (v3)        2.6   0.0182       3.66                    385
+
+Done in 785 s. Outputs in F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r4_2, F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r4_v4, F:\Fall 2026\Industrial_Digital_Twin\Industrial_Digital_Twin\All_codes\revision1\results\r4_1_v4

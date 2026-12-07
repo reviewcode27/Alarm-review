@@ -1,0 +1,7 @@
+scope,policy,stale_pct,wrong_h,unknown_h,contradicting_windows
+Mine A test [classQ90],D4C contradiction-only,11.6,0.08,3.93,421
+Mine A test [classQ90],Observer-Empirical,0.2,0.0037,3.09,421
+Mine A test [classQ90],Observer-Empirical (v3),0.2,0.0037,3.09,421
+Mine B last 30%,D4C contradiction-only,20.5,0.1402,3.91,385
+Mine B last 30%,Observer-Empirical,2.6,0.0146,3.7,385
+Mine B last 30%,Observer-Empirical (v3),2.6,0.0182,3.66,385

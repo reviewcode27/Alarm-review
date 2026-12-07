@@ -1,0 +1,16 @@
+mine,model,seed,train_windows,seconds,calibration_windows
+Mine A (PM2.5 + neighbour median),SAITS,0,8632,155,
+Mine A (PM2.5 + neighbour median),SAITS,1,8632,157,
+Mine A (PM2.5 + neighbour median),SAITS,2,8632,156,
+Mine A (PM2.5 + neighbour median),ImputeFormer,0,8632,177,
+Mine A (PM2.5 + neighbour median),ImputeFormer,1,8632,180,
+Mine A (PM2.5 + neighbour median),ImputeFormer,2,8632,180,
+Mine A (PM2.5 + neighbour median),SAITS PM2.5-only,0,8632,156,
+Mine A (PM2.5 + neighbour median),SAITS-CP,0,6728,155,4000.0
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",SAITS,0,1971,38,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",SAITS,1,1971,39,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",SAITS,2,1971,38,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",ImputeFormer,0,1971,49,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",ImputeFormer,1,1971,51,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",ImputeFormer,2,1971,51,
+"Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa'])",SAITS-CP,0,1562,49,2620.0

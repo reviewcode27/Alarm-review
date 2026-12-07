@@ -1,0 +1,103 @@
+scope,scenario,policy,tol_q,endpoint,windows,wrong_h,wrong_lo,wrong_hi,unknown_h,false_alert_h,missed_alert_h,returns_trusted_pct,windows_with_rejection_pct
+Mine A test [classQ90],random,EX,,,14533,0.0,0.0,0.0,8.589,0.0,0.0,0.0,0.0
+Mine A test [classQ90],random,EX-u tol0.9,0.9,same,14533,0.0,0.0,0.0,8.919,0.0,0.0,83.76,16.24
+Mine A test [classQ90],random,EX-u tol0.99,0.99,same,14533,0.0,0.0,0.0,8.692,0.0,0.0,97.54,2.46
+Mine A test [classQ90],random,EX-u tol0.999,0.999,same,14533,0.0,0.0,0.0,8.667,0.0,0.0,99.66,0.34
+Mine A test [classQ90],random,Observer-Empirical,,,14533,0.0037,0.0,0.0107,3.091,0.0,0.0037,0.0,0.0
+Mine A test [classQ90],random,Observer-Empirical-u tol0.9 ep=q0.999,0.9,evidence,14533,0.0037,0.0,0.011,3.18,0.0,0.0037,83.76,16.24
+Mine A test [classQ90],random,Observer-Empirical-u tol0.9 ep=same,0.9,same,14533,0.0037,0.0,0.011,3.18,0.0,0.0037,83.76,16.24
+Mine A test [classQ90],random,Observer-Empirical-u tol0.99 ep=q0.999,0.99,evidence,14533,0.0037,0.0,0.0111,3.139,0.0,0.0037,97.54,2.46
+Mine A test [classQ90],random,Observer-Empirical-u tol0.99 ep=same,0.99,same,14533,0.0037,0.0,0.0107,3.139,0.0,0.0037,97.54,2.46
+Mine A test [classQ90],random,Observer-Empirical-u tol0.999 ep=q0.999,0.999,evidence,14533,0.0037,0.0,0.0112,3.135,0.0,0.0037,99.66,0.34
+Mine A test [classQ90],random,Observer-Empirical-u tol0.999 ep=q0.999 loose=ignore (r4 v1.2),0.999,evidence-ignore,14533,0.0037,0.0,0.0111,3.135,0.0,0.0037,99.66,0.34
+Mine A test [classQ90],random,Observer-Empirical-u tol0.999 ep=q0.999 loose=prune (r4 v1.3),0.999,evidence-prune,14533,0.0037,0.0,0.0115,3.135,0.0,0.0037,99.66,0.34
+Mine A test [classQ90],random,Observer-Empirical-u tol0.999 ep=same,0.999,same,14533,0.0037,0.0,0.0112,3.135,0.0,0.0037,99.66,0.34
+Mine A test [classQ90],random,Observer-KF,,,14533,0.0054,0.0,0.0124,4.16,0.0,0.0054,0.0,0.0
+Mine A test [classQ90],random,Observer-KF-u tol0.9,0.9,same,14533,0.0054,0.0,0.0134,4.38,0.0,0.0054,83.76,16.24
+Mine A test [classQ90],random,Observer-KF-u tol0.99,0.99,same,14533,0.0054,0.0,0.0132,4.221,0.0,0.0054,97.54,2.46
+Mine A test [classQ90],random,Observer-KF-u tol0.999,0.999,same,14533,0.0054,0.0,0.0132,4.208,0.0,0.0054,99.66,0.34
+Mine A test [classQ90],spike_return,EX,,,14533,0.0069,0.0037,0.0107,9.646,0.0069,0.0,0.0,0.0
+Mine A test [classQ90],spike_return,EX-u tol0.9,0.9,same,14533,0.0004,0.0,0.0013,9.986,0.0004,0.0,0.35,99.65
+Mine A test [classQ90],spike_return,EX-u tol0.99,0.99,same,14533,0.0048,0.0014,0.0082,9.753,0.0048,0.0,11.93,88.07
+Mine A test [classQ90],spike_return,EX-u tol0.999,0.999,same,14533,0.0064,0.0033,0.0098,9.67,0.0064,0.0,71.77,28.23
+Mine A test [classQ90],spike_return,Observer-Empirical,,,14533,0.0099,0.0037,0.0174,3.681,0.0069,0.003,0.0,0.0
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.9 ep=q0.999,0.9,evidence,14533,0.0045,0.0,0.0121,3.576,0.0004,0.0041,0.35,99.65
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.9 ep=same,0.9,same,14533,0.0045,0.0,0.0128,3.576,0.0004,0.0041,0.35,99.65
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.99 ep=q0.999,0.99,evidence,14533,0.0089,0.0018,0.0178,3.543,0.0048,0.0041,11.93,88.07
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.99 ep=same,0.99,same,14533,0.0089,0.0016,0.0186,3.543,0.0048,0.0041,11.93,88.07
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.999 ep=q0.999,0.999,evidence,14533,0.0099,0.0034,0.0174,3.623,0.0064,0.0035,71.77,28.23
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.999 ep=q0.999 loose=ignore (r4 v1.2),0.999,evidence-ignore,14533,0.0099,0.0034,0.0175,3.623,0.0064,0.0035,71.77,28.23
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.999 ep=q0.999 loose=prune (r4 v1.3),0.999,evidence-prune,14533,0.0099,0.0032,0.0174,3.623,0.0064,0.0035,71.77,28.23
+Mine A test [classQ90],spike_return,Observer-Empirical-u tol0.999 ep=same,0.999,same,14533,0.0099,0.0034,0.0177,3.623,0.0064,0.0035,71.77,28.23
+Mine A test [classQ90],spike_return,Observer-KF,,,14533,0.0123,0.0042,0.022,4.723,0.0069,0.0054,0.0,0.0
+Mine A test [classQ90],spike_return,Observer-KF-u tol0.9,0.9,same,14533,0.0057,0.0,0.0131,5.064,0.0004,0.0053,0.35,99.65
+Mine A test [classQ90],spike_return,Observer-KF-u tol0.99,0.99,same,14533,0.0101,0.0019,0.0207,4.808,0.0048,0.0053,11.93,88.07
+Mine A test [classQ90],spike_return,Observer-KF-u tol0.999,0.999,same,14533,0.0118,0.0039,0.0233,4.736,0.0064,0.0054,71.77,28.23
+Mine A test [classQ90],stuck_return,EX,,,14533,0.0035,0.0017,0.0069,8.613,0.0012,0.0023,0.0,0.0
+Mine A test [classQ90],stuck_return,EX-u tol0.9,0.9,same,14533,0.0023,0.0007,0.0053,9.225,0.0004,0.0019,58.95,41.05
+Mine A test [classQ90],stuck_return,EX-u tol0.99,0.99,same,14533,0.0027,0.0009,0.0056,8.799,0.0007,0.002,89.02,10.98
+Mine A test [classQ90],stuck_return,EX-u tol0.999,0.999,same,14533,0.0031,0.0015,0.0058,8.701,0.001,0.0021,98.62,1.38
+Mine A test [classQ90],stuck_return,Observer-Empirical,,,14533,0.008,0.002,0.0159,3.105,0.0012,0.0068,0.0,0.0
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.9 ep=q0.999,0.9,evidence,14533,0.0064,0.0012,0.0148,3.284,0.0004,0.006,58.95,41.05
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.9 ep=same,0.9,same,14533,0.0064,0.0012,0.0159,3.284,0.0004,0.006,58.95,41.05
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.99 ep=q0.999,0.99,evidence,14533,0.0068,0.0015,0.0151,3.173,0.0007,0.0061,89.02,10.98
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.99 ep=same,0.99,same,14533,0.0068,0.0016,0.0155,3.173,0.0007,0.0061,89.02,10.98
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.999 ep=q0.999,0.999,evidence,14533,0.0072,0.0017,0.0159,3.151,0.001,0.0063,98.62,1.38
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.999 ep=q0.999 loose=ignore (r4 v1.2),0.999,evidence-ignore,14533,0.0072,0.0017,0.0156,3.151,0.001,0.0063,98.62,1.38
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.999 ep=q0.999 loose=prune (r4 v1.3),0.999,evidence-prune,14533,0.0072,0.0017,0.0157,3.151,0.001,0.0063,98.62,1.38
+Mine A test [classQ90],stuck_return,Observer-Empirical-u tol0.999 ep=same,0.999,same,14533,0.0072,0.0017,0.0158,3.151,0.001,0.0063,98.62,1.38
+Mine A test [classQ90],stuck_return,Observer-KF,,,14533,0.0115,0.0042,0.0221,4.184,0.0012,0.0103,0.0,0.0
+Mine A test [classQ90],stuck_return,Observer-KF-u tol0.9,0.9,same,14533,0.0076,0.0022,0.0171,4.583,0.0004,0.0072,58.95,41.05
+Mine A test [classQ90],stuck_return,Observer-KF-u tol0.99,0.99,same,14533,0.0086,0.0028,0.017,4.293,0.0007,0.0079,89.02,10.98
+Mine A test [classQ90],stuck_return,Observer-KF-u tol0.999,0.999,same,14533,0.0102,0.0036,0.0192,4.241,0.001,0.0092,98.62,1.38
+Mine B last 30%,random,EX,,,8174,0.0,0.0,0.0,8.501,0.0,0.0,0.0,0.0
+Mine B last 30%,random,EX-u tol0.9,0.9,same,8174,0.0,0.0,0.0,8.699,0.0,0.0,92.84,7.16
+Mine B last 30%,random,EX-u tol0.99,0.99,same,8174,0.0,0.0,0.0,8.586,0.0,0.0,99.34,0.66
+Mine B last 30%,random,EX-u tol0.999,0.999,same,8174,0.0,0.0,0.0,8.579,0.0,0.0,99.89,0.11
+Mine B last 30%,random,Observer-Empirical,,,8174,0.0146,0.0035,0.0287,3.701,0.0012,0.0133,0.0,0.0
+Mine B last 30%,random,Observer-Empirical-u tol0.9 ep=q0.9,0.9,evidence,8174,0.0146,0.0029,0.0283,3.802,0.0012,0.0133,92.84,7.16
+Mine B last 30%,random,Observer-Empirical-u tol0.9 ep=same,0.9,same,8174,0.0146,0.0035,0.028,3.802,0.0012,0.0133,92.84,7.16
+Mine B last 30%,random,Observer-Empirical-u tol0.99 ep=q0.9,0.99,evidence,8174,0.0144,0.0034,0.0294,3.757,0.0012,0.0132,99.34,0.66
+Mine B last 30%,random,Observer-Empirical-u tol0.99 ep=same,0.99,same,8174,0.0147,0.0036,0.0302,3.733,0.0012,0.0135,99.34,0.66
+Mine B last 30%,random,Observer-Empirical-u tol0.999 ep=q0.9,0.999,evidence,8174,0.0144,0.0026,0.0286,3.754,0.0012,0.0132,99.89,0.11
+Mine B last 30%,random,Observer-Empirical-u tol0.999 ep=q0.9 loose=ignore (r4 v1.2),0.999,evidence-ignore,8174,0.0146,0.0031,0.0283,3.749,0.0012,0.0133,99.89,0.11
+Mine B last 30%,random,Observer-Empirical-u tol0.999 ep=q0.9 loose=prune (r4 v1.3),0.999,evidence-prune,8174,0.0147,0.0032,0.0294,3.73,0.0012,0.0135,99.89,0.11
+Mine B last 30%,random,Observer-Empirical-u tol0.999 ep=same,0.999,same,8174,0.0147,0.0032,0.0286,3.73,0.0012,0.0135,99.89,0.11
+Mine B last 30%,random,Observer-KF,,,8174,0.0283,0.0096,0.0477,2.947,0.0037,0.0246,0.0,0.0
+Mine B last 30%,random,Observer-KF-u tol0.9,0.9,same,8174,0.0283,0.0088,0.0493,3.061,0.0037,0.0246,92.84,7.16
+Mine B last 30%,random,Observer-KF-u tol0.99,0.99,same,8174,0.0283,0.01,0.0499,2.987,0.0037,0.0246,99.34,0.66
+Mine B last 30%,random,Observer-KF-u tol0.999,0.999,same,8174,0.0283,0.0106,0.0493,2.984,0.0037,0.0246,99.89,0.11
+Mine B last 30%,spike_return,EX,,,8174,0.0094,0.0039,0.0175,8.972,0.0094,0.0,0.0,0.0
+Mine B last 30%,spike_return,EX-u tol0.9,0.9,same,8174,0.0,0.0,0.0,9.764,0.0,0.0,0.1,99.9
+Mine B last 30%,spike_return,EX-u tol0.99,0.99,same,8174,0.0027,0.0005,0.0059,9.641,0.0027,0.0,2.28,97.72
+Mine B last 30%,spike_return,EX-u tol0.999,0.999,same,8174,0.0084,0.0034,0.0155,9.309,0.0084,0.0,61.61,38.39
+Mine B last 30%,spike_return,Observer-Empirical,,,8174,0.0279,0.0079,0.0532,4.287,0.011,0.0169,0.0,0.0
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.9 ep=q0.9,0.9,evidence,8174,0.0166,0.0037,0.033,4.323,0.0013,0.0153,0.1,99.9
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.9 ep=same,0.9,same,8174,0.0166,0.0032,0.0314,4.323,0.0013,0.0153,0.1,99.9
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.99 ep=q0.9,0.99,evidence,8174,0.0192,0.004,0.0386,4.285,0.004,0.0152,2.28,97.72
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.99 ep=same,0.99,same,8174,0.0207,0.0051,0.0404,4.257,0.0049,0.0158,2.28,97.72
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.999 ep=q0.9,0.999,evidence,8174,0.0243,0.0073,0.0448,4.623,0.0097,0.0147,61.61,38.39
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.999 ep=q0.9 loose=ignore (r4 v1.2),0.999,evidence-ignore,8174,0.0251,0.0068,0.0515,4.326,0.0098,0.0153,61.61,38.39
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.999 ep=q0.9 loose=prune (r4 v1.3),0.999,evidence-prune,8174,0.0826,0.0362,0.1387,4.512,0.0675,0.015,61.61,38.39
+Mine B last 30%,spike_return,Observer-Empirical-u tol0.999 ep=same,0.999,same,8174,0.1028,0.0507,0.1637,4.492,0.0877,0.015,61.61,38.39
+Mine B last 30%,spike_return,Observer-KF,,,8174,0.0398,0.016,0.0711,3.181,0.0152,0.0246,0.0,0.0
+Mine B last 30%,spike_return,Observer-KF-u tol0.9,0.9,same,8174,0.028,0.0108,0.0506,3.541,0.0037,0.0243,0.1,99.9
+Mine B last 30%,spike_return,Observer-KF-u tol0.99,0.99,same,8174,0.0308,0.0101,0.055,3.421,0.0064,0.0245,2.28,97.72
+Mine B last 30%,spike_return,Observer-KF-u tol0.999,0.999,same,8174,0.0377,0.0136,0.0642,3.287,0.0132,0.0245,61.61,38.39
+Mine B last 30%,stuck_return,EX,,,8174,0.0075,0.0023,0.0143,8.543,0.0038,0.0037,0.0,0.0
+Mine B last 30%,stuck_return,EX-u tol0.9,0.9,same,8174,0.0033,0.0005,0.007,9.205,0.002,0.0013,48.09,51.91
+Mine B last 30%,stuck_return,EX-u tol0.99,0.99,same,8174,0.0054,0.0011,0.0111,8.788,0.0028,0.0026,81.95,18.05
+Mine B last 30%,stuck_return,EX-u tol0.999,0.999,same,8174,0.0057,0.0015,0.0108,8.691,0.0028,0.0029,92.12,7.88
+Mine B last 30%,stuck_return,Observer-Empirical,,,8174,0.0314,0.0088,0.06,3.864,0.0062,0.0252,0.0,0.0
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.9 ep=q0.9,0.9,evidence,8174,0.0209,0.0044,0.0409,4.066,0.0034,0.0175,48.09,51.91
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.9 ep=same,0.9,same,8174,0.0209,0.0053,0.042,4.066,0.0034,0.0175,48.09,51.91
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.99 ep=q0.9,0.99,evidence,8174,0.0234,0.0053,0.0462,3.987,0.0043,0.0191,81.95,18.05
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.99 ep=same,0.99,same,8174,0.0252,0.0051,0.0509,3.856,0.0043,0.0209,81.95,18.05
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.999 ep=q0.9,0.999,evidence,8174,0.0252,0.007,0.0469,3.974,0.0045,0.0207,92.12,7.88
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.999 ep=q0.9 loose=ignore (r4 v1.2),0.999,evidence-ignore,8174,0.0253,0.0074,0.0479,3.969,0.0045,0.0208,92.12,7.88
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.999 ep=q0.9 loose=prune (r4 v1.3),0.999,evidence-prune,8174,0.0297,0.0095,0.0552,3.809,0.0048,0.025,92.12,7.88
+Mine B last 30%,stuck_return,Observer-Empirical-u tol0.999 ep=same,0.999,same,8174,0.0322,0.0088,0.0624,3.806,0.0048,0.0274,92.12,7.88
+Mine B last 30%,stuck_return,Observer-KF,,,8174,0.0427,0.0167,0.0736,2.982,0.0105,0.0322,0.0,0.0
+Mine B last 30%,stuck_return,Observer-KF-u tol0.9,0.9,same,8174,0.0324,0.0127,0.0571,3.309,0.0067,0.0257,48.09,51.91
+Mine B last 30%,stuck_return,Observer-KF-u tol0.99,0.99,same,8174,0.0352,0.0122,0.0597,3.093,0.0076,0.0276,81.95,18.05
+Mine B last 30%,stuck_return,Observer-KF-u tol0.999,0.999,same,8174,0.0373,0.0126,0.0655,3.05,0.0081,0.0292,92.12,7.88

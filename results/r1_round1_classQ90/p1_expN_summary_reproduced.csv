@@ -1,0 +1,31 @@
+scope,subset,policy,windows,wrong_h_per_window,missed_h_per_window,false_h_per_window,unknown_h_per_window,withheld_alert_h_per_window,hidden_ok_h_per_window,hidden_alert_h_per_window,hidden_normal_h_per_window,first_wrong_per_window,wrong_h_lo,wrong_h_hi,unknown_h_lo,unknown_h_hi,unknown_added_per_wrong_removed
+Mine A full,all windows,D2 timer,3641,0.054,0.018,0.036,0.0,0.0,0.0,0.0,0.0,0.025,0.031,0.096,0.0,0.0,
+Mine A full,all windows,D4 hold,3641,0.054,0.018,0.036,0.0,0.0,0.0,0.0,0.0,0.025,0.032,0.096,0.0,0.0,
+Mine A full,all windows,D4R re-confirm,3641,0.0,0.0,0.0,2.025,0.054,1.971,0.036,1.935,0.0,0.0,0.0,2.015,2.045,37.4
+Mine A full,all windows,D4C contradiction-only,3641,0.006,0.004,0.002,0.064,0.015,0.016,0.002,0.014,0.003,0.002,0.012,0.039,0.114,1.3
+Mine A full,all windows,D4F fast-alert,3641,0.016,0.0,0.016,1.961,0.006,1.923,0.002,1.921,0.006,0.009,0.028,1.928,1.982,51.4
+Mine A full,returns that contradict the held state,D2 timer,104,1.683,0.481,1.202,0.0,0.0,0.0,0.0,0.0,0.769,1.505,1.821,0.0,0.0,
+Mine A full,returns that contradict the held state,D4 hold,104,1.683,0.481,1.202,0.0,0.0,0.0,0.0,0.0,0.769,1.514,1.829,0.0,0.0,
+Mine A full,returns that contradict the held state,D4R re-confirm,104,0.0,0.0,0.0,2.24,0.538,0.558,0.058,0.5,0.0,0.0,0.0,2.106,2.405,1.3
+Mine A full,returns that contradict the held state,D4C contradiction-only,104,0.0,0.0,0.0,2.24,0.538,0.558,0.058,0.5,0.0,0.0,0.0,2.112,2.407,1.3
+Mine A full,returns that contradict the held state,D4F fast-alert,104,0.5,0.0,0.5,1.26,0.058,0.058,0.058,0.0,0.202,0.283,0.757,0.991,1.522,1.1
+Mine A full,returns that do not contradict,D2 timer,3537,0.006,0.005,0.002,0.0,0.0,0.0,0.0,0.0,0.003,0.002,0.013,0.0,0.0,
+Mine A full,returns that do not contradict,D4 hold,3537,0.006,0.005,0.002,0.0,0.0,0.0,0.0,0.0,0.003,0.002,0.014,0.0,0.0,
+Mine A full,returns that do not contradict,D4R re-confirm,3537,0.0,0.0,0.0,2.019,0.04,2.012,0.035,1.977,0.0,0.0,0.0,2.011,2.033,324.5
+Mine A full,returns that do not contradict,D4C contradiction-only,3537,0.006,0.005,0.002,0.0,0.0,0.0,0.0,0.0,0.003,0.002,0.013,0.0,0.0,
+Mine A full,returns that do not contradict,D4F fast-alert,3537,0.002,0.0,0.002,1.982,0.005,1.977,0.0,1.977,0.001,0.0,0.005,1.958,1.995,438.1
+Mine B full (P90 threshold),all windows,D2 timer,792,0.264,0.13,0.134,0.0,0.0,0.0,0.0,0.0,0.116,0.151,0.38,0.0,0.0,
+Mine B full (P90 threshold),all windows,D4 hold,792,0.264,0.13,0.134,0.0,0.0,0.0,0.0,0.0,0.116,0.152,0.376,0.0,0.0,
+Mine B full (P90 threshold),all windows,D4R re-confirm,792,0.0,0.0,0.0,2.076,0.244,1.812,0.114,1.698,0.0,0.0,0.0,2.039,2.121,7.9
+Mine B full (P90 threshold),all windows,D4C contradiction-only,792,0.021,0.018,0.004,0.27,0.126,0.028,0.014,0.014,0.013,0.008,0.037,0.163,0.381,1.1
+Mine B full (P90 threshold),all windows,D4F fast-alert,792,0.018,0.0,0.018,1.846,0.032,1.698,0.014,1.684,0.01,0.006,0.032,1.764,1.926,7.5
+Mine B full (P90 threshold),returns that contradict the held state,D2 timer,94,2.043,0.947,1.096,0.0,0.0,0.0,0.0,0.0,0.872,1.854,2.234,0.0,0.0,
+Mine B full (P90 threshold),returns that contradict the held state,D4 hold,94,2.043,0.947,1.096,0.0,0.0,0.0,0.0,0.0,0.872,1.854,2.21,0.0,0.0,
+Mine B full (P90 threshold),returns that contradict the held state,D4R re-confirm,94,0.0,0.0,0.0,2.277,1.064,0.234,0.117,0.117,0.0,0.0,0.0,2.179,2.392,1.1
+Mine B full (P90 threshold),returns that contradict the held state,D4C contradiction-only,94,0.0,0.0,0.0,2.277,1.064,0.234,0.117,0.117,0.0,0.0,0.0,2.181,2.392,1.1
+Mine B full (P90 threshold),returns that contradict the held state,D4F fast-alert,94,0.117,0.0,0.117,1.213,0.117,0.117,0.117,0.0,0.064,0.04,0.246,0.967,1.434,0.6
+Mine B full (P90 threshold),returns that do not contradict,D2 timer,698,0.024,0.02,0.004,0.0,0.0,0.0,0.0,0.0,0.014,0.01,0.043,0.0,0.0,
+Mine B full (P90 threshold),returns that do not contradict,D4 hold,698,0.024,0.02,0.004,0.0,0.0,0.0,0.0,0.0,0.014,0.009,0.042,0.0,0.0,
+Mine B full (P90 threshold),returns that do not contradict,D4R re-confirm,698,0.0,0.0,0.0,2.049,0.133,2.024,0.113,1.911,0.0,0.0,0.0,2.021,2.086,84.1
+Mine B full (P90 threshold),returns that do not contradict,D4C contradiction-only,698,0.024,0.02,0.004,0.0,0.0,0.0,0.0,0.0,0.014,0.01,0.044,0.0,0.0,
+Mine B full (P90 threshold),returns that do not contradict,D4F fast-alert,698,0.004,0.0,0.004,1.931,0.02,1.911,0.0,1.911,0.003,0.0,0.012,1.869,1.989,96.3

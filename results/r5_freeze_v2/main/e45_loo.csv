@@ -1,0 +1,7 @@
+scope,ratio,full,loo_min,loo_max,cluster_at_max
+Mine A test [classQ90],Observer-Empirical / D4C contradiction-only (wrong h),0.0465,0.0,0.0665,loc4_SP10
+Mine A test [classQ90],Observer-Empirical / Observer-KF (wrong h),0.6923,0.0,2.4545,loc4_SP10
+Mine A test [classQ90],Observer-Empirical-u / D4C contradiction-only (wrong h),0.0465,0.0,0.0665,loc4_SP10
+Mine B last 30%,Observer-Empirical / D4C contradiction-only (wrong h),0.1038,0.0822,0.115,B-w96
+Mine B last 30%,Observer-Empirical / Observer-KF (wrong h),0.5152,0.4326,0.5851,B-w98
+Mine B last 30%,Observer-Empirical-u / D4C contradiction-only (wrong h),0.103,0.0811,0.114,B-w96

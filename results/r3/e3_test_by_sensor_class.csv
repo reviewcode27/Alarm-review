@@ -1,0 +1,117 @@
+scope,group,policy,windows,clusters,wrong_h,wrong_lo,wrong_hi,gap_wrong_h,post_wrong_h,unknown_h,unknown_lo,unknown_hi,gap_unknown_h,post_unknown_h,first_wrong_pct,withheld_alert_h,wait_mean_h,bound_violation_pct
+Mine A test [classQ90],Mine A hourly (loc4),D2 timer,12949,10,0.1259,0.0357,0.242,0.0965,0.0293,0.0,0.0,0.0,0.0,0.0,1.19,0.0,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),D4 hold,12949,10,0.0703,0.0208,0.1391,0.0455,0.0248,3.908,3.828,3.946,3.908,0.0,1.06,0.029,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),D4C contradiction-only,12949,10,0.0561,0.016,0.1105,0.0455,0.0106,3.943,3.861,3.989,3.908,0.035,0.55,0.037,0.03,0.0
+Mine A test [classQ90],Mine A hourly (loc4),D4R re-confirm,12949,10,0.053,0.0126,0.1027,0.0455,0.0075,5.018,4.941,5.07,3.908,1.11,0.36,0.04,1.11,0.0
+Mine A test [classQ90],Mine A hourly (loc4),EX exact,12949,10,0.0,0.0,0.0,0.0,0.0,8.616,8.509,8.691,6.844,1.772,0.0,0.077,1.77,0.0
+Mine A test [classQ90],Mine A hourly (loc4),KF mean + alert,12949,10,0.1908,0.1166,0.2675,0.1475,0.0433,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),KF-CP q=0.8,12949,10,0.0159,0.0028,0.0319,0.0113,0.0046,2.445,1.849,2.985,1.891,0.554,0.17,0.061,0.55,0.0
+Mine A test [classQ90],Mine A hourly (loc4),KF-CP q=0.9,12949,10,0.006,0.0,0.0147,0.0044,0.0016,3.838,3.156,4.382,2.981,0.857,0.05,0.071,0.86,0.0
+Mine A test [classQ90],Mine A hourly (loc4),KF-CP q=0.95,12949,10,0.0029,0.0,0.0072,0.0019,0.0011,5.161,4.481,5.688,4.032,1.129,0.03,0.074,1.13,0.0
+Mine A test [classQ90],Mine A hourly (loc4),KF-CP q=0.99,12949,10,0.0006,0.0,0.0019,0.0005,0.0002,7.389,6.987,7.694,5.83,1.559,0.01,0.077,1.56,0.0
+Mine A test [classQ90],Mine A hourly (loc4),LOCF + alert,12949,10,0.2754,0.1593,0.3895,0.2147,0.0607,0.0,0.0,0.0,0.0,0.0,2.73,0.0,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),Linear interp + alert (hindsight),12949,10,0.0985,0.0356,0.1658,0.0788,0.0196,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),Neighbour regression + alert,12949,10,0.0762,0.0313,0.1363,0.057,0.0192,0.0,0.0,0.0,0.0,0.0,0.67,0.0,0.0,0.0
+Mine A test [classQ90],Mine A hourly (loc4),Ours,12949,10,0.0042,0.0,0.0116,0.0028,0.0014,2.63,1.789,3.419,2.107,0.523,0.05,0.073,0.52,0.193
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),D2 timer,1584,7,0.6604,0.2171,1.1676,0.4931,0.1673,0.0,0.0,0.0,0.0,0.0,6.76,0.0,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),D4 hold,1584,7,0.3586,0.125,0.5937,0.2165,0.142,3.681,3.576,3.745,3.681,0.0,5.68,0.145,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),D4C contradiction-only,1584,7,0.2753,0.1141,0.4414,0.2165,0.0587,3.785,3.677,3.858,3.681,0.104,2.46,0.191,0.1,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),D4R re-confirm,1584,7,0.2601,0.0999,0.429,0.2165,0.0436,4.745,4.613,4.822,3.681,1.064,1.64,0.205,1.06,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),EX exact,1584,7,0.0,0.0,0.0,0.0,0.0,8.364,8.189,8.522,6.612,1.752,0.0,0.391,1.75,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),KF mean + alert,1584,7,0.4861,0.2247,0.7909,0.3441,0.142,0.0,0.0,0.0,0.0,0.0,5.62,0.0,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),KF-CP q=0.8,1584,7,0.0,0.0,0.0,0.0,0.0,5.585,4.973,6.35,4.342,1.243,0.0,0.391,1.24,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),KF-CP q=0.9,1584,7,0.0,0.0,0.0,0.0,0.0,6.794,6.375,7.416,5.321,1.473,0.0,0.391,1.47,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),KF-CP q=0.95,1584,7,0.0,0.0,0.0,0.0,0.0,7.421,7.09,7.811,5.833,1.588,0.0,0.391,1.58,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),KF-CP q=0.99,1584,7,0.0,0.0,0.0,0.0,0.0,8.138,7.987,8.273,6.423,1.715,0.0,0.391,1.71,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),LOCF + alert,1584,7,0.5417,0.2128,0.9077,0.3876,0.154,0.0,0.0,0.0,0.0,0.0,6.19,0.0,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),Linear interp + alert (hindsight),1584,7,0.3889,0.1787,0.6068,0.3176,0.0713,0.0,0.0,0.0,0.0,0.0,3.6,0.0,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),Neighbour regression + alert,1584,7,0.2607,0.1195,0.4205,0.1837,0.077,0.0,0.0,0.0,0.0,0.0,3.28,0.0,0.0,0.0
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),Ours,1584,7,0.0,0.0,0.0,0.0,0.0,6.835,6.019,7.706,5.392,1.443,0.0,0.391,1.44,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),D4C contradiction-only,12949,10,0.139,0.0503,0.231,0.1006,0.0384,3.994,3.918,4.064,3.908,0.086,1.49,0.112,0.09,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),D4R re-confirm,12949,10,0.1273,0.0504,0.2228,0.1006,0.0266,5.062,4.963,5.131,3.908,1.154,0.97,0.126,1.15,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),EX exact,12949,10,0.0,0.0,0.0,0.0,0.0,8.715,8.562,8.838,6.86,1.855,0.0,0.228,1.85,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),KF-CP q=0.8,12949,10,0.0351,0.0133,0.0618,0.0232,0.0118,3.115,2.464,3.754,2.385,0.73,0.31,0.192,0.73,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),KF-CP q=0.9,12949,10,0.0134,0.0018,0.0256,0.009,0.0044,4.511,3.707,5.192,3.475,1.036,0.12,0.214,1.03,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),KF-CP q=0.95,12949,10,0.0059,0.0005,0.0112,0.0036,0.0023,5.763,5.055,6.304,4.467,1.296,0.05,0.222,1.29,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),KF-CP q=0.99,12949,10,0.0006,0.0,0.0018,0.0005,0.0002,7.723,7.318,8.046,6.04,1.683,0.01,0.227,1.68,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),LOCF + alert,12949,10,0.526,0.2898,0.7807,0.3979,0.1281,0.0,0.0,0.0,0.0,0.0,5.21,0.0,0.0,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),Linear interp + alert (hindsight),12949,10,0.2634,0.138,0.4036,0.2053,0.0582,0.0,0.0,0.0,0.0,0.0,1.98,0.0,0.0,0.0
+Mine A test [fixed 25],Mine A hourly (loc4),Ours,12949,10,0.0053,0.0,0.0151,0.0036,0.0018,3.302,2.441,4.191,2.595,0.707,0.05,0.223,0.7,0.193
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),D4C contradiction-only,1584,7,0.6509,0.4155,0.81,0.5385,0.1124,3.941,3.794,4.06,3.681,0.261,5.11,2.838,0.26,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),D4R re-confirm,1584,7,0.6244,0.4197,0.8135,0.5385,0.0859,4.828,4.685,4.908,3.681,1.148,3.91,3.503,1.15,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),EX exact,1584,7,0.0,0.0,0.0,0.0,0.0,8.639,8.415,8.774,6.72,1.919,0.0,6.108,1.91,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),KF-CP q=0.8,1584,7,0.0,0.0,0.0,0.0,0.0,7.22,6.985,7.551,5.586,1.634,0.0,5.395,1.63,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),KF-CP q=0.9,1584,7,0.0,0.0,0.0,0.0,0.0,7.987,7.783,8.216,6.191,1.797,0.0,5.862,1.79,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),KF-CP q=0.95,1584,7,0.0,0.0,0.0,0.0,0.0,8.353,8.152,8.548,6.485,1.867,0.0,6.048,1.86,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),KF-CP q=0.99,1584,7,0.0,0.0,0.0,0.0,0.0,8.598,8.383,8.744,6.686,1.912,0.0,6.108,1.91,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),LOCF + alert,1584,7,1.1016,0.5935,1.5636,0.8093,0.2923,0.0,0.0,0.0,0.0,0.0,11.55,0.0,0.0,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),Linear interp + alert (hindsight),1584,7,0.6471,0.4423,0.827,0.5436,0.1035,0.0,0.0,0.0,0.0,0.0,3.79,0.0,0.0,0.0
+Mine A test [fixed 25],Mine A sub-hourly (loc1-3),Ours,1584,7,0.0,0.0,0.0,0.0,0.0,8.152,7.905,8.404,6.357,1.795,0.0,6.018,1.79,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),D4C contradiction-only,12949,10,0.0,0.0,0.0,0.0,0.0,3.91,3.832,3.947,3.908,0.002,0.0,0.0,0.0,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),D4R re-confirm,12949,10,0.0,0.0,0.0,0.0,0.0,4.978,4.896,5.02,3.908,1.069,0.0,0.0,1.07,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),EX exact,12949,10,0.0,0.0,0.0,0.0,0.0,8.509,8.427,8.557,6.814,1.695,0.0,0.0,1.7,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),KF-CP q=0.8,12949,10,0.0,0.0,0.0,0.0,0.0,0.75,0.511,0.957,0.573,0.176,0.0,0.0,0.18,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),KF-CP q=0.9,12949,10,0.0,0.0,0.0,0.0,0.0,1.753,1.333,2.109,1.355,0.397,0.0,0.0,0.4,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),KF-CP q=0.95,12949,10,0.0,0.0,0.0,0.0,0.0,3.048,2.505,3.511,2.375,0.672,0.0,0.0,0.67,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),KF-CP q=0.99,12949,10,0.0,0.0,0.0,0.0,0.0,6.005,5.505,6.389,4.758,1.248,0.0,0.0,1.25,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),LOCF + alert,12949,10,0.0097,0.0,0.0289,0.0079,0.0019,0.0,0.0,0.0,0.0,0.0,0.09,0.0,0.0,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),Linear interp + alert (hindsight),12949,10,0.0046,0.0007,0.0095,0.0023,0.0023,0.0,0.0,0.0,0.0,0.0,0.08,0.0,0.0,0.0
+Mine A test [fixed 50],Mine A hourly (loc4),Ours,12949,10,0.0,0.0,0.0,0.0,0.0,0.553,0.233,0.915,0.463,0.09,0.0,0.0,0.09,0.193
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),D4C contradiction-only,1584,7,0.2424,0.0854,0.3964,0.1818,0.0606,3.775,3.652,3.851,3.681,0.094,2.59,0.186,0.09,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),D4R re-confirm,1584,7,0.2266,0.0834,0.3756,0.1818,0.0448,4.745,4.624,4.827,3.681,1.064,1.7,0.199,1.06,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),EX exact,1584,7,0.0,0.0,0.0,0.0,0.0,8.345,8.145,8.504,6.596,1.749,0.0,0.379,1.74,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),KF-CP q=0.8,1584,7,0.0,0.0,0.0,0.0,0.0,5.548,4.954,6.311,4.313,1.235,0.0,0.379,1.23,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),KF-CP q=0.9,1584,7,0.0,0.0,0.0,0.0,0.0,6.739,6.308,7.31,5.275,1.463,0.0,0.379,1.46,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),KF-CP q=0.95,1584,7,0.0,0.0,0.0,0.0,0.0,7.394,7.088,7.766,5.811,1.583,0.0,0.379,1.58,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),KF-CP q=0.99,1584,7,0.0,0.0,0.0,0.0,0.0,8.113,7.948,8.249,6.402,1.711,0.0,0.379,1.71,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),LOCF + alert,1584,7,0.5429,0.2117,0.8916,0.3883,0.1547,0.0,0.0,0.0,0.0,0.0,6.25,0.0,0.0,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),Linear interp + alert (hindsight),1584,7,0.3819,0.175,0.6272,0.3024,0.0795,0.0,0.0,0.0,0.0,0.0,3.6,0.0,0.0,0.0
+Mine A test [fixed 50],Mine A sub-hourly (loc1-3),Ours,1584,7,0.0,0.0,0.0,0.0,0.0,6.775,5.821,7.741,5.343,1.432,0.0,0.379,1.43,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),D4C contradiction-only,12949,10,0.0,0.0,0.0,0.0,0.0,3.91,3.832,3.946,3.908,0.002,0.0,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),D4R re-confirm,12949,10,0.0,0.0,0.0,0.0,0.0,4.976,4.895,5.017,3.908,1.068,0.0,0.0,1.07,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),EX exact,12949,10,0.0,0.0,0.0,0.0,0.0,8.505,8.421,8.549,6.813,1.692,0.0,0.0,1.69,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),KF-CP q=0.8,12949,10,0.0,0.0,0.0,0.0,0.0,0.198,0.125,0.269,0.148,0.05,0.0,0.0,0.05,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),KF-CP q=0.9,12949,10,0.0,0.0,0.0,0.0,0.0,0.766,0.557,0.952,0.577,0.189,0.0,0.0,0.19,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),KF-CP q=0.95,12949,10,0.0,0.0,0.0,0.0,0.0,1.764,1.363,2.08,1.354,0.41,0.0,0.0,0.41,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),KF-CP q=0.99,12949,10,0.0,0.0,0.0,0.0,0.0,4.856,4.385,5.209,3.824,1.032,0.0,0.0,1.03,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),LOCF + alert,12949,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),Linear interp + alert (hindsight),12949,10,0.0033,0.0004,0.0079,0.0015,0.0019,0.0,0.0,0.0,0.0,0.0,0.06,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A hourly (loc4),Ours,12949,10,0.0,0.0,0.0,0.0,0.0,0.075,0.026,0.14,0.063,0.012,0.0,0.0,0.01,0.193
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),D4C contradiction-only,1584,7,0.0,0.0,0.0,0.0,0.0,3.681,3.563,3.744,3.681,0.0,0.0,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),D4R re-confirm,1584,7,0.0,0.0,0.0,0.0,0.0,4.711,4.603,4.782,3.681,1.03,0.0,0.0,1.03,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),EX exact,1584,7,0.0,0.0,0.0,0.0,0.0,8.215,8.1,8.298,6.542,1.673,0.0,0.0,1.67,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),KF-CP q=0.8,1584,7,0.0,0.0,0.0,0.0,0.0,2.774,2.4,3.216,2.145,0.629,0.0,0.0,0.63,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),KF-CP q=0.9,1584,7,0.0,0.0,0.0,0.0,0.0,4.673,4.232,5.184,3.65,1.023,0.0,0.0,1.02,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),KF-CP q=0.95,1584,7,0.0,0.0,0.0,0.0,0.0,6.009,5.684,6.496,4.727,1.283,0.0,0.0,1.28,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),KF-CP q=0.99,1584,7,0.0,0.0,0.0,0.0,0.0,7.663,7.516,7.856,6.082,1.581,0.0,0.0,1.58,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),LOCF + alert,1584,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),Linear interp + alert (hindsight),1584,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [fixed 75],Mine A sub-hourly (loc1-3),Ours,1584,7,0.0,0.0,0.0,0.0,0.0,5.121,3.496,6.882,4.073,1.049,0.0,0.0,1.05,0.0
+Mine A test [tau49],Mine A hourly (loc4),D2 timer,12949,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),D4 hold,12949,10,0.0,0.0,0.0,0.0,0.0,3.908,3.842,3.943,3.908,0.0,0.0,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),D4C contradiction-only,12949,10,0.0,0.0,0.0,0.0,0.0,3.91,3.849,3.949,3.908,0.002,0.0,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),D4R re-confirm,12949,10,0.0,0.0,0.0,0.0,0.0,4.978,4.899,5.019,3.908,1.069,0.0,0.0,1.07,0.0
+Mine A test [tau49],Mine A hourly (loc4),EX exact,12949,10,0.0,0.0,0.0,0.0,0.0,8.509,8.427,8.557,6.814,1.695,0.0,0.0,1.7,0.0
+Mine A test [tau49],Mine A hourly (loc4),KF mean + alert,12949,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),KF-CP q=0.8,12949,10,0.0,0.0,0.0,0.0,0.0,0.789,0.54,1.042,0.604,0.185,0.0,0.0,0.19,0.0
+Mine A test [tau49],Mine A hourly (loc4),KF-CP q=0.9,12949,10,0.0,0.0,0.0,0.0,0.0,1.815,1.391,2.201,1.406,0.409,0.0,0.0,0.41,0.0
+Mine A test [tau49],Mine A hourly (loc4),KF-CP q=0.95,12949,10,0.0,0.0,0.0,0.0,0.0,3.115,2.578,3.585,2.428,0.686,0.0,0.0,0.69,0.0
+Mine A test [tau49],Mine A hourly (loc4),KF-CP q=0.99,12949,10,0.0,0.0,0.0,0.0,0.0,6.073,5.535,6.45,4.811,1.261,0.0,0.0,1.26,0.0
+Mine A test [tau49],Mine A hourly (loc4),LOCF + alert,12949,10,0.0097,0.0,0.0287,0.0079,0.0019,0.0,0.0,0.0,0.0,0.0,0.09,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),Linear interp + alert (hindsight),12949,10,0.0046,0.0006,0.0097,0.0023,0.0023,0.0,0.0,0.0,0.0,0.0,0.08,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),Neighbour regression + alert,12949,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mine A test [tau49],Mine A hourly (loc4),Ours,12949,10,0.0,0.0,0.0,0.0,0.0,0.092,0.032,0.161,0.078,0.014,0.0,0.0,0.01,3.522
+Mine A test [tau49],Mine A sub-hourly (loc1-3),D2 timer,1584,7,0.7172,0.2961,1.2067,0.5082,0.209,0.0,0.0,0.0,0.0,0.0,7.51,0.0,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),D4 hold,1584,7,0.3662,0.1588,0.6133,0.1812,0.185,3.681,3.566,3.747,3.681,0.0,6.57,0.163,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),D4C contradiction-only,1584,7,0.2582,0.1127,0.4183,0.1812,0.077,3.812,3.703,3.91,3.681,0.131,2.59,0.223,0.13,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),D4R re-confirm,1584,7,0.2361,0.0836,0.3942,0.1812,0.0549,4.768,4.641,4.845,3.681,1.087,1.7,0.244,1.09,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),EX exact,1584,7,0.0,0.0,0.0,0.0,0.0,8.39,8.218,8.546,6.6,1.79,0.0,0.448,1.79,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),KF mean + alert,1584,7,0.5833,0.2611,1.0268,0.3996,0.1837,0.0,0.0,0.0,0.0,0.0,6.5,0.0,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),KF-CP q=0.8,1584,7,0.0,0.0,0.0,0.0,0.0,5.682,5.174,6.356,4.386,1.297,0.0,0.448,1.29,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),KF-CP q=0.9,1584,7,0.0,0.0,0.0,0.0,0.0,6.869,6.45,7.423,5.348,1.52,0.0,0.448,1.52,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),KF-CP q=0.95,1584,7,0.0,0.0,0.0,0.0,0.0,7.47,7.181,7.828,5.84,1.63,0.0,0.448,1.63,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),KF-CP q=0.99,1584,7,0.0,0.0,0.0,0.0,0.0,8.181,8.053,8.317,6.424,1.756,0.0,0.448,1.75,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),LOCF + alert,1584,7,0.577,0.2339,0.9233,0.4003,0.1768,0.0,0.0,0.0,0.0,0.0,6.31,0.0,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),Linear interp + alert (hindsight),1584,7,0.4274,0.2074,0.6652,0.3378,0.0896,0.0,0.0,0.0,0.0,0.0,3.85,0.0,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),Neighbour regression + alert,1584,7,0.3857,0.201,0.6867,0.2626,0.1231,0.0,0.0,0.0,0.0,0.0,4.29,0.0,0.0,0.0
+Mine A test [tau49],Mine A sub-hourly (loc1-3),Ours,1584,7,0.0,0.0,0.0,0.0,0.0,5.617,4.356,7.108,4.379,1.239,0.0,0.448,1.24,0.0

@@ -1,0 +1,4 @@
+selected_on,selected,D4C_unknown_h,KF-CP q=0.8: wrong/unknown,KF-CP q=0.9: wrong/unknown,KF-CP q=0.95: wrong/unknown,KF-CP q=0.99: wrong/unknown
+Mine A train [classQ90],KF-CP q=0.9,3.958,0.0154/2.547,0.0059/3.702,0.0024/4.854,0.0/7.057
+Mine A train [tau49],KF-CP q=0.95,3.909,0.0043/1.474,0.0007/2.389,0.0/3.495,0.0/6.059
+Mine B first 70%,KF-CP q=0.8,3.983,0.0709/3.57,0.031/4.793,0.0155/5.827,0.0016/7.152

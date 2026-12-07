@@ -1,0 +1,118 @@
+scope,variant,L,n_cal,min_n_for_q999,radius_q0.9,radius_q0.99,radius_q0.999
+Mine A test [classQ90] / Mine A hourly (loc4),r36,1,5855,999,1.644,3.398,6.714
+Mine A test [classQ90] / Mine A hourly (loc4),r36,2,5828,999,2.001,3.883,6.934
+Mine A test [classQ90] / Mine A hourly (loc4),r36,3,5802,999,2.193,4.036,6.934
+Mine A test [classQ90] / Mine A hourly (loc4),r36,4,5776,999,2.309,4.087,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,5,5756,999,2.377,4.122,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,6,5737,999,2.407,4.134,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,7,5715,999,2.437,4.134,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,8,5690,999,2.475,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,10,5644,999,2.501,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,12,5605,999,2.51,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,15,5536,999,2.52,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,18,5480,999,2.541,4.178,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),r36,24,5365,999,2.546,4.178,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,1,5855,999,1.644,3.398,6.714
+Mine A test [classQ90] / Mine A hourly (loc4),strict,2,5828,999,2.001,3.883,6.934
+Mine A test [classQ90] / Mine A hourly (loc4),strict,3,5802,999,2.193,4.036,6.934
+Mine A test [classQ90] / Mine A hourly (loc4),strict,4,5776,999,2.309,4.087,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,5,5756,999,2.377,4.122,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,6,5737,999,2.407,4.134,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,7,5715,999,2.437,4.134,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,8,5690,999,2.475,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,10,5644,999,2.501,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,12,5605,999,2.51,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,15,5536,999,2.52,4.147,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,18,5480,999,2.541,4.178,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),strict,24,5365,999,2.546,4.178,8.442
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,1,1412,999,1.69,3.188,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,2,1354,999,1.967,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,3,1296,999,2.204,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,4,1242,999,2.302,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,5,1196,999,2.302,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,6,1147,999,2.397,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,7,1104,999,2.397,4.182,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,8,1080,999,2.591,4.321,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,10,1007,999,2.591,4.321,11.102
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,12,942,999,2.591,4.321,inf
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,15,860,999,2.591,4.988,inf
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,18,793,999,2.591,4.988,inf
+Mine A test [classQ90] / Mine A hourly (loc4),disjoint,24,677,999,3.041,4.988,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,1,1824,999,1.453,3.255,8.451
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,2,1811,999,1.791,3.578,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,3,1799,999,1.951,3.751,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,4,1789,999,2.098,3.851,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,5,1778,999,2.153,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,6,1765,999,2.22,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,7,1763,999,2.259,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,8,1752,999,2.281,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,10,1730,999,2.338,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,12,1706,999,2.391,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,15,1682,999,2.428,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,18,1652,999,2.449,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),r36,24,1603,999,2.464,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,1,1824,999,1.453,3.255,8.451
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,2,1811,999,1.791,3.578,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,3,1799,999,1.951,3.751,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,4,1789,999,2.098,3.851,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,5,1778,999,2.153,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,6,1765,999,2.22,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,7,1763,999,2.259,3.939,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,8,1752,999,2.281,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,10,1730,999,2.338,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,12,1706,999,2.391,4.049,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,15,1682,999,2.428,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,18,1652,999,2.449,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),strict,24,1603,999,2.464,4.066,8.689
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,1,456,999,1.464,3.285,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,2,422,999,1.859,4.049,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,3,412,999,1.963,4.542,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,4,393,999,1.963,4.755,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,5,379,999,2.108,4.755,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,6,372,999,2.108,4.755,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,7,346,999,2.228,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,8,339,999,2.228,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,10,316,999,2.307,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,12,301,999,2.348,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,15,266,999,2.348,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,18,243,999,2.348,5.044,inf
+Mine A test [classQ90] / Mine A sub-hourly (loc1-3),disjoint,24,215,999,2.348,5.044,inf
+Mine B last 30%,r36,1,1682,999,1.704,3.915,8.163
+Mine B last 30%,r36,2,1664,999,2.193,4.621,8.163
+Mine B last 30%,r36,3,1658,999,2.585,5.096,8.163
+Mine B last 30%,r36,4,1652,999,2.854,5.256,8.163
+Mine B last 30%,r36,5,1641,999,2.909,5.256,8.163
+Mine B last 30%,r36,6,1634,999,2.964,5.256,8.163
+Mine B last 30%,r36,7,1627,999,3.02,5.256,8.163
+Mine B last 30%,r36,8,1609,999,3.049,5.256,8.163
+Mine B last 30%,r36,10,1599,999,3.054,5.256,8.163
+Mine B last 30%,r36,12,1582,999,3.069,5.256,8.163
+Mine B last 30%,r36,15,1554,999,3.069,5.256,8.163
+Mine B last 30%,r36,18,1534,999,3.069,5.256,8.163
+Mine B last 30%,r36,24,1488,999,3.069,5.295,8.163
+Mine B last 30%,strict,1,1682,999,1.704,3.915,8.163
+Mine B last 30%,strict,2,1664,999,2.193,4.621,8.163
+Mine B last 30%,strict,3,1658,999,2.585,5.096,8.163
+Mine B last 30%,strict,4,1652,999,2.854,5.256,8.163
+Mine B last 30%,strict,5,1641,999,2.909,5.256,8.163
+Mine B last 30%,strict,6,1634,999,2.964,5.256,8.163
+Mine B last 30%,strict,7,1627,999,3.02,5.256,8.163
+Mine B last 30%,strict,8,1609,999,3.049,5.256,8.163
+Mine B last 30%,strict,10,1599,999,3.054,5.256,8.163
+Mine B last 30%,strict,12,1582,999,3.069,5.256,8.163
+Mine B last 30%,strict,15,1554,999,3.069,5.256,8.163
+Mine B last 30%,strict,18,1534,999,3.069,5.256,8.163
+Mine B last 30%,strict,24,1488,999,3.069,5.295,8.163
+Mine B last 30%,disjoint,1,406,999,1.624,4.293,inf
+Mine B last 30%,disjoint,2,388,999,1.953,4.293,inf
+Mine B last 30%,disjoint,3,370,999,2.169,4.644,inf
+Mine B last 30%,disjoint,4,351,999,2.596,5.096,inf
+Mine B last 30%,disjoint,5,339,999,3.03,5.096,inf
+Mine B last 30%,disjoint,6,328,999,3.03,5.301,inf
+Mine B last 30%,disjoint,7,316,999,3.03,5.301,inf
+Mine B last 30%,disjoint,8,303,999,3.069,5.514,inf
+Mine B last 30%,disjoint,10,284,999,3.088,5.514,inf
+Mine B last 30%,disjoint,12,263,999,3.088,5.514,inf
+Mine B last 30%,disjoint,15,241,999,3.088,5.728,inf
+Mine B last 30%,disjoint,18,222,999,3.088,5.728,inf
+Mine B last 30%,disjoint,24,186,999,3.088,5.728,inf

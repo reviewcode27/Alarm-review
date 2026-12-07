@@ -1,0 +1,7 @@
+scope,policy,unknown,withheld_alert,true_alert_share_of_unknown_pct
+Mine A test [classQ90],EX exact,124820,1619,1.3
+Mine A test [classQ90],Ours,44881,1565,3.49
+Mine A test [tau49],EX exact,123476,710,0.58
+Mine A test [tau49],Ours,10086,710,7.04
+Mine B last 30%,EX exact,69491,2920,4.2
+Mine B last 30%,Ours,27496,2546,9.26

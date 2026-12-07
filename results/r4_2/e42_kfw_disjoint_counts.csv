@@ -1,0 +1,40 @@
+scope,L,n_cal
+Mine A hourly (loc4),1,3120
+Mine A hourly (loc4),2,3112
+Mine A hourly (loc4),3,3096
+Mine A hourly (loc4),4,3084
+Mine A hourly (loc4),5,3070
+Mine A hourly (loc4),6,3053
+Mine A hourly (loc4),7,3039
+Mine A hourly (loc4),8,3031
+Mine A hourly (loc4),10,3004
+Mine A hourly (loc4),12,2974
+Mine A hourly (loc4),15,2937
+Mine A hourly (loc4),18,2905
+Mine A hourly (loc4),24,2843
+Mine A sub-hourly (loc1-3),1,816
+Mine A sub-hourly (loc1-3),2,811
+Mine A sub-hourly (loc1-3),3,810
+Mine A sub-hourly (loc1-3),4,804
+Mine A sub-hourly (loc1-3),5,790
+Mine A sub-hourly (loc1-3),6,778
+Mine A sub-hourly (loc1-3),7,767
+Mine A sub-hourly (loc1-3),8,765
+Mine A sub-hourly (loc1-3),10,758
+Mine A sub-hourly (loc1-3),12,732
+Mine A sub-hourly (loc1-3),15,718
+Mine A sub-hourly (loc1-3),18,687
+Mine A sub-hourly (loc1-3),24,647
+Mine B,1,855
+Mine B,2,851
+Mine B,3,847
+Mine B,4,842
+Mine B,5,837
+Mine B,6,823
+Mine B,7,820
+Mine B,8,817
+Mine B,10,809
+Mine B,12,792
+Mine B,15,785
+Mine B,18,766
+Mine B,24,742

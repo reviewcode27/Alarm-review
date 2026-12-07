@@ -1,0 +1,9 @@
+scope,policy,measure,estimate,lo,hi
+Mine A full,D4R re-confirm,wrong_hours_removed_pct,100.0,100.0,100.0
+Mine A full,D4R re-confirm,unknown_h_per_window,2.027,2.016,2.05
+Mine A full,D4R re-confirm,unknown_per_wrong_removed,36.739,20.45,64.905
+Mine A full,D4R re-confirm,withheld_alert_h_per_window,0.054,0.028,0.102
+Mine A full,D4C contradiction-only,wrong_hours_removed_pct,91.489,85.555,96.5
+Mine A full,D4C contradiction-only,unknown_h_per_window,0.068,0.04,0.121
+Mine A full,D4C contradiction-only,unknown_per_wrong_removed,1.343,1.205,1.544
+Mine A full,D4C contradiction-only,withheld_alert_h_per_window,0.017,0.008,0.035

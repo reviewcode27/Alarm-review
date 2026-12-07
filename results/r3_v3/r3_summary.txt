@@ -1,0 +1,371 @@
+Observer: v3 (2026-12-04): plausibility gate + return confirmation
+Reading data and rebuilding the Round 2b set-up ...
+   Ours = classQ90: q=0.999 sq=0.99; tau49: q=0.99 sq=0.95; MineB: q=0.9
+   Mine B wind column: 'wind_speed_m_s' (tercile cut points from first 70%: 2.10, 4.60)
+   Kalman local level (log1p): Mine A hourly (loc4): Q=0.0768 R=0.0317, Mine A sub-hourly (loc1-3): Q=0.0775 R=0.0067, Mine B: Q=0.0712 R=0.0001
+   KF conformal scale Mine A hourly (loc4) (1 h / 6 h / 24 h): q=0.8: 1.10/1.16/1.16; q=0.9: 1.59/1.60/1.60; q=0.95: 2.07/2.07/2.07; q=0.99: 3.42/3.42/3.42
+   KF conformal scale Mine A sub-hourly (loc1-3) (1 h / 6 h / 24 h): q=0.8: 1.02/1.09/1.09; q=0.9: 1.52/1.57/1.57; q=0.95: 2.06/2.08/2.08; q=0.99: 3.64/3.64/3.64
+   thresholds: classQ90 Mine A hourly (loc4): 29.0, Mine A sub-hourly (loc1-3): 49.8; Mine B (from first 70%) 86.2
+
+BRITS (hindsight imputer) ... (9 s)
+   BRITS skipped for Mine A (PM2.5 + neighbour median): pypots not available (ModuleNotFoundError). pip install pypots
+   BRITS skipped for Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa']): pypots not available (ModuleNotFoundError). pip install pypots
+
+Matched windows: 382 jobs, 8 workers ... (9 s)  [slow part]
+   2,975,474 records (171 s)
+
+Check (must be 0): EX wrong hours in random/correlated windows: 0
+
+KF-CP coverage level chosen on TRAINING windows (same rule as Round 2b):
+               selected_on     selected  D4C_unknown_h KF-CP q=0.8: wrong/unknown KF-CP q=0.9: wrong/unknown KF-CP q=0.95: wrong/unknown KF-CP q=0.99: wrong/unknown
+   Mine A train [classQ90]  KF-CP q=0.9          3.958               0.0154/2.547               0.0059/3.702                0.0024/4.854                   0.0/7.057
+      Mine A train [tau49] KF-CP q=0.95          3.909               0.0043/1.474               0.0007/2.389                   0.0/3.495                   0.0/6.059
+          Mine B first 70%  KF-CP q=0.8          3.983                0.0709/3.57                0.031/4.793                0.0155/5.827                0.0016/7.152
+
+Mine A test [classQ90]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+                            D2 timer    14533        17   0.1841    0.0964    0.3302      0.000             1.80             0.000
+                             D4 hold    14533        17   0.1017    0.0448    0.1725      3.883             1.56             0.042
+              D4C contradiction-only    14533        17   0.0800    0.0375    0.1320      3.926             0.76             0.054
+                      D4R re-confirm    14533        17   0.0756    0.0343    0.1412      4.988             0.50             0.058
+                            EX exact    14533        17   0.0000    0.0000    0.0000      8.589             0.00             0.111
+                     KF mean + alert    14533        17   0.2230    0.1503    0.3220      0.000             2.31             0.000
+                         KF-CP q=0.8    14533        17   0.0142    0.0015    0.0323      2.787             0.15             0.097
+                         KF-CP q=0.9    14533        17   0.0054    0.0004    0.0141      4.160             0.04             0.106
+                        KF-CP q=0.95    14533        17   0.0026    0.0000    0.0069      5.407             0.03             0.109
+                        KF-CP q=0.99    14533        17   0.0006    0.0000    0.0017      7.471             0.01             0.111
+                        LOCF + alert    14533        17   0.3044    0.1916    0.4206      0.000             3.11             0.000
+   Linear interp + alert (hindsight)    14533        17   0.1301    0.0705    0.2132      0.000             1.10             0.000
+        Neighbour regression + alert    14533        17   0.0963    0.0536    0.1697      0.000             0.96             0.000
+                                Ours    14533        17   0.0037    0.0000    0.0109      3.090             0.04             0.108
+              Ours (no return check)    14533        17   0.0037    0.0000    0.0106      3.088             0.04             0.108
+
+Mine A test [tau49]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+                            D2 timer    14533        17   0.0782    0.0188    0.1955      0.000             0.82             0.000
+                             D4 hold    14533        17   0.0399    0.0076    0.0939      3.883             0.72             0.018
+              D4C contradiction-only    14533        17   0.0281    0.0060    0.0679      3.900             0.28             0.024
+                      D4R re-confirm    14533        17   0.0257    0.0047    0.0668      4.955             0.19             0.027
+                            EX exact    14533        17   0.0000    0.0000    0.0000      8.496             0.00             0.049
+                     KF mean + alert    14533        17   0.0636    0.0151    0.1562      0.000             0.71             0.000
+                         KF-CP q=0.8    14533        17   0.0000    0.0000    0.0000      1.323             0.00             0.049
+                         KF-CP q=0.9    14533        17   0.0000    0.0000    0.0000      2.366             0.00             0.049
+                        KF-CP q=0.95    14533        17   0.0000    0.0000    0.0000      3.589             0.00             0.049
+                        KF-CP q=0.99    14533        17   0.0000    0.0000    0.0000      6.302             0.00             0.049
+                        LOCF + alert    14533        17   0.0716    0.0223    0.1767      0.000             0.77             0.000
+   Linear interp + alert (hindsight)    14533        17   0.0507    0.0160    0.1311      0.000             0.49             0.000
+        Neighbour regression + alert    14533        17   0.0420    0.0121    0.1041      0.000             0.47             0.000
+                                Ours    14533        17   0.0000    0.0000    0.0000      0.694             0.00             0.049
+              Ours (no return check)    14533        17   0.0000    0.0000    0.0000      0.694             0.00             0.049
+
+Mine B last 30%: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+                            D2 timer     8174        32   0.3884    0.1487    0.7280      0.000             3.95             0.000
+                             D4 hold     8174        32   0.1964    0.0676    0.3583      3.837             3.85             0.150
+              D4C contradiction-only     8174        32   0.1402    0.0540    0.2496      3.906             1.69             0.183
+                      D4R re-confirm     8174        32   0.1322    0.0519    0.2282      4.917             1.19             0.201
+                            EX exact     8174        32   0.0000    0.0000    0.0000      8.501             0.00             0.357
+                     KF mean + alert     8174        32   0.4195    0.1483    0.7091      0.000             4.43             0.000
+                         KF-CP q=0.8     8174        32   0.0283    0.0104    0.0486      2.947             0.27             0.301
+                         KF-CP q=0.9     8174        32   0.0170    0.0043    0.0334      4.368             0.16             0.328
+                        KF-CP q=0.95     8174        32   0.0122    0.0000    0.0263      5.508             0.11             0.339
+                        KF-CP q=0.99     8174        32   0.0053    0.0000    0.0133      7.004             0.05             0.351
+                        LOCF + alert     8174        32   0.4195    0.1556    0.7249      0.000             4.43             0.000
+   Linear interp + alert (hindsight)     8174        32   0.2559    0.0854    0.4626      0.000             1.68             0.000
+        Neighbour regression + alert     8174        32   0.4195    0.1832    0.7129      0.000             4.43             0.000
+                                Ours     8174        32   0.0182    0.0031    0.0359      3.664             0.17             0.317
+              Ours (no return check)     8174        32   0.0208    0.0049    0.0394      3.364             0.35             0.311
+
+Mine A test [fixed 25]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only    14533        17   0.1948    0.1126    0.3120      3.989             1.89             0.409
+                      D4R re-confirm    14533        17   0.1814    0.1113    0.2934      5.037             1.29             0.494
+                            EX exact    14533        17   0.0000    0.0000    0.0000      8.707             0.00             0.869
+                         KF-CP q=0.8    14533        17   0.0312    0.0105    0.0583      3.562             0.28             0.759
+                         KF-CP q=0.9    14533        17   0.0120    0.0016    0.0234      4.890             0.10             0.830
+                        KF-CP q=0.95    14533        17   0.0052    0.0009    0.0102      6.046             0.05             0.857
+                        KF-CP q=0.99    14533        17   0.0006    0.0000    0.0018      7.818             0.01             0.868
+                        LOCF + alert    14533        17   0.5887    0.3572    0.8697      0.000             5.90             0.000
+   Linear interp + alert (hindsight)    14533        17   0.3052    0.1790    0.4316      0.000             2.18             0.000
+                                Ours    14533        17   0.0047    0.0000    0.0141      3.833             0.05             0.854
+
+Mine A test [fixed 50]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only    14533        17   0.0264    0.0048    0.0694      3.895             0.28             0.020
+                      D4R re-confirm    14533        17   0.0247    0.0039    0.0667      4.952             0.19             0.022
+                            EX exact    14533        17   0.0000    0.0000    0.0000      8.491             0.00             0.041
+                         KF-CP q=0.8    14533        17   0.0000    0.0000    0.0000      1.273             0.00             0.041
+                         KF-CP q=0.9    14533        17   0.0000    0.0000    0.0000      2.296             0.00             0.041
+                        KF-CP q=0.95    14533        17   0.0000    0.0000    0.0000      3.521             0.00             0.041
+                        KF-CP q=0.99    14533        17   0.0000    0.0000    0.0000      6.235             0.00             0.041
+                        LOCF + alert    14533        17   0.0678    0.0180    0.1469      0.000             0.76             0.000
+   Linear interp + alert (hindsight)    14533        17   0.0458    0.0155    0.1134      0.000             0.46             0.000
+                                Ours    14533        17   0.0000    0.0000    0.0000      1.232             0.00             0.041
+
+Mine A test [fixed 75]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only    14533        17    0.000    0.0000    0.0000      3.885             0.00               0.0
+                      D4R re-confirm    14533        17    0.000    0.0000    0.0000      4.947             0.00               0.0
+                            EX exact    14533        17    0.000    0.0000    0.0000      8.474             0.00               0.0
+                         KF-CP q=0.8    14533        17    0.000    0.0000    0.0000      0.479             0.00               0.0
+                         KF-CP q=0.9    14533        17    0.000    0.0000    0.0000      1.192             0.00               0.0
+                        KF-CP q=0.95    14533        17    0.000    0.0000    0.0000      2.226             0.00               0.0
+                        KF-CP q=0.99    14533        17    0.000    0.0000    0.0000      5.162             0.00               0.0
+                        LOCF + alert    14533        17    0.000    0.0000    0.0000      0.000             0.00               0.0
+   Linear interp + alert (hindsight)    14533        17    0.003    0.0002    0.0068      0.000             0.06               0.0
+                                Ours    14533        17    0.000    0.0000    0.0000      0.625             0.00               0.0
+
+Mine B last 30% [fixed 25]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only     8174        32   0.8741    0.7203    1.0268      4.301            10.02             1.780
+                      D4R re-confirm     8174        32   0.8184    0.6881    0.9517      5.066             7.28             2.057
+                            EX exact     8174        32   0.0000    0.0000    0.0000      8.912             0.00             3.610
+                         KF-CP q=0.8     8174        32   0.2343    0.1279    0.3607      6.325             2.39             2.607
+                         KF-CP q=0.9     8174        32   0.0896    0.0317    0.1542      7.400             0.93             3.056
+                        KF-CP q=0.95     8174        32   0.0371    0.0121    0.0649      7.986             0.38             3.289
+                        KF-CP q=0.99     8174        32   0.0000    0.0000    0.0000      8.598             0.00             3.513
+                        LOCF + alert     8174        32   2.3007    1.9798    2.5391      0.000            24.20             0.000
+   Linear interp + alert (hindsight)     8174        32   1.5940    1.3337    1.8476      0.000             9.63             0.000
+                                Ours     8174        32   0.1151    0.0440    0.2074      6.961             1.17             2.879
+
+Mine B last 30% [fixed 50]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only     8174        32   0.4567    0.2765    0.6435      4.025             4.70             0.597
+                      D4R re-confirm     8174        32   0.4331    0.2582    0.5893      4.969             3.45             0.681
+                            EX exact     8174        32   0.0000    0.0000    0.0000      8.683             0.00             1.237
+                         KF-CP q=0.8     8174        32   0.1369    0.0473    0.2422      4.796             1.48             0.928
+                         KF-CP q=0.9     8174        32   0.0933    0.0274    0.1640      6.048             0.93             1.043
+                        KF-CP q=0.95     8174        32   0.0631    0.0190    0.1140      6.908             0.66             1.121
+                        KF-CP q=0.99     8174        32   0.0092    0.0025    0.0187      7.913             0.10             1.215
+                        LOCF + alert     8174        32   1.0122    0.6358    1.4588      0.000            10.83             0.000
+   Linear interp + alert (hindsight)     8174        32   0.6918    0.4238    1.0586      0.000             5.16             0.000
+                                Ours     8174        32   0.1094    0.0399    0.1981      5.477             1.16             0.987
+
+Mine B last 30% [fixed 75]: per outage window (outage + 12 h), all lengths 1-24 h
+                              policy  windows  clusters  wrong_h  wrong_lo  wrong_hi  unknown_h  first_wrong_pct  withheld_alert_h
+              D4C contradiction-only     8174        32   0.1672    0.0662    0.2780      3.926             2.03             0.235
+                      D4R re-confirm     8174        32   0.1578    0.0715    0.2692      4.924             1.49             0.262
+                            EX exact     8174        32   0.0000    0.0000    0.0000      8.515             0.00             0.463
+                         KF-CP q=0.8     8174        32   0.0371    0.0086    0.0727      3.394             0.37             0.385
+                         KF-CP q=0.9     8174        32   0.0232    0.0048    0.0491      4.790             0.20             0.418
+                        KF-CP q=0.95     8174        32   0.0187    0.0032    0.0394      5.855             0.16             0.430
+                        KF-CP q=0.99     8174        32   0.0065    0.0000    0.0148      7.213             0.06             0.455
+                        LOCF + alert     8174        32   0.4847    0.1797    0.8406      0.000             5.13             0.000
+   Linear interp + alert (hindsight)     8174        32   0.2819    0.1298    0.4632      0.000             1.77             0.000
+                                Ours     8174        32   0.0261    0.0051    0.0528      4.137             0.24             0.401
+
+E6 scenarios (held-out data): wrong h / UNKNOWN h per outage
+                                                             unknown_h                                                        wrong_h                                                     
+   scenario                                                 correlated high dust (subset) random spike_return stuck_return correlated high dust (subset)  random spike_return stuck_return
+   scope                  policy                                                                                                                                                          
+   Mine A test [classQ90] D2 timer                                 NaN              0.000  0.000          NaN          NaN        NaN             1.7687  0.1841          NaN          NaN
+                          D4 hold                                  NaN              6.897  3.883          NaN          NaN        NaN             0.9762  0.1017          NaN          NaN
+                          D4C contradiction-only                 3.926              7.178  3.926        5.483        3.928     0.0800             0.7673  0.0800       0.1078       0.1148
+                          D4R re-confirm                         4.988              8.548  4.988        5.505        5.005     0.0756             0.7250  0.0756       0.0927       0.0861
+                          EX exact                               8.589             12.822  8.589        9.646        8.613     0.0000             0.0000  0.0000       0.0069       0.0035
+                          KF mean + alert                        0.000              0.000  0.000        0.000        0.000     0.2230             1.5565  0.2230       0.2456       0.2501
+                          KF-CP q=0.8                            2.787              7.978  2.787        3.173        2.811     0.0142             0.1362  0.0142       0.0208       0.0217
+                          KF-CP q=0.9                            4.160              9.785  4.160        4.723        4.184     0.0054             0.0516  0.0054       0.0123       0.0115
+                          KF-CP q=0.95                           5.407             11.026  5.407        6.128        5.431     0.0026             0.0251  0.0026       0.0094       0.0067
+                          KF-CP q=0.99                           7.471             12.377  7.471        8.429        7.495     0.0006             0.0053  0.0006       0.0075       0.0047
+                          LOCF + alert                           0.000              0.000  0.000        0.000        0.000     0.3044             1.7885  0.3044       0.3379       0.3431
+                          Linear interp + alert (hindsight)        NaN              0.000  0.000          NaN          NaN        NaN             1.0218  0.1301          NaN          NaN
+                          Neighbour regression + alert           0.000              0.000  0.000        0.000        0.000     0.3044             0.8070  0.0963       0.1136       0.1104
+                          Ours                                   8.259              8.595  3.090        3.608        3.105     0.0003             0.0357  0.0037       0.0101       0.0080
+                          Ours (no return check)                 8.223              8.593  3.088        3.608        3.098     0.0003             0.0357  0.0037       0.0101       0.0090
+   Mine A test [tau49]    D2 timer                                 NaN              0.000    NaN          NaN          NaN        NaN             2.7912     NaN          NaN          NaN
+                          D4 hold                                  NaN              6.494    NaN          NaN          NaN        NaN             1.4226     NaN          NaN          NaN
+                          D4C contradiction-only                   NaN              6.966    NaN          NaN          NaN        NaN             1.0025     NaN          NaN          NaN
+                          D4R re-confirm                           NaN              8.106    NaN          NaN          NaN        NaN             0.9165     NaN          NaN          NaN
+                          EX exact                                 NaN             12.349    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          KF mean + alert                          NaN              0.000    NaN          NaN          NaN        NaN             2.1032     NaN          NaN          NaN
+                          KF-CP q=0.8                              NaN              8.179    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          KF-CP q=0.9                              NaN              9.754    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          KF-CP q=0.95                             NaN             10.762    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          KF-CP q=0.99                             NaN             11.926    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          LOCF + alert                             NaN              0.000    NaN          NaN          NaN        NaN             2.0737     NaN          NaN          NaN
+                          Linear interp + alert (hindsight)        NaN              0.000    NaN          NaN          NaN        NaN             1.5405     NaN          NaN          NaN
+                          Neighbour regression + alert             NaN              0.000    NaN          NaN          NaN        NaN             0.9853     NaN          NaN          NaN
+                          Ours                                     NaN              7.101    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+                          Ours (no return check)                   NaN              7.101    NaN          NaN          NaN        NaN             0.0000     NaN          NaN          NaN
+   Mine B last 30%        D2 timer                                 NaN              0.000  0.000          NaN          NaN        NaN             4.1074  0.3884          NaN          NaN
+                          D4 hold                                  NaN              5.583  3.837          NaN          NaN        NaN             2.0686  0.1964          NaN          NaN
+                          D4C contradiction-only                   NaN              6.272  3.906        4.583        3.877        NaN             1.4748  0.1402       0.1735       0.2247
+                          D4R re-confirm                           NaN              7.079  4.917        5.148        4.942        NaN             1.3907  0.1322       0.1513       0.1551
+                          EX exact                                 NaN             11.362  8.501        8.972        8.543        NaN             0.0000  0.0000       0.0094       0.0075
+                          KF mean + alert                          NaN              0.000  0.000        0.000        0.000        NaN             4.0582  0.4195       0.4495       0.4730
+                          KF-CP q=0.8                              NaN              8.286  2.947        3.181        2.982        NaN             0.2988  0.0283       0.0398       0.0427
+                          KF-CP q=0.9                              NaN              9.103  4.368        4.695        4.406        NaN             0.1798  0.0170       0.0267       0.0291
+                          KF-CP q=0.95                             NaN              9.746  5.508        5.898        5.547        NaN             0.1294  0.0122       0.0217       0.0225
+                          KF-CP q=0.99                             NaN             10.543  7.004        7.453        7.044        NaN             0.0556  0.0053       0.0147       0.0157
+                          LOCF + alert                             NaN              0.000  0.000        0.000        0.000        NaN             4.0582  0.4195       0.4495       0.4730
+                          Linear interp + alert (hindsight)        NaN              0.000  0.000          NaN          NaN        NaN             2.6779  0.2559          NaN          NaN
+                          Neighbour regression + alert             NaN              0.000  0.000        0.000        0.000        NaN             4.0582  0.4195       0.4495       0.4730
+                          Ours                                     NaN              8.653  3.664        4.285        3.864        NaN             0.1928  0.0182       0.0279       0.0314
+                          Ours (no return check)                   NaN              8.484  3.364        4.007        3.423        NaN             0.2199  0.0208       0.1786       0.0466
+
+E6 Mine B last 30% by wind tercile at the outage start:
+   wind_band                          high wind  low wind  mid wind
+   policy                                                          
+   D2 timer                              0.1867    0.5596    0.2923
+   D4 hold                               0.0839    0.2895    0.1458
+   D4C contradiction-only                0.0467    0.2150    0.1017
+   D4R re-confirm                        0.0411    0.2038    0.0966
+   EX exact                              0.0000    0.0000    0.0000
+   KF mean + alert                       0.1939    0.6352    0.2795
+   KF-CP q=0.8                           0.0200    0.0318    0.0290
+   KF-CP q=0.9                           0.0200    0.0148    0.0180
+   KF-CP q=0.95                          0.0133    0.0090    0.0158
+   KF-CP q=0.99                          0.0133    0.0000    0.0070
+   LOCF + alert                          0.1939    0.6352    0.2795
+   Linear interp + alert (hindsight)     0.1461    0.3517    0.2001
+   Neighbour regression + alert          0.1939    0.6352    0.2795
+   Ours                                  0.0200    0.0175    0.0180
+   Ours (no return check)                0.0217    0.0219    0.0187
+
+Paired cluster bootstrap, Ours vs each baseline (ratio of wrong hours; difference in UNKNOWN hours):
+                        scope           scenario                          baseline  clusters  baseline_wrong_h  method_wrong_h  wrong_ratio  ratio_lo  ratio_hi  unknown_diff_h  diff_lo  diff_hi
+       Mine A test [classQ90]             random            D4C contradiction-only        17            0.0800          0.0037       0.0465    0.0000    0.1849          -0.836   -1.587    0.167
+       Mine A test [classQ90]             random                    D4R re-confirm        17            0.0756          0.0037       0.0492    0.0000    0.2135          -1.899   -2.656   -0.894
+       Mine A test [classQ90]             random                      LOCF + alert        17            0.3044          0.0037       0.0122    0.0000    0.0365           3.090    2.332    4.043
+       Mine A test [classQ90]             random                   KF mean + alert        17            0.2230          0.0037       0.0167    0.0000    0.0457           3.090    2.324    4.102
+       Mine A test [classQ90]             random      Neighbour regression + alert        17            0.0963          0.0037       0.0386    0.0000    0.1679           3.090    2.266    4.059
+       Mine A test [classQ90]             random Linear interp + alert (hindsight)        17            0.1301          0.0037       0.0286    0.0000    0.1068           3.090    2.284    4.073
+       Mine A test [classQ90]             random            Ours (no return check)        17            0.0037          0.0037       1.0000    1.0000    1.0000           0.001    0.000    0.002
+       Mine A test [classQ90]             random                       KF-CP q=0.9        17            0.0054          0.0037       0.6923    0.0000    3.6000          -1.071   -1.519   -0.453
+       Mine A test [classQ90] high dust (subset)            D4C contradiction-only        15            0.7673          0.0357       0.0465    0.0000    0.1765           1.416    0.018    2.871
+       Mine A test [classQ90] high dust (subset)                    D4R re-confirm        15            0.7250          0.0357       0.0492    0.0000    0.1899           0.047   -1.337    1.365
+          Mine A test [tau49]             random            D4C contradiction-only        17            0.0281          0.0000       0.0000    0.0000    0.0000          -3.205   -3.614   -2.363
+          Mine A test [tau49]             random                    D4R re-confirm        17            0.0257          0.0000       0.0000    0.0000    0.0000          -4.260   -4.695   -3.396
+          Mine A test [tau49]             random                      LOCF + alert        17            0.0716          0.0000       0.0000    0.0000    0.0000           0.694    0.285    1.487
+          Mine A test [tau49]             random                   KF mean + alert        17            0.0636          0.0000       0.0000    0.0000    0.0000           0.694    0.292    1.476
+          Mine A test [tau49]             random      Neighbour regression + alert        17            0.0420          0.0000       0.0000    0.0000    0.0000           0.694    0.299    1.501
+          Mine A test [tau49]             random Linear interp + alert (hindsight)        17            0.0507          0.0000       0.0000    0.0000    0.0000           0.694    0.305    1.484
+          Mine A test [tau49]             random            Ours (no return check)        17            0.0000          0.0000          NaN       NaN       NaN           0.000    0.000    0.001
+          Mine A test [tau49]             random                      KF-CP q=0.95        17            0.0000          0.0000          NaN       NaN       NaN          -2.895   -3.299   -2.357
+          Mine A test [tau49] high dust (subset)            D4C contradiction-only         9            1.0025          0.0000       0.0000    0.0000    0.0000           0.135   -4.091    3.865
+          Mine A test [tau49] high dust (subset)                    D4R re-confirm         9            0.9165          0.0000       0.0000    0.0000    0.0000          -1.005   -5.750    3.176
+              Mine B last 30%             random            D4C contradiction-only        32            0.1402          0.0182       0.1300    0.0609    0.1931          -0.242   -0.735    0.268
+              Mine B last 30%             random                    D4R re-confirm        32            0.1322          0.0182       0.1378    0.0629    0.2045          -1.253   -1.745   -0.719
+              Mine B last 30%             random                      LOCF + alert        32            0.4195          0.0182       0.0435    0.0160    0.0639           3.664    3.121    4.190
+              Mine B last 30%             random                   KF mean + alert        32            0.4195          0.0182       0.0435    0.0172    0.0630           3.664    3.118    4.222
+              Mine B last 30%             random      Neighbour regression + alert        32            0.4195          0.0182       0.0435    0.0159    0.0643           3.664    3.166    4.190
+              Mine B last 30%             random Linear interp + alert (hindsight)        32            0.2559          0.0182       0.0712    0.0344    0.0947           3.664    3.110    4.206
+              Mine B last 30%             random            Ours (no return check)        32            0.0208          0.0182       0.8765    0.7302    0.9378           0.300    0.262    0.338
+              Mine B last 30%             random                       KF-CP q=0.8        32            0.0283          0.0182       0.6450    0.2909    0.9262           0.717    0.612    0.802
+              Mine B last 30% high dust (subset)            D4C contradiction-only        12            1.4748          0.1928       0.1307    0.0604    0.1916           2.382    1.322    3.170
+              Mine B last 30% high dust (subset)                    D4R re-confirm        12            1.3907          0.1928       0.1386    0.0676    0.2016           1.574    0.411    2.484
+       Mine A test [fixed 25]             random            D4C contradiction-only        17            0.1948          0.0047       0.0244    0.0000    0.0714          -0.156   -0.940    0.886
+       Mine A test [fixed 25]             random                    D4R re-confirm        17            0.1814          0.0047       0.0262    0.0000    0.0739          -1.204   -2.012   -0.176
+       Mine A test [fixed 25]             random                      LOCF + alert        17            0.5887          0.0047       0.0081    0.0000    0.0239           3.833    2.997    4.938
+       Mine A test [fixed 25]             random Linear interp + alert (hindsight)        17            0.3052          0.0047       0.0156    0.0000    0.0482           3.833    3.003    4.950
+       Mine A test [fixed 25]             random                       KF-CP q=0.9        17            0.0120          0.0047       0.3966    0.0000    0.8023          -1.057   -1.570   -0.490
+       Mine A test [fixed 25] high dust (subset)            D4C contradiction-only        16            0.7712          0.0189       0.0245    0.0000    0.0694           2.346    1.383    3.414
+       Mine A test [fixed 25] high dust (subset)                    D4R re-confirm        16            0.7182          0.0189       0.0263    0.0000    0.0747           1.149    0.093    2.320
+       Mine A test [fixed 50]             random            D4C contradiction-only        17            0.0264          0.0000       0.0000    0.0000    0.0000          -2.663   -3.226   -1.710
+       Mine A test [fixed 50]             random                    D4R re-confirm        17            0.0247          0.0000       0.0000    0.0000    0.0000          -3.720   -4.292   -2.690
+       Mine A test [fixed 50]             random                      LOCF + alert        17            0.0678          0.0000       0.0000    0.0000    0.0000           1.232    0.670    2.167
+       Mine A test [fixed 50]             random Linear interp + alert (hindsight)        17            0.0458          0.0000       0.0000    0.0000    0.0000           1.232    0.719    2.120
+       Mine A test [fixed 50]             random                       KF-CP q=0.9        17            0.0000          0.0000          NaN       NaN       NaN          -1.064   -1.374   -0.696
+       Mine A test [fixed 50] high dust (subset)            D4C contradiction-only         9            1.0435          0.0000       0.0000    0.0000    0.0000           0.296   -3.942    4.393
+       Mine A test [fixed 50] high dust (subset)                    D4R re-confirm         9            0.9755          0.0000       0.0000    0.0000    0.0000          -0.913   -5.288    3.460
+       Mine A test [fixed 75]             random            D4C contradiction-only        17            0.0000          0.0000          NaN       NaN       NaN          -3.259   -3.653   -2.473
+       Mine A test [fixed 75]             random                    D4R re-confirm        17            0.0000          0.0000          NaN       NaN       NaN          -4.321   -4.734   -3.492
+       Mine A test [fixed 75]             random                      LOCF + alert        17            0.0000          0.0000          NaN       NaN       NaN           0.625    0.253    1.326
+       Mine A test [fixed 75]             random Linear interp + alert (hindsight)        17            0.0030          0.0000       0.0000    0.0000    0.0000           0.625    0.252    1.352
+       Mine A test [fixed 75]             random                       KF-CP q=0.9        17            0.0000          0.0000          NaN       NaN       NaN          -0.567   -0.759   -0.270
+       Mine A test [fixed 75] high dust (subset)            D4C contradiction-only         3            0.0000          0.0000          NaN       NaN       NaN          -7.510   -8.417   -6.708
+       Mine A test [fixed 75] high dust (subset)                    D4R re-confirm         3            0.0000          0.0000          NaN       NaN       NaN          -9.098  -10.083   -8.208
+   Mine B last 30% [fixed 25]             random            D4C contradiction-only        32            0.8741          0.1151       0.1317    0.0483    0.2541           2.661    2.273    3.007
+   Mine B last 30% [fixed 25]             random                    D4R re-confirm        32            0.8184          0.1151       0.1407    0.0524    0.2586           1.896    1.509    2.244
+   Mine B last 30% [fixed 25]             random                      LOCF + alert        32            2.3007          0.1151       0.0500    0.0206    0.0894           6.961    6.545    7.333
+   Mine B last 30% [fixed 25]             random Linear interp + alert (hindsight)        32            1.5940          0.1151       0.0722    0.0272    0.1299           6.961    6.552    7.329
+   Mine B last 30% [fixed 25]             random                       KF-CP q=0.8        32            0.2343          0.1151       0.4914    0.3357    0.5920           0.637    0.539    0.735
+   Mine B last 30% [fixed 25] high dust (subset)            D4C contradiction-only        32            1.3604          0.1792       0.1318    0.0463    0.2532           3.050    2.535    3.539
+   Mine B last 30% [fixed 25] high dust (subset)                    D4R re-confirm        32            1.2737          0.1792       0.1407    0.0500    0.2675           2.341    1.814    2.847
+   Mine B last 30% [fixed 50]             random            D4C contradiction-only        32            0.4567          0.1094       0.2395    0.1050    0.3817           1.452    1.096    1.797
+   Mine B last 30% [fixed 50]             random                    D4R re-confirm        32            0.4331          0.1094       0.2525    0.1082    0.3932           0.508    0.125    0.890
+   Mine B last 30% [fixed 50]             random                      LOCF + alert        32            1.0122          0.1094       0.1080    0.0520    0.1695           5.477    5.049    5.872
+   Mine B last 30% [fixed 50]             random Linear interp + alert (hindsight)        32            0.6918          0.1094       0.1581    0.0779    0.2440           5.477    5.069    5.892
+   Mine B last 30% [fixed 50]             random                       KF-CP q=0.8        32            0.1369          0.1094       0.7989    0.6960    0.8537           0.680    0.571    0.800
+   Mine B last 30% [fixed 50] high dust (subset)            D4C contradiction-only        27            1.6915          0.4056       0.2398    0.1050    0.3867           3.095    2.522    3.715
+   Mine B last 30% [fixed 50] high dust (subset)                    D4R re-confirm        27            1.6039          0.4056       0.2529    0.1141    0.3969           2.290    1.822    2.809
+   Mine B last 30% [fixed 75]             random            D4C contradiction-only        32            0.1672          0.0261       0.1558    0.0458    0.2614           0.211   -0.235    0.702
+   Mine B last 30% [fixed 75]             random                    D4R re-confirm        32            0.1578          0.0261       0.1651    0.0454    0.2859          -0.787   -1.259   -0.295
+   Mine B last 30% [fixed 75]             random                      LOCF + alert        32            0.4847          0.0261       0.0538    0.0186    0.0783           4.137    3.645    4.620
+   Mine B last 30% [fixed 75]             random Linear interp + alert (hindsight)        32            0.2819          0.0261       0.0924    0.0296    0.1438           4.137    3.614    4.674
+   Mine B last 30% [fixed 75]             random                       KF-CP q=0.8        32            0.0371          0.0261       0.7030    0.2902    0.9706           0.743    0.643    0.835
+   Mine B last 30% [fixed 75] high dust (subset)            D4C contradiction-only        14            1.4527          0.2264       0.1558    0.0498    0.2589           2.339    1.527    2.998
+   Mine B last 30% [fixed 75] high dust (subset)                    D4R re-confirm        14            1.3709          0.2264       0.1651    0.0511    0.2872           1.593    0.734    2.281
+
+'Possible alert': share of UNKNOWN hours in which the true state was ALERT:
+                    scope   policy  unknown  withheld_alert  true_alert_share_of_unknown_pct
+   Mine A test [classQ90] EX exact   124820            1619                             1.30
+   Mine A test [classQ90]     Ours    44900            1565                             3.49
+      Mine A test [tau49] EX exact   123476             710                             0.58
+      Mine A test [tau49]     Ours    10091             710                             7.04
+          Mine B last 30% EX exact    69491            2920                             4.20
+          Mine B last 30%     Ours    29948            2593                             8.66
+
+Real-gap audit on the recorded series (no ground truth needed) ... (181 s)
+                                   scope gap_class                 policy  gaps  hours  definite  unsupported  provably_wrong  unsupported_at_return  provably_wrong_at_return  unsupported_pct_of_definite            meaning_of_unsupported
+         Mine A hourly (loc4) [classQ90]     1-2 h                D4 hold   409   5528      5317          900               0                     92                         0                        16.93   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     1-2 h D4C contradiction-only   409   5528      5292          875               0                     86                         0                        16.53   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     1-2 h         D4R re-confirm   409   5528      5199          782               0                     67                         0                        15.04   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     1-2 h                   Ours   409   5528      5029          612               0                     43                         0                        12.17 CONDITIONAL (calibrated evidence)
+         Mine A hourly (loc4) [classQ90]     3-6 h                D4 hold   279   4509      4397         1695               0                    279                         0                        38.55   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     3-6 h D4C contradiction-only   279   4509      4380         1678               0                    276                         0                        38.31   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     3-6 h         D4R re-confirm   279   4509      4268         1566               0                    262                         0                        36.69   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]     3-6 h                   Ours   279   4509      3508          806               0                    114                         0                        22.98 CONDITIONAL (calibrated evidence)
+         Mine A hourly (loc4) [classQ90]      >6 h                D4 hold   777  19241     13761         5900               0                    777                         0                        42.87   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]      >6 h D4C contradiction-only   777  19241     13225         5364               0                    641                         0                        40.56   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]      >6 h         D4R re-confirm   777  19241     11415         3554               0                      0                         0                        31.13   definite state with no evidence
+         Mine A hourly (loc4) [classQ90]      >6 h                   Ours   777  19241     14010         6149               0                    374                         0                        43.89 CONDITIONAL (calibrated evidence)
+   Mine A sub-hourly (loc1-3) [classQ90]     1-2 h                D4 hold    40    539       538           27               0                      5                         0                         5.02   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     1-2 h D4C contradiction-only    40    539       538           27               0                      5                         0                         5.02   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     1-2 h         D4R re-confirm    40    539       536           25               0                      4                         0                         4.66   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     1-2 h                   Ours    40    539       527           16               0                      2                         0                         3.04 CONDITIONAL (calibrated evidence)
+   Mine A sub-hourly (loc1-3) [classQ90]     3-6 h                D4 hold    33    511       506          159               0                     33                         0                        31.42   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     3-6 h D4C contradiction-only    33    511       506          159               0                     33                         0                        31.42   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     3-6 h         D4R re-confirm    33    511       506          159               0                     33                         0                        31.42   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]     3-6 h                   Ours    33    511       453          106               0                     23                         0                        23.40 CONDITIONAL (calibrated evidence)
+   Mine A sub-hourly (loc1-3) [classQ90]      >6 h                D4 hold   130   3075      2306          861               0                    130                         0                        37.34   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]      >6 h D4C contradiction-only   130   3075      2277          832               0                    121                         0                        36.54   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]      >6 h         D4R re-confirm   130   3075      1986          541               0                      0                         0                        27.24   definite state with no evidence
+   Mine A sub-hourly (loc1-3) [classQ90]      >6 h                   Ours   130   3075      2301          856               0                     59                         0                        37.20 CONDITIONAL (calibrated evidence)
+            Mine A hourly (loc4) [tau49]     1-2 h                D4 hold   409   5528      5317          656               0                     58                         0                        12.34   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     1-2 h D4C contradiction-only   409   5528      5317          656               0                     58                         0                        12.34   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     1-2 h         D4R re-confirm   409   5528      5223          562               0                     39                         0                        10.76   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     1-2 h                   Ours   409   5528      5383          722               0                     49                         0                        13.41 CONDITIONAL (calibrated evidence)
+            Mine A hourly (loc4) [tau49]     3-6 h                D4 hold   279   4509      4397         1542               0                    279                         0                        35.07   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     3-6 h D4C contradiction-only   279   4509      4397         1542               0                    279                         0                        35.07   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     3-6 h         D4R re-confirm   279   4509      4279         1424               0                    262                         0                        33.28   definite state with no evidence
+            Mine A hourly (loc4) [tau49]     3-6 h                   Ours   279   4509      4195         1340               0                    223                         0                        31.94 CONDITIONAL (calibrated evidence)
+            Mine A hourly (loc4) [tau49]      >6 h                D4 hold   777  19241     13761         5609               0                    777                         0                        40.76   definite state with no evidence
+            Mine A hourly (loc4) [tau49]      >6 h D4C contradiction-only   777  19241     13679         5527               0                    751                         0                        40.41   definite state with no evidence
+            Mine A hourly (loc4) [tau49]      >6 h         D4R re-confirm   777  19241     11680         3528               0                      0                         0                        30.21   definite state with no evidence
+            Mine A hourly (loc4) [tau49]      >6 h                   Ours   777  19241     16761         8609               0                    591                         0                        51.36 CONDITIONAL (calibrated evidence)
+      Mine A sub-hourly (loc1-3) [tau49]     1-2 h                D4 hold    40    539       538           21               0                      4                         0                         3.90   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     1-2 h D4C contradiction-only    40    539       538           21               0                      4                         0                         3.90   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     1-2 h         D4R re-confirm    40    539       536           19               0                      3                         0                         3.54   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     1-2 h                   Ours    40    539       534           17               0                      3                         0                         3.18 CONDITIONAL (calibrated evidence)
+      Mine A sub-hourly (loc1-3) [tau49]     3-6 h                D4 hold    33    511       506          160               0                     33                         0                        31.62   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     3-6 h D4C contradiction-only    33    511       506          160               0                     33                         0                        31.62   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     3-6 h         D4R re-confirm    33    511       506          160               0                     33                         0                        31.62   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]     3-6 h                   Ours    33    511       481          135               0                     28                         0                        28.07 CONDITIONAL (calibrated evidence)
+      Mine A sub-hourly (loc1-3) [tau49]      >6 h                D4 hold   130   3075      2306          864               0                    130                         0                        37.47   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]      >6 h D4C contradiction-only   130   3075      2277          835               0                    121                         0                        36.67   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]      >6 h         D4R re-confirm   130   3075      1983          541               0                      0                         0                        27.28   definite state with no evidence
+      Mine A sub-hourly (loc1-3) [tau49]      >6 h                   Ours   130   3075      2651         1209               0                     90                         0                        45.61 CONDITIONAL (calibrated evidence)
+                                  Mine B     1-2 h                D4 hold   130   1694      1693           25               0                      5                         0                         1.48   definite state with no evidence
+                                  Mine B     1-2 h D4C contradiction-only   130   1694      1693           25               0                      5                         0                         1.48   definite state with no evidence
+                                  Mine B     1-2 h         D4R re-confirm   130   1694      1693           25               0                      5                         0                         1.48   definite state with no evidence
+                                  Mine B     1-2 h                   Ours   130   1694      1676            8               0                      0                         0                         0.48 CONDITIONAL (calibrated evidence)
+                                  Mine B     3-6 h                D4 hold    10    161       161           47               0                     10                         0                        29.19   definite state with no evidence
+                                  Mine B     3-6 h D4C contradiction-only    10    161       161           47               0                     10                         0                        29.19   definite state with no evidence
+                                  Mine B     3-6 h         D4R re-confirm    10    161       161           47               0                     10                         0                        29.19   definite state with no evidence
+                                  Mine B     3-6 h                   Ours    10    161       138           24               0                      5                         0                        17.39 CONDITIONAL (calibrated evidence)
+                                  Mine B      >6 h                D4 hold     5    472        86           38               0                      5                         0                        44.19   definite state with no evidence
+                                  Mine B      >6 h D4C contradiction-only     5    472        86           38               0                      5                         0                        44.19   definite state with no evidence
+                                  Mine B      >6 h         D4R re-confirm     5    472        64           16               0                      0                         0                        25.00   definite state with no evidence
+                                  Mine B      >6 h                   Ours     5    472        62           14               0                      0                         0                        22.58 CONDITIONAL (calibrated evidence)

@@ -1,0 +1,4 @@
+scope,n_realtime,n_known_min,n_known_max,radius_rt_q0.8,radius_rt_q0.9,radius_rt_q0.95,radius_rt_q0.99
+Mine A hourly (loc4),2843,2843,3120,2.243,2.714,3.175,4.615
+Mine A sub-hourly (loc1-3),647,647,816,1.968,2.583,3.359,6.035
+Mine B,742,742,855,2.503,2.957,3.357,4.969

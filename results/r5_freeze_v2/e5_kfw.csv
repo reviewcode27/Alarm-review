@@ -1,0 +1,17 @@
+scope,variant,q,windows,wrong_windows,window_error_pct,binom_upper_pct_indep_approx,traj_coverage_pct,coverage_pct,budget_pct
+Mine A test [classQ90],known duration,0.8,14533,8,0.055,0.108,76.03,73.4,20.0
+Mine A test [classQ90],known duration,0.9,14533,8,0.055,0.108,87.6,68.8,10.0
+Mine A test [classQ90],known duration,0.95,14533,8,0.055,0.108,93.17,65.5,5.0
+Mine A test [classQ90],known duration,0.99,14533,0,0.0,0.025,98.05,60.6,1.0
+Mine A test [classQ90],real-time,0.8,14533,8,0.055,0.108,80.48,72.5,20.0
+Mine A test [classQ90],real-time,0.9,14533,8,0.055,0.108,89.36,68.3,10.0
+Mine A test [classQ90],real-time,0.95,14533,8,0.055,0.108,94.09,65.3,5.0
+Mine A test [classQ90],real-time,0.99,14533,0,0.0,0.025,98.3,60.5,1.0
+Mine B last 30%,known duration,0.8,8174,47,0.575,0.764,85.97,77.6,20.0
+Mine B last 30%,known duration,0.9,8174,29,0.355,0.509,91.69,73.5,10.0
+Mine B last 30%,known duration,0.95,8174,27,0.33,0.48,94.38,70.1,5.0
+Mine B last 30%,known duration,0.99,8174,18,0.22,0.348,98.43,63.8,1.0
+Mine B last 30%,real-time,0.8,8174,43,0.526,0.708,90.37,76.4,20.0
+Mine B last 30%,real-time,0.9,8174,27,0.33,0.48,93.23,72.8,10.0
+Mine B last 30%,real-time,0.95,8174,27,0.33,0.48,94.75,70.1,5.0
+Mine B last 30%,real-time,0.99,8174,18,0.22,0.348,98.48,63.8,1.0

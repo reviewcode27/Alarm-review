@@ -1,0 +1,6 @@
+scope,cause,windows,wrong_h,gap_wrong_h,post_wrong_h,detected_by_observer
+Mine A test [classQ90],delta+endpoint+spatial,5,15,7,8,0
+Mine A test [classQ90],delta+spatial,10,30,29,1,0
+Mine A test [classQ90],spatial,3,9,0,9,0
+Mine B last 30%,delta+envelope,7,13,13,0,0
+Mine B last 30%,delta+envelope+endpoint,49,136,91,45,34

@@ -1,0 +1,163 @@
+scope,policy,windows,true_trajectory_excluded_pct,windows_with_wrong_pct,detected_violation_pct
+Mine A all [classQ90],EXb q=0.9,127573,55.145,0.403,10.273
+Mine A all [classQ90],EXb q=0.95,127573,38.793,0.259,5.235
+Mine A all [classQ90],EXb q=0.99,127573,12.391,0.087,1.097
+Mine A all [classQ90],EXb q=0.999,127573,1.467,0.015,0.118
+Mine A all [classQ90],EXe q=0.9,127573,53.464,0.337,10.273
+Mine A all [classQ90],EXe q=0.95,127573,37.073,0.204,5.235
+Mine A all [classQ90],EXe q=0.99,127573,11.355,0.072,1.097
+Mine A all [classQ90],EXe q=0.999,127573,1.275,0.009,0.118
+Mine A all [classQ90],EXf q=0.9 sq=0.95,127573,59.032,0.467,17.15
+Mine A all [classQ90],EXf q=0.9 sq=0.99,127573,55.796,0.344,12.539
+Mine A all [classQ90],EXf q=0.9 sq=0.999,127573,55.296,0.371,10.971
+Mine A all [classQ90],EXf q=0.95 sq=0.95,127573,46.863,0.352,9.306
+Mine A all [classQ90],EXf q=0.95 sq=0.99,127573,40.151,0.218,6.493
+Mine A all [classQ90],EXf q=0.95 sq=0.999,127573,39.139,0.224,5.646
+Mine A all [classQ90],EXf q=0.99 sq=0.95,127573,31.438,0.296,1.86
+Mine A all [classQ90],EXf q=0.99 sq=0.99,127573,17.287,0.104,1.291
+Mine A all [classQ90],EXf q=0.99 sq=0.999,127573,13.628,0.068,1.159
+Mine A all [classQ90],EXf q=0.999 sq=0.95,127573,27.387,0.272,0.15
+Mine A all [classQ90],EXf q=0.999 sq=0.99,127573,10.167,0.059,0.12
+Mine A all [classQ90],EXf q=0.999 sq=0.999,127573,3.737,0.014,0.12
+Mine A all [classQ90],EXs sq=0.95,127573,27.226,0.272,0.0
+Mine A all [classQ90],EXs sq=0.99,127573,9.681,0.053,0.0
+Mine A all [classQ90],EXs sq=0.999,127573,2.764,0.0,0.0
+Mine A all [tau49],EXb q=0.9,127573,55.145,0.088,10.273
+Mine A all [tau49],EXb q=0.95,127573,38.793,0.045,5.235
+Mine A all [tau49],EXb q=0.99,127573,12.391,0.027,1.097
+Mine A all [tau49],EXb q=0.999,127573,1.467,0.004,0.118
+Mine A all [tau49],EXe q=0.9,127573,53.464,0.072,10.273
+Mine A all [tau49],EXe q=0.95,127573,37.073,0.038,5.235
+Mine A all [tau49],EXe q=0.99,127573,11.355,0.022,1.097
+Mine A all [tau49],EXe q=0.999,127573,1.275,0.002,0.118
+Mine A all [tau49],EXf q=0.9 sq=0.95,127573,59.032,0.042,17.15
+Mine A all [tau49],EXf q=0.9 sq=0.99,127573,55.796,0.046,12.539
+Mine A all [tau49],EXf q=0.9 sq=0.999,127573,55.296,0.065,10.971
+Mine A all [tau49],EXf q=0.95 sq=0.95,127573,46.863,0.022,9.306
+Mine A all [tau49],EXf q=0.95 sq=0.99,127573,40.151,0.023,6.493
+Mine A all [tau49],EXf q=0.95 sq=0.999,127573,39.139,0.025,5.646
+Mine A all [tau49],EXf q=0.99 sq=0.95,127573,31.438,0.018,1.86
+Mine A all [tau49],EXf q=0.99 sq=0.99,127573,17.287,0.018,1.291
+Mine A all [tau49],EXf q=0.99 sq=0.999,127573,13.628,0.019,1.159
+Mine A all [tau49],EXf q=0.999 sq=0.95,127573,27.387,0.016,0.15
+Mine A all [tau49],EXf q=0.999 sq=0.99,127573,10.167,0.016,0.12
+Mine A all [tau49],EXf q=0.999 sq=0.999,127573,3.737,0.013,0.12
+Mine A all [tau49],EXs sq=0.95,127573,27.226,0.016,0.0
+Mine A all [tau49],EXs sq=0.99,127573,9.681,0.016,0.0
+Mine A all [tau49],EXs sq=0.999,127573,2.764,0.013,0.0
+Mine A test [classQ90],EXb q=0.9,14533,63.387,0.344,11.794
+Mine A test [classQ90],EXb q=0.95,14533,49.171,0.255,6.275
+Mine A test [classQ90],EXb q=0.99,14533,18.379,0.151,1.589
+Mine A test [classQ90],EXb q=0.999,14533,2.973,0.062,0.165
+Mine A test [classQ90],EXe q=0.9,14533,61.969,0.296,11.794
+Mine A test [classQ90],EXe q=0.95,14533,47.719,0.206,6.275
+Mine A test [classQ90],EXe q=0.99,14533,17.161,0.124,1.589
+Mine A test [classQ90],EXe q=0.999,14533,2.766,0.028,0.165
+Mine A test [classQ90],EXf q=0.9 sq=0.95,14533,68.479,0.337,22.851
+Mine A test [classQ90],EXf q=0.9 sq=0.99,14533,64.605,0.392,15.31
+Mine A test [classQ90],EXf q=0.9 sq=0.999,14533,63.807,0.372,12.881
+Mine A test [classQ90],EXf q=0.95 sq=0.95,14533,59.403,0.296,12.771
+Mine A test [classQ90],EXf q=0.95 sq=0.99,14533,51.221,0.303,8.298
+Mine A test [classQ90],EXf q=0.95 sq=0.999,14533,49.763,0.248,6.853
+Mine A test [classQ90],EXf q=0.99 sq=0.95,14533,48.373,0.22,3.138
+Mine A test [classQ90],EXf q=0.99 sq=0.99,14533,28.074,0.22,1.94
+Mine A test [classQ90],EXf q=0.99 sq=0.999,14533,21.028,0.144,1.645
+Mine A test [classQ90],EXf q=0.999 sq=0.95,14533,46.88,0.124,0.186
+Mine A test [classQ90],EXf q=0.999 sq=0.99,14533,22.487,0.124,0.172
+Mine A test [classQ90],EXf q=0.999 sq=0.999,14533,9.441,0.062,0.165
+Mine A test [classQ90],EXs sq=0.95,14533,46.666,0.124,0.0
+Mine A test [classQ90],EXs sq=0.99,14533,21.73,0.124,0.0
+Mine A test [classQ90],EXs sq=0.999,14533,6.97,0.0,0.0
+Mine A test [tau49],EXb q=0.9,14533,63.387,0.028,11.794
+Mine A test [tau49],EXb q=0.95,14533,49.171,0.007,6.275
+Mine A test [tau49],EXb q=0.99,14533,18.379,0.0,1.589
+Mine A test [tau49],EXb q=0.999,14533,2.973,0.0,0.165
+Mine A test [tau49],EXe q=0.9,14533,61.969,0.014,11.794
+Mine A test [tau49],EXe q=0.95,14533,47.719,0.0,6.275
+Mine A test [tau49],EXe q=0.99,14533,17.161,0.0,1.589
+Mine A test [tau49],EXe q=0.999,14533,2.766,0.0,0.165
+Mine A test [tau49],EXf q=0.9 sq=0.95,14533,68.479,0.014,22.851
+Mine A test [tau49],EXf q=0.9 sq=0.99,14533,64.605,0.014,15.31
+Mine A test [tau49],EXf q=0.9 sq=0.999,14533,63.807,0.021,12.881
+Mine A test [tau49],EXf q=0.95 sq=0.95,14533,59.403,0.0,12.771
+Mine A test [tau49],EXf q=0.95 sq=0.99,14533,51.221,0.0,8.298
+Mine A test [tau49],EXf q=0.95 sq=0.999,14533,49.763,0.0,6.853
+Mine A test [tau49],EXf q=0.99 sq=0.95,14533,48.373,0.0,3.138
+Mine A test [tau49],EXf q=0.99 sq=0.99,14533,28.074,0.0,1.94
+Mine A test [tau49],EXf q=0.99 sq=0.999,14533,21.028,0.0,1.645
+Mine A test [tau49],EXf q=0.999 sq=0.95,14533,46.88,0.0,0.186
+Mine A test [tau49],EXf q=0.999 sq=0.99,14533,22.487,0.0,0.172
+Mine A test [tau49],EXf q=0.999 sq=0.999,14533,9.441,0.0,0.165
+Mine A test [tau49],EXs sq=0.95,14533,46.666,0.0,0.0
+Mine A test [tau49],EXs sq=0.99,14533,21.73,0.0,0.0
+Mine A test [tau49],EXs sq=0.999,14533,6.97,0.0,0.0
+Mine A train [classQ90],EXb q=0.9,91804,53.202,0.388,10.173
+Mine A train [classQ90],EXb q=0.95,91804,35.988,0.243,5.183
+Mine A train [classQ90],EXb q=0.99,91804,10.868,0.069,1.064
+Mine A train [classQ90],EXb q=0.999,91804,1.204,0.002,0.105
+Mine A train [classQ90],EXe q=0.9,91804,51.4,0.313,10.173
+Mine A train [classQ90],EXe q=0.95,91804,34.132,0.187,5.183
+Mine A train [classQ90],EXe q=0.99,91804,9.849,0.061,1.064
+Mine A train [classQ90],EXe q=0.999,91804,1.042,0.0,0.105
+Mine A train [classQ90],EXf q=0.9 sq=0.95,91804,56.345,0.452,16.327
+Mine A train [classQ90],EXf q=0.9 sq=0.99,91804,53.584,0.321,12.226
+Mine A train [classQ90],EXf q=0.9 sq=0.999,91804,53.28,0.341,10.781
+Mine A train [classQ90],EXf q=0.95 sq=0.95,91804,42.988,0.318,8.702
+Mine A train [classQ90],EXf q=0.95 sq=0.99,91804,36.898,0.193,6.284
+Mine A train [classQ90],EXf q=0.95 sq=0.999,91804,36.16,0.209,5.552
+Mine A train [classQ90],EXf q=0.99 sq=0.95,91804,26.453,0.263,1.624
+Mine A train [classQ90],EXf q=0.99 sq=0.99,91804,14.076,0.071,1.228
+Mine A train [classQ90],EXf q=0.99 sq=0.999,91804,11.495,0.042,1.122
+Mine A train [classQ90],EXf q=0.999 sq=0.95,91804,21.851,0.244,0.131
+Mine A train [classQ90],EXf q=0.999 sq=0.99,91804,6.759,0.034,0.107
+Mine A train [classQ90],EXf q=0.999 sq=0.999,91804,2.264,0.001,0.107
+Mine A train [classQ90],EXs sq=0.95,91804,21.665,0.244,0.0
+Mine A train [classQ90],EXs sq=0.99,91804,6.3,0.034,0.0
+Mine A train [classQ90],EXs sq=0.999,91804,1.493,0.0,0.0
+Mine A train [tau49],EXb q=0.9,91804,53.202,0.087,10.173
+Mine A train [tau49],EXb q=0.95,91804,35.988,0.036,5.183
+Mine A train [tau49],EXb q=0.99,91804,10.868,0.019,1.064
+Mine A train [tau49],EXb q=0.999,91804,1.204,0.0,0.105
+Mine A train [tau49],EXe q=0.9,91804,51.4,0.068,10.173
+Mine A train [tau49],EXe q=0.95,91804,34.132,0.032,5.183
+Mine A train [tau49],EXe q=0.99,91804,9.849,0.013,1.064
+Mine A train [tau49],EXe q=0.999,91804,1.042,0.0,0.105
+Mine A train [tau49],EXf q=0.9 sq=0.95,91804,56.345,0.025,16.327
+Mine A train [tau49],EXf q=0.9 sq=0.99,91804,53.584,0.032,12.226
+Mine A train [tau49],EXf q=0.9 sq=0.999,91804,53.28,0.056,10.781
+Mine A train [tau49],EXf q=0.95 sq=0.95,91804,42.988,0.004,8.702
+Mine A train [tau49],EXf q=0.95 sq=0.99,91804,36.898,0.005,6.284
+Mine A train [tau49],EXf q=0.95 sq=0.999,91804,36.16,0.009,5.552
+Mine A train [tau49],EXf q=0.99 sq=0.95,91804,26.453,0.003,1.624
+Mine A train [tau49],EXf q=0.99 sq=0.99,91804,14.076,0.003,1.228
+Mine A train [tau49],EXf q=0.99 sq=0.999,91804,11.495,0.003,1.122
+Mine A train [tau49],EXf q=0.999 sq=0.95,91804,21.851,0.0,0.131
+Mine A train [tau49],EXf q=0.999 sq=0.99,91804,6.759,0.0,0.107
+Mine A train [tau49],EXf q=0.999 sq=0.999,91804,2.264,0.0,0.107
+Mine A train [tau49],EXs sq=0.95,91804,21.665,0.0,0.0
+Mine A train [tau49],EXs sq=0.99,91804,6.3,0.0,0.0
+Mine A train [tau49],EXs sq=0.999,91804,1.493,0.0,0.0
+Mine B all,EXb q=0.9,25756,43.085,1.658,8.208
+Mine B all,EXb q=0.95,25756,27.636,0.893,4.038
+Mine B all,EXb q=0.99,25756,7.509,0.28,0.808
+Mine B all,EXb q=0.999,25756,1.332,0.035,0.105
+Mine B all,EXe q=0.9,25756,42.724,1.607,8.208
+Mine B all,EXe q=0.95,25756,27.364,0.843,4.038
+Mine B all,EXe q=0.99,25756,7.125,0.214,0.808
+Mine B all,EXe q=0.999,25756,1.173,0.008,0.105
+Mine B first 70%,EXb q=0.9,18407,47.623,1.451,9.567
+Mine B first 70%,EXb q=0.95,18407,30.809,0.94,4.672
+Mine B first 70%,EXb q=0.99,18407,8.676,0.25,0.864
+Mine B first 70%,EXb q=0.999,18407,1.407,0.033,0.081
+Mine B first 70%,EXe q=0.9,18407,47.237,1.358,9.567
+Mine B first 70%,EXe q=0.95,18407,30.461,0.88,4.672
+Mine B first 70%,EXe q=0.99,18407,8.366,0.179,0.864
+Mine B first 70%,EXe q=0.999,18407,1.244,0.016,0.081
+Mine B last 30%,EXb q=0.9,6380,28.48,1.144,4.451
+Mine B last 30%,EXb q=0.95,6380,17.226,0.69,2.398
+Mine B last 30%,EXb q=0.99,6380,4.279,0.094,0.674
+Mine B last 30%,EXb q=0.999,6380,0.784,0.016,0.188
+Mine B last 30%,EXe q=0.9,6380,28.26,1.113,4.451
+Mine B last 30%,EXe q=0.95,6380,17.132,0.643,2.398
+Mine B last 30%,EXe q=0.99,6380,3.652,0.078,0.674
+Mine B last 30%,EXe q=0.999,6380,0.611,0.0,0.188

@@ -1,0 +1,7 @@
+group,gap_class,gaps,gap_hours,share_gap_hours_with_neighbours_pct
+Mine A hourly (loc4),1-2 h,409,660,97.9
+Mine A hourly (loc4),3-6 h,279,1193,84.6
+Mine A hourly (loc4),>6 h,777,10001,81.6
+Mine A sub-hourly (loc1-3),1-2 h,40,59,94.9
+Mine A sub-hourly (loc1-3),3-6 h,33,143,88.8
+Mine A sub-hourly (loc1-3),>6 h,130,1529,87.6

@@ -1,0 +1,93 @@
+scope,policy,key,cluster,start,end,windows,wrong_h,missed_alert_h,false_alert_h,start_time,end_time
+Mine A test [classQ90],D4C contradiction-only,loc1_SP12#0,loc1_SP12,126,131,16,71,71,0,2024-10-30 14:00:00,2024-10-30 19:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP12#0,loc1_SP12,132,146,13,66,0,66,2024-10-30 20:00:00,2024-10-31 10:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP12#0,loc1_SP12,160,164,5,17,17,0,2024-11-01 00:00:00,2024-11-01 04:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP13#0,loc1_SP13,108,112,17,64,64,0,2024-10-30 15:00:00,2024-10-30 19:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP13#0,loc1_SP13,140,143,7,23,23,0,2024-10-31 23:00:00,2024-11-01 02:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP14#0,loc1_SP14,128,130,15,42,42,0,2024-10-30 14:00:00,2024-10-30 16:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP3#2,loc1_SP3,77,79,13,23,23,0,2024-10-30 15:00:00,2024-10-30 17:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP3#2,loc1_SP3,80,85,13,49,0,49,2024-10-30 18:00:00,2024-10-30 23:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP7#0,loc1_SP7,53,59,10,15,15,0,2024-10-30 14:00:00,2024-10-30 20:00:00
+Mine A test [classQ90],D4C contradiction-only,loc1_SP7#0,loc1_SP7,60,65,15,66,0,66,2024-10-30 21:00:00,2024-10-31 02:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,133,136,16,53,53,0,2024-06-13 07:00:00,2024-06-13 10:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,252,256,17,64,64,0,2024-06-18 06:00:00,2024-06-18 10:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,278,278,1,1,0,1,2024-06-19 08:00:00,2024-06-19 08:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,279,281,12,35,35,0,2024-06-19 09:00:00,2024-06-19 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,282,287,13,63,0,63,2024-06-19 12:00:00,2024-06-19 17:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,684,689,16,71,71,0,2024-07-06 06:00:00,2024-07-06 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP10#0,loc4_SP10,690,695,13,63,0,63,2024-07-06 12:00:00,2024-07-06 17:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP13#0,loc4_SP13,310,319,13,30,30,0,2024-05-05 06:00:00,2024-05-05 15:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP13#0,loc4_SP13,320,336,15,57,0,57,2024-05-05 16:00:00,2024-05-06 08:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP13#0,loc4_SP13,337,339,16,45,45,0,2024-05-06 09:00:00,2024-05-06 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP14#0,loc4_SP14,703,706,16,53,53,0,2024-07-06 08:00:00,2024-07-06 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP2#0,loc4_SP2,721,726,17,63,63,0,2024-07-06 06:00:00,2024-07-06 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP2#0,loc4_SP2,727,732,13,56,0,56,2024-07-06 12:00:00,2024-07-06 17:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP4#0,loc4_SP4,245,247,13,23,23,0,2024-06-12 09:00:00,2024-06-12 11:00:00
+Mine A test [classQ90],D4C contradiction-only,loc4_SP4#0,loc4_SP4,248,253,13,49,0,49,2024-06-12 12:00:00,2024-06-12 17:00:00
+Mine A test [classQ90],Observer-Empirical,loc4_SP4#0,loc4_SP4,245,247,18,54,54,0,2024-06-12 09:00:00,2024-06-12 11:00:00
+Mine A test [classQ90],Observer-Empirical-u,loc4_SP4#0,loc4_SP4,245,247,18,54,54,0,2024-06-12 09:00:00,2024-06-12 11:00:00
+Mine A test [classQ90],Observer-KF,loc4_SP10#0,loc4_SP10,133,136,14,45,45,0,2024-06-13 07:00:00,2024-06-13 10:00:00
+Mine A test [classQ90],Observer-KF,loc4_SP10#0,loc4_SP10,684,686,4,11,11,0,2024-07-06 06:00:00,2024-07-06 08:00:00
+Mine A test [classQ90],Observer-KF,loc4_SP2#0,loc4_SP2,721,722,4,7,7,0,2024-07-06 06:00:00,2024-07-06 07:00:00
+Mine A test [classQ90],Observer-KF,loc4_SP4#0,loc4_SP4,245,247,5,15,15,0,2024-06-12 09:00:00,2024-06-12 11:00:00
+Mine A test [classQ90],Observer-KF-u,loc4_SP10#0,loc4_SP10,133,136,14,45,45,0,2024-06-13 07:00:00,2024-06-13 10:00:00
+Mine A test [classQ90],Observer-KF-u,loc4_SP10#0,loc4_SP10,684,686,4,11,11,0,2024-07-06 06:00:00,2024-07-06 08:00:00
+Mine A test [classQ90],Observer-KF-u,loc4_SP2#0,loc4_SP2,721,722,4,7,7,0,2024-07-06 06:00:00,2024-07-06 07:00:00
+Mine A test [classQ90],Observer-KF-u,loc4_SP4#0,loc4_SP4,245,247,5,15,15,0,2024-06-12 09:00:00,2024-06-12 11:00:00
+Mine B last 30%,D4C contradiction-only,MineB,B-w75,12671,12674,16,53,53,0,hour 12671,hour 12674
+Mine B last 30%,D4C contradiction-only,MineB,B-w95,16026,16029,2,7,0,7,hour 16026,hour 16029
+Mine B last 30%,D4C contradiction-only,MineB,B-w96,16156,16171,13,64,0,64,hour 16156,hour 16171
+Mine B last 30%,D4C contradiction-only,MineB,B-w96,16172,16175,11,24,24,0,hour 16172,hour 16175
+Mine B last 30%,D4C contradiction-only,MineB,B-w96,16203,16206,8,23,0,23,hour 16203,hour 16206
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16437,16441,11,18,18,0,hour 16437,hour 16441
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16442,16445,11,24,0,24,hour 16442,hour 16445
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16457,16458,2,3,0,3,hour 16457,hour 16458
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16459,16469,12,33,33,0,hour 16459,hour 16469
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16470,16475,14,55,0,55,hour 16470,hour 16475
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16476,16489,13,50,50,0,hour 16476,hour 16489
+Mine B last 30%,D4C contradiction-only,MineB,B-w97,16490,16498,12,26,0,26,hour 16490,hour 16498
+Mine B last 30%,D4C contradiction-only,MineB,B-w98,16499,16511,15,66,66,0,hour 16499,hour 16511
+Mine B last 30%,D4C contradiction-only,MineB,B-w98,16512,16517,13,49,0,49,hour 16512,hour 16517
+Mine B last 30%,D4C contradiction-only,MineB,B-w98,16653,16657,11,18,18,0,hour 16653,hour 16657
+Mine B last 30%,D4C contradiction-only,MineB,B-w98,16658,16661,11,24,0,24,hour 16658,hour 16661
+Mine B last 30%,D4C contradiction-only,MineB,B-w99,16678,16681,17,57,57,0,hour 16678,hour 16681
+Mine B last 30%,D4C contradiction-only,MineB,B-w99,16740,16756,14,51,51,0,hour 16740,hour 16756
+Mine B last 30%,D4C contradiction-only,MineB,B-w99,16757,16762,13,52,0,52,hour 16757,hour 16762
+Mine B last 30%,D4C contradiction-only,MineB,B-w100,16907,16924,29,112,63,49,hour 16907,hour 16924
+Mine B last 30%,D4C contradiction-only,MineB,B-w100,16925,16942,15,59,0,59,hour 16925,hour 16942
+Mine B last 30%,D4C contradiction-only,MineB,B-w100,16943,16945,16,45,45,0,hour 16943,hour 16945
+Mine B last 30%,D4C contradiction-only,MineB,B-w100,16982,16991,14,37,37,0,hour 16982,hour 16991
+Mine B last 30%,D4C contradiction-only,MineB,B-w100,16992,17014,13,50,0,50,hour 16992,hour 17014
+Mine B last 30%,D4C contradiction-only,MineB,B-w101,17015,17017,16,45,45,0,hour 17015,hour 17017
+Mine B last 30%,D4C contradiction-only,MineB,B-w103,17458,17473,28,77,77,0,hour 17458,hour 17473
+Mine B last 30%,D4C contradiction-only,MineB,B-w103,17474,17477,11,24,0,24,hour 17474,hour 17477
+Mine B last 30%,Observer-Empirical,MineB,B-w97,16437,16441,12,53,53,0,hour 16437,hour 16441
+Mine B last 30%,Observer-Empirical,MineB,B-w98,16653,16653,10,10,10,0,hour 16653,hour 16653
+Mine B last 30%,Observer-Empirical,MineB,B-w99,16678,16681,9,33,33,0,hour 16678,hour 16681
+Mine B last 30%,Observer-Empirical,MineB,B-w100,16943,16945,12,36,36,0,hour 16943,hour 16945
+Mine B last 30%,Observer-Empirical,MineB,B-w103,17458,17460,2,6,6,0,hour 17458,hour 17460
+Mine B last 30%,Observer-Empirical,MineB,B-w103,17474,17474,11,11,0,11,hour 17474,hour 17474
+Mine B last 30%,Observer-Empirical-u,MineB,B-w97,16437,16441,12,53,53,0,hour 16437,hour 16441
+Mine B last 30%,Observer-Empirical-u,MineB,B-w98,16653,16653,10,10,10,0,hour 16653,hour 16653
+Mine B last 30%,Observer-Empirical-u,MineB,B-w99,16678,16681,9,33,33,0,hour 16678,hour 16681
+Mine B last 30%,Observer-Empirical-u,MineB,B-w99,16756,16756,1,1,1,0,hour 16756,hour 16756
+Mine B last 30%,Observer-Empirical-u,MineB,B-w100,16943,16945,12,36,36,0,hour 16943,hour 16945
+Mine B last 30%,Observer-Empirical-u,MineB,B-w103,17458,17460,2,6,6,0,hour 17458,hour 17460
+Mine B last 30%,Observer-Empirical-u,MineB,B-w103,17473,17473,1,1,1,0,hour 17473,hour 17473
+Mine B last 30%,Observer-Empirical-u,MineB,B-w103,17474,17474,11,11,0,11,hour 17474,hour 17474
+Mine B last 30%,Observer-KF,MineB,B-w75,12671,12674,8,19,19,0,hour 12671,hour 12674
+Mine B last 30%,Observer-KF,MineB,B-w96,16172,16172,11,11,11,0,hour 16172,hour 16172
+Mine B last 30%,Observer-KF,MineB,B-w97,16437,16441,12,53,53,0,hour 16437,hour 16441
+Mine B last 30%,Observer-KF,MineB,B-w98,16653,16657,10,43,43,0,hour 16653,hour 16657
+Mine B last 30%,Observer-KF,MineB,B-w99,16678,16681,9,33,33,0,hour 16678,hour 16681
+Mine B last 30%,Observer-KF,MineB,B-w100,16943,16945,12,36,36,0,hour 16943,hour 16945
+Mine B last 30%,Observer-KF,MineB,B-w103,17458,17460,2,6,6,0,hour 17458,hour 17460
+Mine B last 30%,Observer-KF,MineB,B-w103,17474,17476,11,30,0,30,hour 17474,hour 17476
+Mine B last 30%,Observer-KF-u,MineB,B-w75,12671,12674,8,19,19,0,hour 12671,hour 12674
+Mine B last 30%,Observer-KF-u,MineB,B-w96,16172,16172,11,11,11,0,hour 16172,hour 16172
+Mine B last 30%,Observer-KF-u,MineB,B-w97,16437,16441,12,53,53,0,hour 16437,hour 16441
+Mine B last 30%,Observer-KF-u,MineB,B-w98,16653,16657,10,43,43,0,hour 16653,hour 16657
+Mine B last 30%,Observer-KF-u,MineB,B-w99,16678,16681,9,33,33,0,hour 16678,hour 16681
+Mine B last 30%,Observer-KF-u,MineB,B-w100,16943,16945,12,36,36,0,hour 16943,hour 16945
+Mine B last 30%,Observer-KF-u,MineB,B-w103,17458,17460,2,6,6,0,hour 17458,hour 17460
+Mine B last 30%,Observer-KF-u,MineB,B-w103,17474,17476,11,30,0,30,hour 17474,hour 17476

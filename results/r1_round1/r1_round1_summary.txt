@@ -1,0 +1,71 @@
+Part 0: reading Mine A and rebuilding the frozen split ...
+   split rows: {'train': 308523, 'test': 66174, 'validation': 66096}
+   scope all: 109 segments, 99,300 hourly positions  (draft: 109, 99,300)  MATCH
+   scope test: 23 segments, 12,827 hourly positions  (draft: 23, 12,824)  DIFFERENT - tell me
+   check: D4R (variant) vs hysteresis_reconfirm mismatching hours = 0 (expected 0)
+
+Part 1: Experiment N reproduction ... (14 s)
+Part 2: same code on the rate-aware loader (>= 50% of expected readings) ... (20 s)
+
+   Table III check (Mine A, matched outages 7/12/24 h, 12 h after return; per window):
+                 run       scope                 policy  windows  wrong_h  draft_wrong_h  unknown_h  draft_unknown_h
+      current loader Mine A full               D2 timer     3641    0.054          0.054      0.000             0.00
+      current loader Mine A full                D4 hold     3641    0.054          0.054      0.000             0.00
+      current loader Mine A full         D4R re-confirm     3641    0.000          0.000      2.025             2.03
+      current loader Mine A full D4C contradiction-only     3641    0.006          0.006      0.064             0.06
+      current loader Mine A full         D4F fast-alert     3641    0.016          0.016      1.961             1.96
+   rate-aware loader Mine A full               D2 timer     3407    0.055          0.054      0.000             0.00
+   rate-aware loader Mine A full                D4 hold     3407    0.055          0.054      0.000             0.00
+   rate-aware loader Mine A full         D4R re-confirm     3407    0.000          0.000      2.027             2.03
+   rate-aware loader Mine A full D4C contradiction-only     3407    0.005          0.006      0.068             0.06
+   rate-aware loader Mine A full         D4F fast-alert     3407    0.016          0.016      1.963             1.96
+   D4C wrong hours removed (current loader): 88.8% (95% CI 83.0-95.1); draft: 89 (83-95)
+   D4C wrong hours removed (rate-aware loader): 91.5% (95% CI 85.6-96.5); draft: 89 (83-95)
+
+Part 3: E1 derived-state staleness ... (26 s) - this is the slow part
+   P(derived state changed by the return), by outage length:
+   group  Mine A hourly (loc4)  Mine A sub-hourly (loc1-3)  Mine B
+   L                                                              
+   1                      0.16                        2.74    2.55
+   2                      0.20                        4.12    3.78
+   3                      0.21                        5.11    5.99
+   4                      0.21                        5.96    6.95
+   5                      0.20                        6.88    8.12
+   6                      0.20                        7.56    8.89
+   7                      0.21                        8.06    9.21
+   8                      0.24                        8.64    9.14
+   10                     0.21                        9.55    9.98
+   12                     0.19                       10.42   10.69
+   15                     0.26                       11.30   11.70
+   18                     0.19                       11.51   12.71
+   24                     0.17                       12.17   12.71
+   windows per cell:
+   group  Mine A hourly (loc4)  Mine A sub-hourly (loc1-3)  Mine B
+   L                                                              
+   1                      7695                        2372    2081
+   2                      7665                        2356    2062
+   3                      7640                        2349    2055
+   4                      7621                        2334    2044
+   5                      7604                        2324    2031
+   6                      7583                        2316    2024
+   7                      7559                        2307    1998
+   8                      7531                        2292    1980
+   10                     7490                        2272    1964
+   12                     7458                        2256    1946
+   15                     7387                        2230    1897
+   18                     7346                        2199    1872
+   24                     7243                        2144    1802
+   decorrelation time (ACF < 1/e), hours:
+   group
+   Mine A hourly (loc4)          11
+   Mine A sub-hourly (loc1-3)    27
+   Mine B                        13
+
+Part 4: threshold composition ... (136 s)
+                                          basis                       group  rows_or_hours  q90
+         raw training rows (current definition)                         all         303151 49.0
+                              raw training rows       hourly loggers (loc4)          51470 29.0
+                              raw training rows sub-hourly loggers (loc1-3)         251681 52.0
+   hourly training values (one per sensor-hour)                         all          62747 33.0
+                         hourly training values       hourly loggers (loc4)          48401 29.0
+                         hourly training values sub-hourly loggers (loc1-3)          14346 49.8

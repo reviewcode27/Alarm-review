@@ -1,0 +1,468 @@
+Round 3.6 r3.6 v1 (2026-12-04); observer: v3 (2026-12-04): plausibility gate + return confirmation
+   Ours (pre-specified, Round 2b) = classQ90: q=0.999 sq=0.99; tau49: q=0.99 sq=0.95; MineB: q=0.9
+   KF window-level radius (sd units), q=0.9, L=3 / 12 / 24: Mine A hourly (loc4): 2.19/2.51/2.55; Mine A sub-hourly (loc1-3): 1.95/2.40/2.47; Mine B: 2.60/3.07/3.07  (marginal q=0.9 at 1 h: 1.59)
+
+SAITS evidence: torch 2.14.1+cu126, GPU True ... (23 s)
+  Mine A (PM2.5 + neighbour median): 14,533 held-out windows
+   SAITS Mine A (PM2.5 + neighbour median): fit on 93 part(s), calibrate on 72 part(s) (cuda) ...
+      calibration: 6,000 windows; marginal radius q=0.9 at 1 h 0.49, 12 h 0.60; window radius q=0.9 (scale units) L=3 0.74, L=12 1.10
+      SAITS done (151 s)
+  Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa']): 8,174 held-out windows
+   SAITS Mine B (PM2.5 + ['temperature_c', 'relative_humidity_pct', 'wind_speed_m_s', 'pressure_kpa']): fit on 1 part(s), calibrate on 1 part(s) (cuda) ...
+      calibration: 2,620 windows; marginal radius q=0.9 at 1 h 0.57, 12 h 1.51; window radius q=0.9 (scale units) L=3 1.06, L=12 1.77
+      SAITS done (45 s)
+
+Matched windows: 31 jobs, 8 workers ... (220 s)  [slow part]
+   3,949,203 records (348 s)
+
+Check (must be 0): EX wrong hours: 0
+Check (must be 0): Observer windows with a wrong hour although the evidence admitted the true HIGH/LOW sequence: 0
+Check (must be 0): Ours wrong hours with no broken assumption: 0
+
+Part A. Same evidence, different architectures: coverage (%) / selective risk (%) at each q
+
+Mine A test [classQ90], KF evidence
+   Point (never UNKNOWN): risk 1.0771%
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   95.4/0.1989  90.9/0.1262  86.5/0.0791  79.9/0.0324  73.9/0.0171  63.9/0.0042  59.6/0.0000
+   Instant    95.4/0.3977  90.8/0.3562  86.4/0.3490  79.6/0.3460  73.5/0.3646  63.4/0.4123  59.0/0.4426
+   Freeze     95.4/0.3092  90.8/0.2500  86.4/0.2301  79.6/0.2183  73.5/0.2262  63.4/0.2518  59.0/0.2703
+   Reset      95.4/0.3329  90.8/0.2771  86.4/0.2613  79.6/0.2751  73.5/0.2877  63.4/0.3383  59.0/0.3632
+   Reconfirm  94.2/0.1761  88.2/0.1040  82.6/0.0708  74.2/0.0287  66.5/0.0160  54.2/0.0006  49.1/0.0000
+
+Mine A test [classQ90], KF-W evidence
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   84.2/0.0619  78.4/0.0250  74.7/0.0178  69.9/0.0138  66.2/0.0131  61.6/0.0000  58.6/0.0000
+   Instant    84.2/0.3412  78.2/0.3493  74.5/0.3597  69.6/0.3850  65.8/0.4009  61.1/0.4275  58.0/0.4504
+   Freeze     84.2/0.2200  78.2/0.2193  74.5/0.2231  69.6/0.2388  65.8/0.2464  61.1/0.2611  58.0/0.2750
+   Reset      84.2/0.2500  78.2/0.2694  74.5/0.2820  69.6/0.3038  65.8/0.3267  61.1/0.3509  58.0/0.3696
+   Reconfirm  80.3/0.0526  72.8/0.0246  68.2/0.0161  62.1/0.0155  57.5/0.0092  51.7/0.0000  48.0/0.0000
+
+Mine A test [classQ90], SAITS evidence
+   Point (never UNKNOWN): risk 0.3712%
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   99.3/0.1198  98.5/0.0594  97.2/0.0520  94.6/0.0309  91.2/0.0208  79.3/0.0000  61.8/0.0000
+   Instant    99.2/0.2392  98.3/0.1819  97.0/0.1659  93.8/0.1403  90.1/0.1354  77.6/0.1426  61.1/0.1696
+   Freeze     99.2/0.2623  98.3/0.2137  97.0/0.2012  93.8/0.1888  90.1/0.1870  77.6/0.2009  61.1/0.2549
+   Reset      99.2/0.2831  98.3/0.2323  97.0/0.2389  93.8/0.2284  90.1/0.2368  77.6/0.2702  61.1/0.3501
+   Reconfirm  98.5/0.0658  96.9/0.0346  95.0/0.0276  90.3/0.0107  84.8/0.0024  68.6/0.0000  51.5/0.0000
+
+Mine A test [classQ90], SAITS-W evidence
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   96.0/0.0367  92.3/0.0223  88.7/0.0146  82.3/0.0024  75.7/0.0000  58.6/0.0000  58.6/0.0000
+   Instant    95.5/0.1507  91.5/0.1366  87.8/0.1348  81.3/0.1377  74.8/0.1480  58.5/0.1774  58.5/0.1774
+   Freeze     95.5/0.1890  91.5/0.1874  87.8/0.1862  81.3/0.1949  74.8/0.2102  58.5/0.2723  58.5/0.2723
+   Reset      95.5/0.2230  91.5/0.2343  87.8/0.2389  81.3/0.2579  74.8/0.2862  58.5/0.3661  58.5/0.3661
+   Reconfirm  93.1/0.0207  87.2/0.0061  82.3/0.0012  74.2/0.0000  66.4/0.0000  48.9/0.0000  48.9/0.0000
+
+Mine A test [classQ90], KF trajectory sampling (B5): a=0.001: 70.3/0.0132; a=0.01: 75.1/0.0164; a=0.05: 82.5/0.0471; a=0.1: 87.3/0.0849; a=0.2: 93.0/0.1487; a=0.3: 96.4/0.2378
+
+Mine B last 30%, KF evidence
+   Point (never UNKNOWN): risk 2.0319%
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   94.8/0.4606  90.0/0.2310  85.7/0.1597  78.8/0.1045  73.3/0.0808  66.1/0.0386  61.9/0.0000
+   Instant    94.9/0.8163  90.0/0.7087  85.5/0.6936  78.4/0.7300  72.7/0.7788  65.4/0.8086  61.2/0.8582
+   Freeze     94.9/0.7145  90.0/0.5974  85.5/0.5557  78.4/0.5773  72.7/0.6240  65.4/0.6363  61.2/0.6741
+   Reset      94.9/0.7357  90.0/0.6520  85.5/0.6222  78.4/0.6620  72.7/0.7071  65.4/0.7288  61.2/0.7729
+   Reconfirm  93.4/0.3865  87.1/0.1897  81.5/0.1301  72.7/0.0970  65.7/0.0902  56.7/0.0177  51.8/0.0000
+
+Mine B last 30%, KF-W evidence
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   86.8/0.1864  81.1/0.1242  77.3/0.0988  71.6/0.0827  68.3/0.0738  62.8/0.0000  59.7/0.0000
+   Instant    86.8/0.7014  81.0/0.7134  77.1/0.7372  71.2/0.7916  67.8/0.8020  62.2/0.8435  59.0/0.8898
+   Freeze     86.8/0.5586  81.0/0.5656  77.1/0.5880  71.2/0.6326  67.8/0.6358  62.2/0.6626  59.0/0.6990
+   Reset      86.8/0.6215  81.0/0.6387  77.1/0.6664  71.2/0.7167  67.8/0.7250  62.2/0.7597  59.0/0.8015
+   Reconfirm  83.6/0.1659  76.4/0.1117  71.5/0.0911  64.1/0.0878  59.9/0.0534  53.2/0.0000  49.2/0.0000
+
+Mine B last 30%, SAITS evidence
+   Point (never UNKNOWN): risk 1.4850%
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   98.9/1.1236  98.0/0.9549  92.0/0.4358  78.1/0.0341  71.8/0.0000  66.6/0.0000  65.3/0.0000
+   Instant    99.0/1.3278  98.1/1.1857  91.4/0.8068  77.4/0.5548  71.0/0.5357  65.8/0.5778  64.6/0.5893
+   Freeze     99.0/1.3212  98.1/1.2014  91.4/0.8431  77.4/0.6145  71.0/0.5808  65.8/0.6264  64.6/0.6389
+   Reset      99.0/1.3332  98.1/1.2177  91.4/0.9061  77.4/0.6833  71.0/0.6659  65.8/0.7182  64.6/0.7325
+   Reconfirm  98.3/1.1045  96.9/0.8798  86.7/0.3088  70.3/0.0143  63.1/0.0000  57.2/0.0000  55.7/0.0000
+
+Mine B last 30%, SAITS-W evidence
+                    q=0.5        q=0.7        q=0.8        q=0.9       q=0.95       q=0.99      q=0.999
+   Observer   88.3/0.4916  77.1/0.1292  70.6/0.0101  65.5/0.0000  63.0/0.0000  60.5/0.0000  60.5/0.0000
+   Instant    88.0/0.8938  76.8/0.6454  70.4/0.5752  65.3/0.5836  62.7/0.6070  60.3/0.6314  60.3/0.6314
+   Freeze     88.0/0.9214  76.8/0.6809  70.4/0.6182  65.3/0.6326  62.7/0.6581  60.3/0.6845  60.3/0.6845
+   Reset      88.0/0.9490  76.8/0.7465  70.4/0.7041  65.3/0.7252  62.7/0.7546  60.3/0.7848  60.3/0.7848
+   Reconfirm  83.6/0.4431  71.2/0.1023  63.6/0.0075  57.8/0.0000  54.5/0.0000  51.4/0.0000  51.4/0.0000
+
+Mine B last 30%, KF trajectory sampling (B5): a=0.001: 75.3/0.0913; a=0.01: 79.9/0.1054; a=0.05: 86.3/0.1565; a=0.1: 90.2/0.2300; a=0.2: 94.5/0.4326; a=0.3: 97.0/0.7482
+
+Matched coverage: reference / other selective risk (paired cluster-bootstrap 95% interval); < 1 means the reference makes fewer errors at the same coverage
+                    scope                            reference         target  target_value              family  selective_risk_pct  ours_over_family  ratio_lo  ratio_hi  boot_defined_pct
+   Mine A test [classQ90]                        Observer | KF Observer q=0.9         79.91        Instant | KF              0.3461             0.094     0.000     0.190             100.0
+   Mine A test [classQ90]                        Observer | KF            90%         90.00        Instant | KF              0.3549             0.329     0.112     0.508             100.0
+   Mine A test [classQ90]                        Observer | KF Observer q=0.9         79.91         Freeze | KF              0.2188             0.148     0.000     0.294             100.0
+   Mine A test [classQ90]                        Observer | KF            90%         90.00         Freeze | KF              0.2464             0.474     0.176     0.687             100.0
+   Mine A test [classQ90]                        Observer | KF Observer q=0.9         79.91          Reset | KF              0.2745             0.118     0.000     0.229             100.0
+   Mine A test [classQ90]                        Observer | KF            90%         90.00          Reset | KF              0.2743             0.426     0.171     0.588             100.0
+   Mine A test [classQ90]                        Observer | KF Observer q=0.9         79.91      Reconfirm | KF              0.0572             0.567     0.000     0.997             100.0
+   Mine A test [classQ90]                        Observer | KF            90%         90.00      Reconfirm | KF              0.1254             0.931     0.732     1.003              99.9
+   Mine A test [classQ90]                        Observer | KF Observer q=0.9         79.91       Sampling | KF              0.0364             0.890     0.000     1.222             100.0
+   Mine A test [classQ90]                        Observer | KF            90%         90.00       Sampling | KF              0.1154             1.012     0.789     1.144             100.0
+   Mine A test [classQ90]                      Observer | KF-W Observer q=0.9         69.90      Instant | KF-W              0.3833             0.036     0.000     0.104             100.0
+   Mine A test [classQ90]                      Observer | KF-W            90%         90.00      Instant | KF-W                 NaN               NaN       NaN       NaN               0.0
+   Mine A test [classQ90]                      Observer | KF-W Observer q=0.9         69.90       Freeze | KF-W              0.2378             0.058     0.000     0.162             100.0
+   Mine A test [classQ90]                      Observer | KF-W            90%         90.00       Freeze | KF-W                 NaN               NaN       NaN       NaN               0.0
+   Mine A test [classQ90]                      Observer | KF-W Observer q=0.9         69.90        Reset | KF-W              0.3024             0.046     0.000     0.122             100.0
+   Mine A test [classQ90]                      Observer | KF-W            90%         90.00        Reset | KF-W                 NaN               NaN       NaN       NaN               0.0
+   Mine A test [classQ90]                      Observer | KF-W Observer q=0.9         69.90    Reconfirm | KF-W              0.0193             0.715     0.000     0.903             100.0
+   Mine A test [classQ90]                      Observer | KF-W            90%         90.00    Reconfirm | KF-W                 NaN               NaN       NaN       NaN               0.0
+   Mine A test [classQ90]                     Observer | SAITS Observer q=0.9         94.64     Instant | SAITS              0.1469             0.210     0.000     0.478             100.0
+   Mine A test [classQ90]                     Observer | SAITS            90%         90.00     Instant | SAITS              0.1354             0.138     0.000     0.412             100.0
+   Mine A test [classQ90]                     Observer | SAITS Observer q=0.9         94.64      Freeze | SAITS              0.1920             0.161     0.000     0.379             100.0
+   Mine A test [classQ90]                     Observer | SAITS            90%         90.00      Freeze | SAITS              0.1871             0.100     0.000     0.312             100.0
+   Mine A test [classQ90]                     Observer | SAITS Observer q=0.9         94.64       Reset | SAITS              0.2311             0.134     0.000     0.341             100.0
+   Mine A test [classQ90]                     Observer | SAITS            90%         90.00       Reset | SAITS              0.2371             0.079     0.000     0.265             100.0
+   Mine A test [classQ90]                     Observer | SAITS Observer q=0.9         94.64   Reconfirm | SAITS              0.0262             1.178     1.010     1.515             100.0
+   Mine A test [classQ90]                     Observer | SAITS            90%         90.00   Reconfirm | SAITS              0.0103             1.812     0.287     3.300             100.0
+   Mine A test [classQ90]                   Observer | SAITS-W Observer q=0.9         82.33   Instant | SAITS-W              0.1373             0.018     0.000     0.059             100.0
+   Mine A test [classQ90]                   Observer | SAITS-W            90%         90.00   Instant | SAITS-W              0.1358             0.128     0.000     0.388              99.7
+   Mine A test [classQ90]                   Observer | SAITS-W Observer q=0.9         82.33    Freeze | SAITS-W              0.1936             0.013     0.000     0.043             100.0
+   Mine A test [classQ90]                   Observer | SAITS-W            90%         90.00    Freeze | SAITS-W              0.1869             0.093     0.000     0.300              99.7
+   Mine A test [classQ90]                   Observer | SAITS-W Observer q=0.9         82.33     Reset | SAITS-W              0.2549             0.010     0.000     0.037             100.0
+   Mine A test [classQ90]                   Observer | SAITS-W            90%         90.00     Reset | SAITS-W              0.2361             0.074     0.000     0.256              99.7
+   Mine A test [classQ90]                   Observer | SAITS-W Observer q=0.9         82.33 Reconfirm | SAITS-W              0.0013             1.872     0.000     2.121             100.0
+   Mine A test [classQ90]                   Observer | SAITS-W            90%         90.00 Reconfirm | SAITS-W              0.0130             1.335     0.000     3.912              97.4
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08       Observer | KF              0.0688             0.306     0.000     2.557             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00       Observer | KF              0.1168             0.503     0.145     0.815             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08     Observer | KF-W                 NaN               NaN     0.000     0.698              26.1
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00     Observer | KF-W                 NaN               NaN       NaN       NaN               0.0
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08    Observer | SAITS              0.0101             2.093     0.000     3.093             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00    Observer | SAITS              0.0186             3.148     1.199       NaN             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08  Observer | SAITS-W              0.0077             2.751     1.734     6.022             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00  Observer | SAITS-W              0.0174             3.377     1.352       NaN             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08          Fusion AND              0.0143             1.472     1.226     1.891             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00          Fusion AND              0.0300             1.956     1.042       NaN             100.0
+   Mine A test [classQ90] Ours (evidence) through the observer    Ours chosen         85.08           Fusion OR                 NaN               NaN     1.000     1.000               1.0
+   Mine A test [classQ90] Ours (evidence) through the observer            90%         90.00           Fusion OR              0.0463             1.268     1.010     3.944              99.6
+          Mine B last 30%                        Observer | KF Observer q=0.9         78.84        Instant | KF              0.7278             0.144     0.068     0.191             100.0
+          Mine B last 30%                        Observer | KF            90%         90.00        Instant | KF              0.7094             0.324     0.216     0.473             100.0
+          Mine B last 30%                        Observer | KF Observer q=0.9         78.84         Freeze | KF              0.5760             0.181     0.093     0.238             100.0
+          Mine B last 30%                        Observer | KF            90%         90.00         Freeze | KF              0.5981             0.385     0.278     0.545             100.0
+          Mine B last 30%                        Observer | KF Observer q=0.9         78.84          Reset | KF              0.6596             0.158     0.079     0.214             100.0
+          Mine B last 30%                        Observer | KF            90%         90.00          Reset | KF              0.6526             0.353     0.238     0.516             100.0
+          Mine B last 30%                        Observer | KF Observer q=0.9         78.84      Reconfirm | KF              0.1201             0.870     0.623     1.011             100.0
+          Mine B last 30%                        Observer | KF            90%         90.00      Reconfirm | KF              0.2800             0.822     0.784     1.077              98.6
+          Mine B last 30%                        Observer | KF Observer q=0.9         78.84       Sampling | KF              0.1023             1.021     0.872     1.275             100.0
+          Mine B last 30%                        Observer | KF            90%         90.00       Sampling | KF              0.2264             1.016     0.943     1.121             100.0
+          Mine B last 30%                      Observer | KF-W Observer q=0.9         71.62      Instant | KF-W              0.7876             0.105     0.000     0.173             100.0
+          Mine B last 30%                      Observer | KF-W            90%         90.00      Instant | KF-W                 NaN               NaN     0.221     0.274               0.6
+          Mine B last 30%                      Observer | KF-W Observer q=0.9         71.62       Freeze | KF-W              0.6293             0.131     0.000     0.206             100.0
+          Mine B last 30%                      Observer | KF-W            90%         90.00       Freeze | KF-W                 NaN               NaN     0.283     0.362               0.6
+          Mine B last 30%                      Observer | KF-W Observer q=0.9         71.62        Reset | KF-W              0.7130             0.116     0.000     0.188             100.0
+          Mine B last 30%                      Observer | KF-W            90%         90.00        Reset | KF-W                 NaN               NaN     0.281     0.365               0.6
+          Mine B last 30%                      Observer | KF-W Observer q=0.9         71.62    Reconfirm | KF-W              0.0916             0.903     0.000     0.999             100.0
+          Mine B last 30%                      Observer | KF-W            90%         90.00    Reconfirm | KF-W                 NaN               NaN       NaN       NaN               0.0
+          Mine B last 30%                     Observer | SAITS Observer q=0.9         78.14     Instant | SAITS              0.5675             0.060     0.022     0.094             100.0
+          Mine B last 30%                     Observer | SAITS            90%         90.00     Instant | SAITS              0.7821             0.482     0.349     0.597             100.0
+          Mine B last 30%                     Observer | SAITS Observer q=0.9         78.14      Freeze | SAITS              0.6260             0.055     0.022     0.082             100.0
+          Mine B last 30%                     Observer | SAITS            90%         90.00      Freeze | SAITS              0.8208             0.459     0.319     0.588             100.0
+          Mine B last 30%                     Observer | SAITS Observer q=0.9         78.14       Reset | SAITS              0.6945             0.049     0.020     0.074             100.0
+          Mine B last 30%                     Observer | SAITS            90%         90.00       Reset | SAITS              0.8843             0.426     0.307     0.540             100.0
+          Mine B last 30%                     Observer | SAITS Observer q=0.9         78.14   Reconfirm | SAITS              0.1550             0.220     0.085     0.321             100.0
+          Mine B last 30%                     Observer | SAITS            90%         90.00   Reconfirm | SAITS              0.4934             0.763     0.634     0.994             100.0
+          Mine B last 30%                   Observer | SAITS-W Observer q=0.9         65.51   Instant | SAITS-W              0.5832             0.000     0.000     0.000             100.0
+          Mine B last 30%                   Observer | SAITS-W            90%         90.00   Instant | SAITS-W                 NaN               NaN     0.414     0.535               1.1
+          Mine B last 30%                   Observer | SAITS-W Observer q=0.9         65.51    Freeze | SAITS-W              0.6320             0.000     0.000     0.000             100.0
+          Mine B last 30%                   Observer | SAITS-W            90%         90.00    Freeze | SAITS-W                 NaN               NaN     0.342     0.660               1.1
+          Mine B last 30%                   Observer | SAITS-W Observer q=0.9         65.51     Reset | SAITS-W              0.7242             0.000     0.000     0.000             100.0
+          Mine B last 30%                   Observer | SAITS-W            90%         90.00     Reset | SAITS-W                 NaN               NaN     0.365     0.595               1.1
+          Mine B last 30%                   Observer | SAITS-W Observer q=0.9         65.51 Reconfirm | SAITS-W              0.0314             0.000     0.000     0.000             100.0
+          Mine B last 30%                   Observer | SAITS-W            90%         90.00 Reconfirm | SAITS-W                 NaN               NaN       NaN       NaN               0.0
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25       Observer | KF              0.1318             0.814     0.441     1.003             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00       Observer | KF              0.2302             0.911     0.771     0.946              99.9
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25     Observer | KF-W              0.1368             0.785     0.406     1.027             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00     Observer | KF-W                 NaN               NaN     0.678     0.850               0.6
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25    Observer | SAITS              0.1530             0.702     0.306     1.193             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00    Observer | SAITS              0.3767             0.557     0.327     0.902             100.0
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25  Observer | SAITS-W              0.2956             0.363     0.159     0.546             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00  Observer | SAITS-W                 NaN               NaN     0.198     0.664               3.7
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25          Fusion AND              0.0593             1.810     0.516    49.993             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00          Fusion AND              0.1702             1.233     0.963     2.131              99.9
+          Mine B last 30% Ours (evidence) through the observer    Ours chosen         82.25           Fusion OR              0.1066             1.007     0.837     1.498             100.0
+          Mine B last 30% Ours (evidence) through the observer            90%         90.00           Fusion OR              0.2989             0.702     0.489     1.094             100.0
+
+Matched risk: coverage each family reaches at the reference's risk (reference minus family, 95% interval)
+                    scope                            reference  target_value              family  coverage_pct  ours_minus_family_cov_pct  diff_lo  diff_hi
+   Mine A test [classQ90]                        Observer | KF        0.0324       Observer | KF         79.91                       0.00     0.00     0.00
+   Mine A test [classQ90]                        Observer | KF        0.0324        Instant | KF           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                        Observer | KF        0.0324         Freeze | KF           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                        Observer | KF        0.0324          Reset | KF           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                        Observer | KF        0.0324      Reconfirm | KF         74.93                       4.98     4.05     6.92
+   Mine A test [classQ90]                        Observer | KF        0.0324       Sampling | KF         78.94                       0.96    -1.19     4.72
+   Mine A test [classQ90]                      Observer | KF-W        0.0138     Observer | KF-W         69.90                       0.00     0.00     0.00
+   Mine A test [classQ90]                      Observer | KF-W        0.0138      Instant | KF-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                      Observer | KF-W        0.0138       Freeze | KF-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                      Observer | KF-W        0.0138        Reset | KF-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                      Observer | KF-W        0.0138    Reconfirm | KF-W         60.83                       9.07     5.57    13.95
+   Mine A test [classQ90]                     Observer | SAITS        0.0309    Observer | SAITS         94.64                       0.00     0.00     0.00
+   Mine A test [classQ90]                     Observer | SAITS        0.0309     Instant | SAITS           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                     Observer | SAITS        0.0309      Freeze | SAITS           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                     Observer | SAITS        0.0309       Reset | SAITS           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                     Observer | SAITS        0.0309   Reconfirm | SAITS         95.92                      -1.28    -7.37     2.53
+   Mine A test [classQ90]                   Observer | SAITS-W        0.0024  Observer | SAITS-W         82.33                       0.00     0.00     0.00
+   Mine A test [classQ90]                   Observer | SAITS-W        0.0024   Instant | SAITS-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                   Observer | SAITS-W        0.0024    Freeze | SAITS-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                   Observer | SAITS-W        0.0024     Reset | SAITS-W           NaN                        NaN      NaN      NaN
+   Mine A test [classQ90]                   Observer | SAITS-W        0.0024 Reconfirm | SAITS-W         83.49                      -1.15    -5.41     6.95
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211                Ours         85.08                       0.00     0.00     0.00
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211       Observer | KF         75.45                       9.62     0.05    26.80
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211     Observer | KF-W         76.37                       8.71     2.35    24.46
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211    Observer | SAITS         91.33                      -6.25   -12.89     6.24
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211  Observer | SAITS-W         91.73                      -6.65   -10.14    -2.51
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211          Fusion AND         87.88                      -2.80    -7.35    -2.08
+   Mine A test [classQ90] Ours (evidence) through the observer        0.0211           Fusion OR         85.12                      -0.05    -4.18    -0.01
+          Mine B last 30%                        Observer | KF        0.1045       Observer | KF         78.84                       0.00     0.00     0.00
+          Mine B last 30%                        Observer | KF        0.1045        Instant | KF           NaN                        NaN      NaN      NaN
+          Mine B last 30%                        Observer | KF        0.1045         Freeze | KF           NaN                        NaN      NaN      NaN
+          Mine B last 30%                        Observer | KF        0.1045          Reset | KF           NaN                        NaN      NaN      NaN
+          Mine B last 30%                        Observer | KF        0.1045      Reconfirm | KF         74.67                       4.18    -0.59    14.25
+          Mine B last 30%                        Observer | KF        0.1045       Sampling | KF         79.56                      -0.72    -2.68     2.43
+          Mine B last 30%                      Observer | KF-W        0.0827     Observer | KF-W         71.62                       0.00     0.00     0.00
+          Mine B last 30%                      Observer | KF-W        0.0827      Instant | KF-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                      Observer | KF-W        0.0827       Freeze | KF-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                      Observer | KF-W        0.0827        Reset | KF-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                      Observer | KF-W        0.0827    Reconfirm | KF-W         63.48                       8.14     4.24    17.01
+          Mine B last 30%                     Observer | SAITS        0.0341    Observer | SAITS         78.14                       0.00     0.00     0.00
+          Mine B last 30%                     Observer | SAITS        0.0341     Instant | SAITS           NaN                        NaN      NaN      NaN
+          Mine B last 30%                     Observer | SAITS        0.0341      Freeze | SAITS           NaN                        NaN      NaN      NaN
+          Mine B last 30%                     Observer | SAITS        0.0341       Reset | SAITS           NaN                        NaN      NaN      NaN
+          Mine B last 30%                     Observer | SAITS        0.0341   Reconfirm | SAITS         71.39                       6.75     5.76     7.83
+          Mine B last 30%                   Observer | SAITS-W        0.0000  Observer | SAITS-W         65.51                       0.00     0.00     0.00
+          Mine B last 30%                   Observer | SAITS-W        0.0000   Instant | SAITS-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                   Observer | SAITS-W        0.0000    Freeze | SAITS-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                   Observer | SAITS-W        0.0000     Reset | SAITS-W           NaN                        NaN      NaN      NaN
+          Mine B last 30%                   Observer | SAITS-W        0.0000 Reconfirm | SAITS-W         57.80                       7.71     7.37     8.00
+          Mine B last 30% Ours (evidence) through the observer        0.1073                Ours         82.25                       0.00     0.00     0.00
+          Mine B last 30% Ours (evidence) through the observer        0.1073       Observer | KF         79.20                       3.06    -1.08     5.10
+          Mine B last 30% Ours (evidence) through the observer        0.1073     Observer | KF-W         78.60                       3.65    -0.13    10.67
+          Mine B last 30% Ours (evidence) through the observer        0.1073    Observer | SAITS         80.67                       1.58    -3.97     4.14
+          Mine B last 30% Ours (evidence) through the observer        0.1073  Observer | SAITS-W         75.90                       6.36     1.35    10.30
+          Mine B last 30% Ours (evidence) through the observer        0.1073          Fusion AND         86.75                      -4.50   -11.55     4.53
+          Mine B last 30% Ours (evidence) through the observer        0.1073           Fusion OR         82.41                      -0.15    -3.42     3.08
+
+Part D. Coverage at four levels (%); evidence_fail = the interval sequence excluded the true HIGH/LOW side somewhere (for Ours: an assumption broke); window_error = windows with any wrong NORMAL/ALERT hour
+
+Mine A test [classQ90]
+                      policy  pointwise_miss_pct  traj_cover_pct  evidence_fail_pct  window_error_pct  nominal_window_error_pct  wrong_windows_with_valid_evidence  coverage_pct  risk_pct
+            Fusion AND q=0.8                 NaN             NaN            5.31893           0.21331                       NaN                                  0        92.163   0.03029
+            Fusion AND q=0.9                 NaN             NaN            3.83954           0.18578                       NaN                                  0        89.775   0.02999
+           Fusion AND q=0.95                 NaN             NaN            2.16748           0.12386                       NaN                                  0        87.743   0.02045
+           Fusion AND q=0.99                 NaN             NaN            0.69497           0.00000                       NaN                                  0        78.847   0.00000
+             Fusion OR q=0.8                 NaN             NaN           80.60277           0.77754                       NaN                                  0        97.659   0.10788
+             Fusion OR q=0.9                 NaN             NaN           64.65286           0.41973                       NaN                                  0        95.249   0.06001
+            Fusion OR q=0.95                 NaN             NaN           51.22136           0.29588                       NaN                                  0        92.062   0.05054
+            Fusion OR q=0.99                 NaN             NaN           28.07404           0.22019                       NaN                                  0        86.385   0.03886
+         Observer | KF q=0.8            21.37911        40.39083            3.72256           0.37845                       NaN                                  0        86.538   0.07911
+         Observer | KF q=0.9            10.34371        63.37989            2.05051           0.18578                       NaN                                  0        79.906   0.03244
+        Observer | KF q=0.95             4.90743        78.77245            1.01837           0.08945                       NaN                                  0        73.884   0.01709
+        Observer | KF q=0.99             0.73042        95.66504            0.20643           0.05505                       NaN                                  0        63.918   0.00416
+       Observer | KF-W q=0.8             5.81967        73.84573            1.16975           0.10321                      20.0                                  0        74.695   0.01780
+       Observer | KF-W q=0.9             2.63553        86.46529            0.57111           0.05505                      10.0                                  0        69.901   0.01379
+      Observer | KF-W q=0.95             1.31856        92.69249            0.35093           0.05505                       5.0                                  0        66.231   0.01305
+      Observer | KF-W q=0.99             0.29328        97.84628            0.08257           0.00000                       1.0                                  0        61.584   0.00000
+      Observer | SAITS q=0.8            26.13160        34.92053            5.31893           0.46102                       NaN                                  0        97.243   0.05195
+      Observer | SAITS q=0.9            12.64802        56.49900            3.88770           0.23395                       NaN                                  0        94.641   0.03090
+     Observer | SAITS q=0.95             6.58092        70.88007            2.16748           0.14450                       NaN                                  0        91.218   0.02077
+     Observer | SAITS q=0.99             0.96520        93.29113            0.69497           0.00000                       NaN                                  0        79.289   0.00000
+    Observer | SAITS-W q=0.8             5.37462        70.86630            1.94041           0.08945                      20.0                                  0        88.709   0.01461
+    Observer | SAITS-W q=0.9             2.21578        85.37811            1.06654           0.01376                      10.0                                  0        82.335   0.00242
+   Observer | SAITS-W q=0.95             0.97469        92.68561            0.59864           0.00000                       5.0                                  0        75.677   0.00000
+   Observer | SAITS-W q=0.99             0.02530        99.77981            0.00688           0.00000                       1.0                                  0        58.612   0.00000
+          Ours q=0.5 sq=0.99                 NaN             NaN           96.82791           0.89452                       NaN                                  0        94.565   0.15534
+          Ours q=0.7 sq=0.99                 NaN             NaN           89.27269           0.73626                       NaN                                  0        93.733   0.11346
+          Ours q=0.8 sq=0.99                 NaN             NaN           80.60277           0.52983                       NaN                                  0        92.579   0.08939
+          Ours q=0.9 sq=0.99                 NaN             NaN           64.60469           0.37157                       NaN                                  0        90.382   0.06067
+         Ours q=0.95 sq=0.99                 NaN             NaN           51.22136           0.27524                       NaN                                  0        88.587   0.05140
+         Ours q=0.99 sq=0.99                 NaN             NaN           28.07404           0.22019                       NaN                                  0        85.943   0.03906
+        Ours q=0.999 sq=0.99                 NaN             NaN           22.48675           0.12386                       NaN                                  0        85.078   0.02109
+
+Mine B last 30%
+                      policy  pointwise_miss_pct  traj_cover_pct  evidence_fail_pct  window_error_pct  nominal_window_error_pct  wrong_windows_with_valid_evidence  coverage_pct  risk_pct
+            Fusion AND q=0.8                 NaN             NaN            2.58136           0.37925                       NaN                                  0        85.191   0.07721
+            Fusion AND q=0.9                 NaN             NaN            0.53829           0.24468                       NaN                                  0        75.114   0.01578
+           Fusion AND q=0.95                 NaN             NaN            0.00000           0.00000                       NaN                                  0        70.365   0.00000
+           Fusion AND q=0.99                 NaN             NaN            0.00000           0.00000                       NaN                                  0        65.288   0.00000
+             Fusion OR q=0.8                 NaN             NaN           56.94886           2.60582                       NaN                                  0        94.848   0.48168
+             Fusion OR q=0.9                 NaN             NaN           32.61561           0.86861                       NaN                                  0        85.280   0.12090
+            Fusion OR q=0.95                 NaN             NaN           20.14925           0.40372                       NaN                                  0        78.530   0.08904
+            Fusion OR q=0.99                 NaN             NaN            6.78982           0.34255                       NaN                                  0        70.663   0.06457
+         Observer | KF q=0.8            11.69362        71.75190            1.77392           0.91754                       NaN                                  0        85.726   0.15967
+         Observer | KF q=0.9             5.52560        87.11769            1.38243           0.66063                       NaN                                  0        78.841   0.10447
+        Observer | KF q=0.95             2.98001        92.28040            0.89308           0.33032                       NaN                                  0        73.322   0.08082
+        Observer | KF q=0.99             0.86315        97.22290            0.66063           0.22021                       NaN                                  0        66.074   0.03856
+       Observer | KF-W q=0.8             4.82376        87.53364            1.17446           0.53829                      20.0                                  0        77.336   0.09884
+       Observer | KF-W q=0.9             2.43098        93.60166            0.89308           0.33032                      10.0                                  0        71.622   0.08273
+      Observer | KF-W q=0.95             1.49849        95.82824            0.86861           0.33032                       5.0                                  0        68.285   0.07376
+      Observer | KF-W q=0.99             0.18678        99.19256            0.00000           0.00000                       1.0                                  0        62.835   0.00000
+      Observer | SAITS q=0.8             8.66551        77.91779            3.27869           2.09200                       NaN                                  0        92.048   0.43582
+      Observer | SAITS q=0.9             4.08937        87.85172            1.02765           0.42819                       NaN                                  0        78.140   0.03413
+     Observer | SAITS q=0.95             1.99375        93.38145            0.00000           0.00000                       NaN                                  0        71.795   0.00000
+     Observer | SAITS q=0.99             0.40894        97.84683            0.00000           0.00000                       NaN                                  0        66.562   0.00000
+    Observer | SAITS-W q=0.8             2.27816        91.42403            0.41595           0.08564                      20.0                                  0        70.636   0.01007
+    Observer | SAITS-W q=0.9             0.88579        95.99951            0.01223           0.00000                      10.0                                  0        65.515   0.00000
+   Observer | SAITS-W q=0.95             0.32121        98.32395            0.00000           0.00000                       5.0                                  0        62.953   0.00000
+   Observer | SAITS-W q=0.99             0.07217        99.73085            0.00000           0.00000                       1.0                                  0        60.538   0.00000
+                  Ours q=0.8                 NaN             NaN           56.25153           0.94201                       NaN                                  0        88.031   0.16088
+                  Ours q=0.9                 NaN             NaN           32.12625           0.68510                       NaN                                  0        82.254   0.10734
+                 Ours q=0.95                 NaN             NaN           20.14925           0.40372                       NaN                                  0        77.100   0.09069
+                 Ours q=0.99                 NaN             NaN            6.78982           0.34255                       NaN                                  0        69.390   0.06575
+
+Errors the ARCHITECTURE adds: windows with a wrong hour although the evidence admitted the true HIGH/LOW sequence (summed over q = 0.5 ... 0.999; the Observer must be 0)
+                    scope evidence architecture  wrong_windows  with_valid_evidence  wrong_h_valid_evidence
+   Mine A test [classQ90]       KF       Freeze           1857                 1486                    2933
+   Mine A test [classQ90]       KF      Instant           2799                 2428                    5010
+   Mine A test [classQ90]       KF     Observer            387                    0                       0
+   Mine A test [classQ90]       KF    Reconfirm            320                    0                       0
+   Mine A test [classQ90]       KF        Reset           2124                 1753                    3758
+   Mine A test [classQ90]     KF-W       Freeze           1723                 1626                    3236
+   Mine A test [classQ90]     KF-W      Instant           2696                 2599                    5379
+   Mine A test [classQ90]     KF-W     Observer            106                    0                       0
+   Mine A test [classQ90]     KF-W    Reconfirm             88                    0                       0
+   Mine A test [classQ90]     KF-W        Reset           2045                 1948                    4187
+   Mine A test [classQ90]    SAITS       Freeze           1978                 1606                    3030
+   Mine A test [classQ90]    SAITS      Instant           1516                 1144                    2172
+   Mine A test [classQ90]    SAITS     Observer            327                    0                       0
+   Mine A test [classQ90]    SAITS    Reconfirm            213                    0                       0
+   Mine A test [classQ90]    SAITS        Reset           2213                 1841                    3831
+   Mine A test [classQ90]  SAITS-W       Freeze           1740                 1636                    3198
+   Mine A test [classQ90]  SAITS-W      Instant           1206                 1102                    2198
+   Mine A test [classQ90]  SAITS-W     Observer             94                    0                       0
+   Mine A test [classQ90]  SAITS-W    Reconfirm             45                    0                       0
+   Mine A test [classQ90]  SAITS-W        Reset           2069                 1965                    4219
+          Mine B last 30%       KF       Freeze           2570                 2099                    4179
+          Mine B last 30%       KF      Instant           3061                 2590                    5482
+          Mine B last 30%       KF     Observer            488                    0                       0
+          Mine B last 30%       KF    Reconfirm            363                    0                       0
+          Mine B last 30%       KF        Reset           2705                 2234                    4810
+          Mine B last 30%     KF-W       Freeze           2525                 2291                    4513
+          Mine B last 30%     KF-W      Instant           3015                 2781                    5879
+          Mine B last 30%     KF-W     Observer            246                    0                       0
+          Mine B last 30%     KF-W    Reconfirm            204                    0                       0
+          Mine B last 30%     KF-W        Reset           2664                 2430                    5214
+          Mine B last 30%    SAITS       Freeze           2779                 1857                    3655
+          Mine B last 30%    SAITS      Instant           2458                 1518                    3160
+          Mine B last 30%    SAITS     Observer            845                    0                       0
+          Mine B last 30%    SAITS    Reconfirm            788                    0                       0
+          Mine B last 30%    SAITS        Reset           2884                 1966                    4230
+          Mine B last 30%  SAITS-W       Freeze           2581                 2233                    4387
+          Mine B last 30%  SAITS-W      Instant           2205                 1842                    3914
+          Mine B last 30%  SAITS-W     Observer            257                    0                       0
+          Mine B last 30%  SAITS-W    Reconfirm            229                    0                       0
+          Mine B last 30%  SAITS-W        Reset           2692                 2350                    5053
+
+Guarantee check, window-level evidence through the observer: window_error_pct should be <= nominal (= 100(1-q)) if calibration and test windows are exchangeable
+                    scope                     policy  window_error_pct  nominal_window_error_pct  coverage_pct  risk_pct
+   Mine A test [classQ90]      Observer | KF-W q=0.5           0.38533                      50.0        84.231   0.06195
+   Mine A test [classQ90]      Observer | KF-W q=0.7           0.13074                      30.0        78.360   0.02502
+   Mine A test [classQ90]      Observer | KF-W q=0.8           0.10321                      20.0        74.695   0.01780
+   Mine A test [classQ90]      Observer | KF-W q=0.9           0.05505                      10.0        69.901   0.01379
+   Mine A test [classQ90]     Observer | KF-W q=0.95           0.05505                       5.0        66.231   0.01305
+   Mine A test [classQ90]     Observer | KF-W q=0.99           0.00000                       1.0        61.584   0.00000
+   Mine A test [classQ90]    Observer | KF-W q=0.999           0.00000                       0.1        58.552   0.00000
+   Mine A test [classQ90]   Observer | SAITS-W q=0.5           0.35781                      50.0        95.961   0.03671
+   Mine A test [classQ90]   Observer | SAITS-W q=0.7           0.18578                      30.0        92.301   0.02232
+   Mine A test [classQ90]   Observer | SAITS-W q=0.8           0.08945                      20.0        88.709   0.01461
+   Mine A test [classQ90]   Observer | SAITS-W q=0.9           0.01376                      10.0        82.335   0.00242
+   Mine A test [classQ90]  Observer | SAITS-W q=0.95           0.00000                       5.0        75.677   0.00000
+   Mine A test [classQ90]  Observer | SAITS-W q=0.99           0.00000                       1.0        58.612   0.00000
+   Mine A test [classQ90] Observer | SAITS-W q=0.999           0.00000                       0.1        58.612   0.00000
+          Mine B last 30%      Observer | KF-W q=0.5           1.08882                      50.0        86.767   0.18644
+          Mine B last 30%      Observer | KF-W q=0.7           0.72180                      30.0        81.112   0.12419
+          Mine B last 30%      Observer | KF-W q=0.8           0.53829                      20.0        77.336   0.09884
+          Mine B last 30%      Observer | KF-W q=0.9           0.33032                      10.0        71.622   0.08273
+          Mine B last 30%     Observer | KF-W q=0.95           0.33032                       5.0        68.285   0.07376
+          Mine B last 30%     Observer | KF-W q=0.99           0.00000                       1.0        62.835   0.00000
+          Mine B last 30%    Observer | KF-W q=0.999           0.00000                       0.1        59.709   0.00000
+          Mine B last 30%   Observer | SAITS-W q=0.5           2.36115                      50.0        88.350   0.49162
+          Mine B last 30%   Observer | SAITS-W q=0.7           0.69733                      30.0        77.078   0.12916
+          Mine B last 30%   Observer | SAITS-W q=0.8           0.08564                      20.0        70.636   0.01007
+          Mine B last 30%   Observer | SAITS-W q=0.9           0.00000                      10.0        65.515   0.00000
+          Mine B last 30%  Observer | SAITS-W q=0.95           0.00000                       5.0        62.953   0.00000
+          Mine B last 30%  Observer | SAITS-W q=0.99           0.00000                       1.0        60.538   0.00000
+          Mine B last 30% Observer | SAITS-W q=0.999           0.00000                       0.1        60.538   0.00000
+
+Part C. Case study: Mine B last 30%, B, start 16396, outage 24 h, 5 wrong hours of Ours; broke: delta+envelope+endpoint
+    hour  true_ug  hourly_bound_violated  reference  EX  Ours  Observer_KF
+      -3     18.8                      0          0   0     0            0
+      -2     16.8                      0          0   0     0            0
+      -1     11.4                      0          0   0     0            0
+       0     10.0                      0          0   0     0            0
+       1      9.4                      0          0   0     0            0
+       2     15.0                      1          0   2     0            0
+       3     22.8                      0          0   2     0            0
+       4     40.6                      1          0   2     0            0
+       5     25.8                      1          0   2     0            0
+       6     22.0                      0          0   2     0            0
+       7     22.0                      0          0   2     0            0
+       8     12.2                      1          0   2     0            0
+       9      8.4                      0          0   2     0            0
+      10      5.4                      0          0   2     0            0
+      11      5.0                      0          0   2     0            0
+      12      6.4                      0          0   2     0            2
+      13     26.8                      1          0   2     0            2
+      14     51.5                      1          0   2     0            2
+      15    101.8                      1          0   2     0            2
+      16    104.4                      0          0   2     0            2
+      17    108.4                      0          1   2     0            2
+      18    109.6                      0          1   2     0            2
+      19     89.0                      0          1   2     0            2
+      20     69.6                      0          1   2     0            2
+      21     60.4                      0          1   2     0            2
+      22     55.8                      0          0   2     0            2
+      23     51.0                      0          0   2     0            2
+      24     45.2                      0          0   2     0            2
+      25     42.2                      0          0   2     0            2
+      26     43.6                      0          0   0     0            0
+      27     48.2                      0          0   0     0            0
+      28     51.4                      0          0   0     0            0
+      29     55.2                      0          0   0     0            0
+
+   Wrong windows of the chosen Ours by cluster and cause:
+                                                            size  sum
+   scope                  cluster  cause                             
+   Mine A test [classQ90] loc4_SP4 delta+endpoint+spatial      5   15
+                                   delta+spatial              10   30
+                                   spatial                     3    9
+   Mine B last 30%        B-w100   delta+envelope+endpoint    12   36
+                          B-w103   delta+envelope+endpoint    13   17
+                          B-w97    delta+envelope+endpoint    12   53
+                          B-w98    delta+envelope              5    5
+                                   delta+envelope+endpoint     5    5
+                          B-w99    delta+envelope              2    8
+                                   delta+envelope+endpoint     7   25
+
+Part F. Leave one cluster out (Mine A: sensor; Mine B: week): range of selective risk (%) and coverage (%)
+                    scope                    policy  clusters  risk_min  risk_median  risk_max  coverage_min  coverage_max removing_this_lowers_risk_most
+   Mine A test [classQ90]          Fusion AND q=0.9        17   0.01151      0.03052   0.03407      88.75693      90.43673                       loc4_SP4
+   Mine A test [classQ90]           Fusion OR q=0.9        17   0.03434      0.06104   0.06735      94.72786      95.63534                      loc4_SP10
+   Mine A test [classQ90]       Observer | KF q=0.9        17   0.01019      0.03303   0.03668      78.87955      80.43426                      loc4_SP10
+   Mine A test [classQ90]     Observer | KF-W q=0.9        17   0.00000      0.01425   0.01576      69.08303      70.24829                      loc4_SP10
+   Mine A test [classQ90]    Observer | SAITS q=0.9        17   0.01373      0.03146   0.03504      94.09843      95.03051                       loc4_SP4
+   Mine A test [classQ90]  Observer | SAITS-W q=0.9        17   0.00000      0.00250   0.00275      81.34426      82.76501                       loc4_SP4
+   Mine A test [classQ90]      Ours q=0.999 sq=0.99        17   0.00000      0.02181   0.02397      83.63019      86.27842                       loc4_SP4
+   Mine A test [classQ90]                Point | KF        17   1.01326      1.06965   1.20212     100.00000     100.00000                       loc4_SP4
+   Mine A test [classQ90]             Point | SAITS        17   0.28183      0.37882   0.41431     100.00000     100.00000                      loc4_SP10
+   Mine A test [classQ90]      Reconfirm | KF q=0.9        17   0.00798      0.02917   0.03256      72.89971      74.81574                      loc4_SP10
+   Mine A test [classQ90]    Reconfirm | KF-W q=0.9        17   0.00000      0.01605   0.01772      61.13811      62.50954                      loc4_SP10
+   Mine A test [classQ90]   Reconfirm | SAITS q=0.9        17   0.00339      0.01086   0.01214      89.36633      90.72232                       loc4_SP4
+   Mine A test [classQ90] Reconfirm | SAITS-W q=0.9        17   0.00000      0.00000   0.00000      72.98688      74.67350                      loc1_SP12
+          Mine B last 30%          Fusion AND q=0.9        32   0.00811      0.01631   0.01658      74.86521      75.59673                          B-w97
+          Mine B last 30%           Fusion OR q=0.9        32   0.08641      0.12403   0.12711      84.91016      85.80080                          B-w97
+          Mine B last 30%       Observer | KF q=0.9        32   0.07413      0.10717   0.10991      78.46635      79.30397                          B-w97
+          Mine B last 30%     Observer | KF-W q=0.9        32   0.04850      0.08554   0.08694      71.36830      71.95711                          B-w97
+          Mine B last 30%    Observer | SAITS q=0.9        32   0.02340      0.03514   0.03582      77.82257      78.58920                          B-w99
+          Mine B last 30%  Observer | SAITS-W q=0.9        32   0.00000      0.00000   0.00000      65.33495      65.76059                         B-w100
+          Mine B last 30%                Ours q=0.9        32   0.07105      0.11013   0.11303      81.79263      82.80832                          B-w97
+          Mine B last 30%                Point | KF        32   1.69509      2.07537   2.12755     100.00000     100.00000                         B-w100
+          Mine B last 30%             Point | SAITS        32   1.19506      1.51673   1.55487     100.00000     100.00000                          B-w97
+          Mine B last 30%      Reconfirm | KF q=0.9        32   0.06357      0.10000   0.10224      72.22019      73.19195                          B-w97
+          Mine B last 30%    Reconfirm | KF-W q=0.9        32   0.04937      0.09083   0.09239      63.79932      64.48307                          B-w97
+          Mine B last 30%   Reconfirm | SAITS q=0.9        32   0.00614      0.01476   0.01506      69.93610      70.75528                         B-w100
+          Mine B last 30% Reconfirm | SAITS-W q=0.9        32   0.00000      0.00000   0.00000      57.59039      58.07982                         B-w100

@@ -1,0 +1,16 @@
+scope,group,outage_hours,spatially_decided_hours,spatially_decided_pct
+Mine A all [classQ90],Mine A hourly (loc4),854369,247137,28.9
+Mine A all [classQ90],Mine A sub-hourly (loc1-3),257748,84860,32.9
+Mine A all [tau49],Mine A hourly (loc4),854369,431264,50.5
+Mine A all [tau49],Mine A sub-hourly (loc1-3),257748,84100,32.6
+Mine A test [classQ90],Mine A hourly (loc4),113102,27794,24.6
+Mine A test [classQ90],Mine A sub-hourly (loc1-3),13400,721,5.4
+Mine A test [tau49],Mine A hourly (loc4),113102,56403,49.9
+Mine A test [tau49],Mine A sub-hourly (loc1-3),13400,721,5.4
+Mine A train [classQ90],Mine A hourly (loc4),614183,193548,31.5
+Mine A train [classQ90],Mine A sub-hourly (loc1-3),183275,67955,37.1
+Mine A train [tau49],Mine A hourly (loc4),614183,320132,52.1
+Mine A train [tau49],Mine A sub-hourly (loc1-3),183275,67206,36.7
+Mine B all,Mine B,221062,0,0.0
+Mine B first 70%,Mine B,158031,0,0.0
+Mine B last 30%,Mine B,54858,0,0.0
